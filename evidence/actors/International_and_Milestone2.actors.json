@@ -1,0 +1,222 @@
+[
+  {
+    "actor_id": "ACT-BD-GOV",
+    "name": "Government of Bangladesh (executive: interim government Aug 2024-Feb 2026; BNP government from Feb 2026)",
+    "category": "state_institution",
+    "description": "The national executive as a party to diplomacy and to the Accord; distinct from the CHT ministry and the Army.",
+    "origin": "1971",
+    "start_date": "1971",
+    "end_date": null,
+    "objectives": "Varies by government; the 2026 government pledged to reassess the Accord (CLM-HIST-077).",
+    "historical_status": "active",
+    "evidence_notes": "CLM-GEO-001, -003, -013, -017; CLM-MMR-038.",
+    "aliases": [
+      "Government of Bangladesh"
+    ]
+  },
+  {
+    "actor_id": "ACT-INDIA",
+    "name": "Government of India",
+    "category": "foreign_state",
+    "description": "Neighbouring state bordering the CHT through Mizoram and Tripura; hosts the Kaladan project through AA-held Paletwa; hosted CHT refugees 1980s-1997 and Bawm displaced 2022-25 (Mizoram).",
+    "origin": null,
+    "start_date": null,
+    "end_date": null,
+    "objectives": "Stated: border security, connectivity to the Northeast (Kaladan), opposition to 'push-in' accusations; denies involvement in CHT unrest.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-GEO-001, -004, -014, -015; CLM-HIST-079 (historic R&AW support alleged, unverified). Any sponsorship claim is unverified (CLM-GEO-018).",
+    "aliases": [
+      "India",
+      "MEA"
+    ]
+  },
+  {
+    "actor_id": "ACT-CHINA",
+    "name": "Government of the People's Republic of China",
+    "category": "foreign_state",
+    "description": "Major investor in Bangladesh (Mongla, Anwara, Teesta proposals) and in Rakhine (Kyaukphyu); has mediated between the Myanmar military and the AA.",
+    "origin": null,
+    "start_date": null,
+    "end_date": null,
+    "objectives": "Stated: investment and stability; protection of Rakhine investments.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-GEO-005, -006, -008. No document links China to CHT armed groups.",
+    "aliases": [
+      "China",
+      "PRC"
+    ]
+  },
+  {
+    "actor_id": "ACT-JAPAN",
+    "name": "Government of Japan / JICA",
+    "category": "foreign_state",
+    "description": "Financier of the Matarbari deep-sea port and related Cox's Bazar infrastructure.",
+    "origin": null,
+    "start_date": null,
+    "end_date": null,
+    "objectives": "Stated: Bay of Bengal connectivity, including to India's Northeast.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-GEO-009.",
+    "aliases": [
+      "JICA"
+    ]
+  },
+  {
+    "actor_id": "ACT-USA",
+    "name": "Government of the United States",
+    "category": "foreign_state",
+    "description": "Largest historical donor to the Rohingya response; subject of recurring St Martin's Island base rumours, which it denies.",
+    "origin": null,
+    "start_date": null,
+    "end_date": null,
+    "objectives": "Stated: humanitarian assistance; denies base ambitions.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-GEO-010, -011, -016.",
+    "aliases": [
+      "United States",
+      "USAID"
+    ]
+  },
+  {
+    "actor_id": "ACT-BSF",
+    "name": "Border Security Force (India)",
+    "category": "foreign_state",
+    "description": "India's border guard; counterpart of BGB in DG-level talks.",
+    "origin": null,
+    "start_date": null,
+    "end_date": null,
+    "objectives": "Border management.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-GEO-014.",
+    "aliases": [
+      "BSF"
+    ]
+  },
+  {
+    "actor_id": "ACT-UNPFII",
+    "name": "UN Permanent Forum on Indigenous Issues",
+    "category": "international_org",
+    "description": "UN advisory body; forum where Bangladesh restated the 65/72 figure (2026) and whose chair, with the Special Rapporteur, called for an impartial enquiry into CHT violence.",
+    "origin": "2000",
+    "start_date": "2000",
+    "end_date": null,
+    "objectives": "Indigenous rights within the UN system.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-GEO-012, -013; CLM-STATE-064 (2011 study).",
+    "aliases": [
+      "UNPFII",
+      "Permanent Forum"
+    ]
+  },
+  {
+    "actor_id": "ACT-WFP",
+    "name": "World Food Programme",
+    "category": "international_org",
+    "description": "UN agency delivering food assistance to Rohingya refugees in Cox's Bazar.",
+    "origin": "1961",
+    "start_date": "1961",
+    "end_date": null,
+    "objectives": "Food assistance.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-GEO-010, -011.",
+    "aliases": [
+      "WFP"
+    ]
+  },
+  {
+    "actor_id": "ACT-PCCP",
+    "name": "Parbatya Chattagram Chhatra Parishad (PCCP)",
+    "category": "civil_society",
+    "description": "Student organisation of Bengali residents in the CHT; its hartal threat preceded the postponement of the Land Commission's October 2025 meeting.",
+    "origin": null,
+    "start_date": null,
+    "end_date": null,
+    "objectives": "Opposes the Land Commission's operation in its current legal form; Bengali residents' land rights.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-LAND-005, -006. PCJSS calls it military-backed (unverified). Distinct from PBCP (Parbattya Bangalee Chhatra Parishad) though names are close; relationship between the two not established.",
+    "aliases": [
+      "Parbatya Chattogram Chhatra Parishad"
+    ]
+  },
+  {
+    "actor_id": "ACT-SENA-KALYAN",
+    "name": "Sena Kalyan Sangstha / Army welfare enterprises",
+    "category": "state_institution",
+    "description": "Army-linked commercial welfare organisation named by PCJSS as co-investor in the Chimbuk hotel project; the Daily Star (2020) reported the 69th Infantry Brigade as joint-venture partner.",
+    "origin": null,
+    "start_date": null,
+    "end_date": null,
+    "objectives": "Commercial welfare of armed forces personnel.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-PE-010; CLM-LAND-011. Entity naming differs across sources (contested).",
+    "aliases": [
+      "Sena Kalyan Trust"
+    ]
+  },
+  {
+    "actor_id": "ACT-NHRC",
+    "name": "National Human Rights Commission, Bangladesh",
+    "category": "state_institution",
+    "description": "Statutory human rights body; called for legal action after the September 2024 violence.",
+    "origin": "2009",
+    "start_date": "2009",
+    "end_date": null,
+    "objectives": "Human rights protection.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-HR-003.",
+    "aliases": [
+      "NHRC"
+    ]
+  },
+  {
+    "actor_id": "ACT-KAPAEENG",
+    "name": "Kapaeeng Foundation",
+    "category": "civil_society",
+    "description": "Indigenous rights organisation publishing incident counts (e.g. 24 cases of violence against indigenous women, Jan-Jul 2025).",
+    "origin": null,
+    "start_date": null,
+    "end_date": null,
+    "objectives": "Indigenous rights documentation and advocacy.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-HR-012. Advocacy source; counts not independently audited."
+  },
+  {
+    "actor_id": "ACT-EXFORCES",
+    "name": "Ex-Forces Association (retired military personnel)",
+    "category": "civil_society",
+    "description": "Association of retired armed forces personnel that published extortion and casualty estimates and demanded an Accord review (2026).",
+    "origin": null,
+    "start_date": null,
+    "end_date": null,
+    "objectives": "Accord review; more army camps; Bengali land rights (per CLM-ORG-083).",
+    "historical_status": "active",
+    "evidence_notes": "CLM-ORG-046, -083; CLM-PE-001."
+  },
+  {
+    "actor_id": "ACT-BAWM-SC",
+    "name": "Bawm Social Council",
+    "category": "customary_institution",
+    "description": "Community body of the Bawm; reports returns from Mizoram and rejects responsibility for KNF actions.",
+    "origin": null,
+    "start_date": null,
+    "end_date": null,
+    "objectives": "Community welfare and representation.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-BASE-051; CLM-HR-011; CLM-ORG-056.",
+    "aliases": [
+      "Bawm Social Council Bangladesh"
+    ]
+  },
+  {
+    "actor_id": "ACT-AICSU",
+    "name": "All India Chakma Students' Union",
+    "category": "civil_society",
+    "description": "Indian Chakma student body that lobbies New Delhi over CHT violence.",
+    "origin": null,
+    "start_date": null,
+    "end_date": null,
+    "objectives": "Advocacy for Chakma in India and Bangladesh.",
+    "historical_status": "active",
+    "evidence_notes": "CLM-GEO-015."
+  }
+]

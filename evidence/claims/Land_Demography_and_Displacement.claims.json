@@ -1,0 +1,572 @@
+[
+  {
+    "claim_id": "CLM-LAND-001",
+    "statement": "The Accord (Part B, clause 26) requires the consent of the Hill District Council before any land, hill or forest under its jurisdiction is acquired or transferred, and bars settling or leasing khas land without the Council's prior approval.",
+    "subject": "Land tenure: legal framework",
+    "claim_type": "fact",
+    "event_date": "1997-12-02",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Accord text reprinted in the PCJSS report and parsed into the Accord tracker (ACC-B-26); wording checked against the PDF in the Milestone 2 tracker check.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "No land, hills and forests under the control and jurisdiction of the Council shall be acquired or transferred without consultation and consent of the Council.",
+        "page_reference": "p.22 (B.26)"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-002",
+    "statement": "PCJSS says land administration has not been transferred to the Hill District Councils and that Deputy Commissioners still process mutation, leasing and settlement under the 1900 Regulation without council approval; the government says implementation of clause B.26 is 'going on'.",
+    "subject": "Land tenure: devolution",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-02",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Both positions are stated in the primary document (PCJSS's own view; government's as quoted by PCJSS). Verified as statements; their accuracy is contested.",
+    "contradictory_evidence": "Government position known only as quoted by PCJSS (see Gate 3 note in Stage 4.5 audit).",
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "Deputy Commissioners continue to carry out processes for land mutation, leasing, and settlement without the prior approval of the Hill District Councils.",
+        "page_reference": "p.22-23 (B.26)"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-003",
+    "statement": "The Land Commission's rules of business have never been finalised: the Regional Council sent draft rules to the Ministry of Land on 1 January 2017, and the government itself says the rules are 'at the final stage' with that ministry; as a result no land dispute has been heard.",
+    "subject": "Land Commission",
+    "claim_type": "fact",
+    "event_date": "2026-12-02",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "PCJSS states the dates; the government statement it quotes concedes the rules are unfinished; a Prothom Alo editorial and the Commission chairman (via Daily Star) independently report work halted for want of rules.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "the CHT Regional Council submitted the draft to the Ministry of Lands on 1 January 2017 for approval. But the government has not yet finalized the Rules.",
+        "page_reference": "p.41 (D.4-6)"
+      },
+      {
+        "source_id": "SRC-LAND-011",
+        "direction": "supports",
+        "excerpt": "search summary: editorial says all progress has halted for lack of finalised rules",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-LAND-012",
+        "direction": "supports",
+        "excerpt": "search summary: chairman said the commission was still waiting for rules of business to decide more than 24,000 petitions",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-004",
+    "statement": "Applications to the Land Commission have been reported at 22,881 (Daily Star, c. 2016: 9,940 Rangamati, 8,373 Khagrachhari, 4,568 Bandarban) and later at 'more than 24,000'; no figure for applications decided was found, consistent with PCJSS's statement that none has been resolved.",
+    "subject": "Land Commission caseload",
+    "claim_type": "estimate",
+    "event_date": "2016/2020",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single newspaper, seen only through a search summary; the district figures add up to the total given. Two time points from the same outlet.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-LAND-012",
+        "direction": "supports",
+        "excerpt": "search summary: 22,881 applications ... 4,568 from Bandarban, 9,940 from Rangamati, and 8,373 from Khagrachhari",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "contextualises",
+        "excerpt": "the work for resolution of land dispute has not yet been started to this day.",
+        "page_reference": "p.41 (D.4-6)"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-005",
+    "statement": "A retired Appellate Division justice, Muhammad Abdul Hafiz, was appointed chairman of the Land Commission by Ministry of Land notification of 28 August 2025; the Commission's first meeting under him, set for 19 October 2025 in Rangamati, was postponed by a notice of 16 October after a hartal threat from the Parbatya Chattagram Chhatra Parishad.",
+    "subject": "Land Commission 2025",
+    "claim_type": "fact",
+    "event_date": "2025-10-16",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "PCJSS report (primary for the notice details) and Bangladesh Post (independent report of the postponement and the hartal threat) agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "Muhammad Abdul Hafiz, a retired Justice of the Appellate Division of the Supreme Court, was appointed as the new Chairman",
+        "page_reference": "p.41"
+      },
+      {
+        "source_id": "SRC-LAND-001",
+        "direction": "supports",
+        "excerpt": "The decision to postpone the meeting follows a hartal threat issued by the Parbatya Chattagram Chhatra Parishad (PCCP)",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-006",
+    "statement": "Land Commission meetings have repeatedly been prevented by strikes or obstruction from Bengali residents' organisations (a Rangamati meeting on 7 September 2022 cancelled after a PCNP strike; October 2025 postponed); PCJSS describes these groups as military-backed, which is its allegation.",
+    "subject": "Land Commission obstruction",
+    "claim_type": "fact",
+    "event_date": "2022-09-07",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "The cancellations are reported by PCJSS and Bangladesh Post and consistent with ORG/COMM claims (CLM-ORG-080, CLM-COMM-046). The 'military-backed' characterisation is PCJSS's and unverified.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "a meeting of the Land Commission scheduled for September 7, 2022, in Rangamati had also been cancelled due to a strike called by the 'Parbatya Chattagram Nagorik Parishad'",
+        "page_reference": "p.41"
+      },
+      {
+        "source_id": "SRC-LAND-001",
+        "direction": "supports",
+        "excerpt": "a student organisation representing rehabilitated Bengali settlers in the CHT",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-007",
+    "statement": "PCJSS reports that the Land Commission's head office (Khagrachhari) and branch offices (Rangamati, Bandarban) lack staff, funds and logistics.",
+    "subject": "Land Commission capacity",
+    "claim_type": "allegation",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single partisan source; consistent with the general absence of decisions but no budget or staffing data were located.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "these offices lack manpower, funds and logistics to work.",
+        "page_reference": "p.41"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-008",
+    "statement": "Leaseholds for rubber and horticulture: PCJSS says about 46,750 acres in 1,877 plots in Bandarban Sadar, Lama, Alikadam and Naikhyongchhari were leased to people from the plains in the 1980s and 1990s; a 2009 Daily Star report gave 1,605 plots and 40,077 acres for Bandarban.",
+    "subject": "Plantation leases",
+    "claim_type": "estimate",
+    "event_date": "1980/1999",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Two sources of different kinds give figures of the same order but different totals and dates; neither gives the underlying register.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "some 46,750 acres of lands against total 1,877 plots located in Bandarban Sadar, Lama, Alikadam and Naikhyongchari upazilas were given in lease",
+        "page_reference": "p.42 (D.8)"
+      },
+      {
+        "source_id": "SRC-LAND-015",
+        "direction": "contradicts",
+        "excerpt": "search summary: the Bandarban leases at 1,605 plots of 40,077 acres",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-009",
+    "statement": "After a July 2009 parliamentary committee decision, leases on about 15,000 acres (593 plots) in Bandarban and 350 acres in Rangamati were cancelled, but PCJSS says the Bandarban Deputy Commissioner restored most of them by a notification of 19 November 2009; the government says the clause (D.8) has been implemented.",
+    "subject": "Plantation leases",
+    "claim_type": "official_statement",
+    "event_date": "2009-11-19",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "PCJSS gives a memo number and date; an earlier Daily Star figure of 260 cancelled plots differs; the government's claim of implementation is quoted by PCJSS. Restoration is asserted by one partisan source with a document reference not seen.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "most of the cancelled leases were restored by Deputy Commissioner of Bandarban district by notification of Memo No.JPRABAN/Lease/Mo No.1060(d)/80-81/2009 dated 19-11-2009",
+        "page_reference": "p.42-43 (D.8)"
+      },
+      {
+        "source_id": "SRC-LAND-015",
+        "direction": "contradicts",
+        "excerpt": "search summary: the government has cancelled lease of 260 plots",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-010",
+    "statement": "Mro and Tripura residents of three Lama villages accused Lama Rubber Industries of taking about 200 acres of ancestral jhum land; the local police officer-in-charge denied the allegation and advised them to go to court.",
+    "subject": "Plantation leases: Lama",
+    "claim_type": "allegation",
+    "event_date": "2021",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One newspaper report carrying both the villagers' allegation and the police response; related to CLM-COMM-059 (2022 burning).",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-LAND-003",
+        "direction": "supports",
+        "excerpt": "alleged that Lama Rubber Industries Limited grabbed around 200 acres of their ancestral jhum land.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-011",
+    "statement": "In 2020 Mro villagers at Chimbuk hill (Thanchi/Nilgiri area, Bandarban) petitioned the Prime Minister alleging that a welfare organisation and a business group had taken about 800 acres of their land for a five-star hotel; Sikder Group said it was building with proper documentation.",
+    "subject": "Tourism and land: Chimbuk",
+    "claim_type": "allegation",
+    "event_date": "2020",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Daily Star report of the memorandum (seen) with the company's reply. PCJSS later gives about 1,000 acres and names the Army's Sena Kalyan Trust as co-investor; the acreage differs between accounts.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-LAND-002",
+        "direction": "supports",
+        "excerpt": "around eight hundred acres of their inherited land has been grabbed.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-LAND-002",
+        "direction": "contextualises",
+        "excerpt": "We are constructing the five-star hotel in Bandarban with proper documentation.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "contradicts",
+        "excerpt": "it is feared that approximately 1000 acres of traditional land and agricultural land of Jumma people will be dispossessed.",
+        "page_reference": "p.43 (D.9)"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-012",
+    "statement": "PCJSS alleges that the Army and private businesses run resorts and tourist facilities on Jumma land in several places in Bandarban and in Sajek (Rangamati), and that tourism was devolved to the Hill District Councils in 2014 only on paper.",
+    "subject": "Tourism and land",
+    "claim_type": "allegation",
+    "event_date": "2026-12-02",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Single partisan source; no independent verification of each site was attempted (site names omitted here under the location rule).",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "various government agencies and authorities, army and various business institutions have established tourism centers and running them violating the Hill District Council Acts",
+        "page_reference": "p.43-44 (D.9)"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-013",
+    "statement": "The Task Force on refugees and IDPs defined internally displaced persons (27 June 1998) as hill people forced from their village between 15 August 1975 and 10 August 1992; PCJSS says a 2014 Task Force decision to give IDP families rations has not been implemented.",
+    "subject": "Displacement: IDP definition",
+    "claim_type": "fact",
+    "event_date": "1998-06-27",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Definition quoted by PCJSS from Task Force minutes not seen directly; the definition's exclusion of Bengali displaced families is a known point of dispute (see CLM-LAND-015).",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "the tribal people who has compelled to abandon their own village, mouza, area and has gone or compelled to go other places within the country will be considered as Internally Displaced Persons.",
+        "page_reference": "p.39 (D.1-2)"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-014",
+    "statement": "Counts of India-returnee refugees are broadly consistent (12,222 families / 64,609 people per PCJSS; 12,223 families at a 2009 Task Force meeting), but PCJSS says 9,780 returnee families have not got their land back and 40 returnee villages remain occupied by Bengali settlers.",
+    "subject": "Displacement: returnees",
+    "claim_type": "estimate",
+    "event_date": "1997-2026",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Family totals agree across PCJSS and a Daily Star report of Task Force figures (search summary). The unreturned-land figures come from PCJSS only.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "provided to most of the refugees numbering 64,609 of 12,222 families through the Task Force. But 9,780 Jumma refugee families are yet to get back their lands",
+        "page_reference": "p.38 (D.1)"
+      },
+      {
+        "source_id": "SRC-LAND-014",
+        "direction": "supports",
+        "excerpt": "search summary: a task force meeting in late 2009 gave 12,223 returnee families",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-LAND-016",
+        "direction": "contextualises",
+        "excerpt": "search summary: 12,222 families returning ... 9,780 families still in camps on food rations",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-015",
+    "statement": "Counts of internally displaced families are contested and politically loaded: 89,280 'tribal' IDP families (2009 Task Force, reported), 81,777 (2016 list), about 82,000 plus 21,900 returnee families (2018 lists); Bengali families displaced within the CHT were also listed at times, which PCJSS rejects.",
+    "subject": "Displacement: IDPs",
+    "claim_type": "estimate",
+    "event_date": "2009-2018",
+    "verification_status": "contested",
+    "confidence": "low",
+    "confidence_rationale": "All figures come from search summaries of Daily Star reports, not opened; lists were disputed at the time ('unfounded lists'). No agreed register exists.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-LAND-014",
+        "direction": "supports",
+        "excerpt": "search summary: 89,280 tribal IDP families rehabilitated ... lists of roughly 21,900 returnee families and about 82,000 IDP families",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-LAND-013",
+        "direction": "supports",
+        "excerpt": "search summary: a 2016-era task force figure of 81,777 IDP families",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-016",
+    "statement": "Since 1988 the state has rationed about 26,220 Bengali families in 81 cluster villages in Khagrachhari and Rangamati (built near army camps in 1986), and since 1998 about 14,115 returnee and former Shanti Bahini families; the Daily Star put the cost at over Tk 100 crore a year (c. 2010).",
+    "subject": "Cluster villages and rations",
+    "claim_type": "fact",
+    "event_date": "1986/2010",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One newspaper report read directly; figures are about 15 years old and not re-checked against ministry data.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-LAND-005",
+        "direction": "supports",
+        "excerpt": "A total 26,220 Bangla-speaking families living in the 81 cluster villages in Khagrachhari and Rangamati districts have been getting the ration since October 1988.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-LAND-005",
+        "direction": "supports",
+        "excerpt": "The remaining 14,115 families are repatriated indigenous refugees and members of the Shanti Bahini who have been given the ration since 1998.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-017",
+    "statement": "On 5 November 2026 the parliamentary standing committee on CHT Affairs asked the ministry to stop irregularities in ration-card distribution to repatriated people and non-ethnic cluster-village residents, and to report on those affected by 'the Sajek issue'.",
+    "subject": "Cluster villages and rations",
+    "claim_type": "official_statement",
+    "event_date": "2026-11-05",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "State news agency report of the committee's recommendations; the statement was made. Whether irregularities exist is not established.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-LAND-006",
+        "direction": "supports",
+        "excerpt": "take necessary steps to eliminate irregularities in the distribution of ration cards among repatriated people and non-ethnic residents of cluster villages",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-018",
+    "statement": "A 2026 anthropological study argues that Bengali settlers, especially in cluster villages, are economically, socially and politically disadvantaged and have limited access to NGO and donor programmes, despite being seen as agents of colonisation.",
+    "subject": "Bengali settlers' position",
+    "claim_type": "interpretation",
+    "event_date": "2026",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Peer-reviewed article; only the abstract was read. One study; partly fills the gap on Bengali residents flagged in Milestone 1.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-LAND-004",
+        "direction": "supports",
+        "excerpt": "Bengali settlers occupy a disadvantaged position — economically, socially, and politically — despite being viewed as agents of colonization.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-019",
+    "statement": "Bhumitra Chakma (2025) analyses state resettlement in the CHT as 'demographic engineering' aimed at territorial control, using the terms 'unpeopling' and 'right-peopling'.",
+    "subject": "Demographic change: interpretation",
+    "claim_type": "interpretation",
+    "event_date": "2025",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Peer-reviewed; abstract only, via search summary. An interpretation, not a finding of intent.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-LAND-009",
+        "direction": "supports",
+        "excerpt": "search summary: uses the CHT case to explain how states gain territorial control through resettlement; keywords 'unpeopling', 'right peopling'",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-020",
+    "statement": "In January 2010 villagers in Sajek union (Baghaichhari) demanded the return of land they said Bengali settlers had taken and an end to resettlement; eight were reportedly beaten by security personnel during a protest. The dispute preceded the February 2010 Baghaihat arson.",
+    "subject": "Land conflict: Sajek 2010",
+    "claim_type": "allegation",
+    "event_date": "2010-01",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One newspaper report read directly; the beating is 'allegedly'. Arson figures for February 2010 are recorded in HR (CLM-HR-006).",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-LAND-007",
+        "direction": "supports",
+        "excerpt": "demand for returning them their lands allegedly grabbed by Bangalee settlers and stopping resettlement in Gongaram Mukh areas.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-021",
+    "statement": "A satellite-image study (University of Dhaka and others) found dense forest in the CHT fell by 6.23% and agricultural land by 4.80% between 1993 and 2023, while shrub and scattered vegetation rose by 10.34%.",
+    "subject": "Land use change",
+    "claim_type": "fact",
+    "event_date": "1993-2023",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Newspaper report of a study not opened; precise figures attributed to the researchers.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-LAND-008",
+        "direction": "supports",
+        "excerpt": "the area of dense forest in the Chittagong Hill Tracts declined by 6.23 per cent during this period.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-022",
+    "statement": "International IDEA (September 2026) judges that the Accord's regional bodies have more formal promise than practical authority, citing incomplete transfer of functions, limited fiscal authority and delayed land-dispute resolution.",
+    "subject": "Land governance: assessment",
+    "claim_type": "interpretation",
+    "event_date": "2026-09",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Independent institutional policy brief, read directly; secondary analysis.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-LAND-010",
+        "direction": "supports",
+        "excerpt": "The result is a regional framework whose formal promise exceeds its practical authority.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-023",
+    "statement": "PCJSS says no landless or near-landless hill family has received the two acres promised by clause D.3 in 29 years, and that land vacated by withdrawn army camps has largely not been returned to owners (D.17(b)); the government says D.3 is under implementation and D.17(b) partly implemented.",
+    "subject": "Land restitution",
+    "claim_type": "official_statement",
+    "event_date": "2026-12-02",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Both positions stated in the primary document; verified as statements only. Content contested and unverified independently.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "For the past 29 years, the government has not taken any initiative to provide land to tribal families who are landless or own less than two acres of land.",
+        "page_reference": "p.39-40 (D.3)"
+      },
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "The government's latest statement is that this provision has partially been implemented.",
+        "page_reference": "p.50 (D.17(b))"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-LAND-024",
+    "statement": "The Land Commission Act 2001 and its 2016 amendment are opposed from both sides: hill organisations objected to the 2001 Act's departures from the Accord, while Bengali residents' organisations held hartals against the 2016 amendment, which they say disadvantages Bengali landholders.",
+    "subject": "Land Commission: competing positions",
+    "claim_type": "fact",
+    "event_date": "2001-2016",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "PCJSS report (hill side) and Milestone 1 claims on Bengali hartals (CLM-COMM-046, CLM-ORG-081) agree on the basic opposition.",
+    "contradictory_evidence": null,
+    "assessed_by": "A05",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "In the Act, several sections contravening to the Accord have been incorporated.",
+        "page_reference": "p.40 (D.4-6)"
+      },
+      {
+        "source_id": "SRC-LAND-001",
+        "direction": "contextualises",
+        "excerpt": "a student organisation representing rehabilitated Bengali settlers",
+        "page_reference": null
+      }
+    ]
+  }
+]

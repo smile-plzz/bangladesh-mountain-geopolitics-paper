@@ -1,0 +1,428 @@
+[
+  {
+    "claim_id": "CLM-GEO-001",
+    "statement": "After the September 2025 Khagrachhari violence, Bangladesh's Home Affairs Adviser suggested India or 'fascist' elements were behind it; on 3 October 2025 India's MEA spokesperson 'categorically' rejected the allegations as 'false and baseless' and urged Dhaka to investigate local extremists' violence against minorities in the CHT.",
+    "subject": "India: official positions on the CHT",
+    "claim_type": "official_statement",
+    "event_date": "2025-10-03",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Quoted words of both officials carried by ANI and several independent outlets (search results agree). Verified as statements; neither side's claim about responsibility is established.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-001",
+        "direction": "supports",
+        "excerpt": "We categorically reject these false and baseless allegations.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-GEO-001",
+        "direction": "supports",
+        "excerpt": "conduct serious investigations into the actions of local extremists committing violence, arson and land grabs against the minority communities in the Chittagong Hill Tracts.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-002",
+    "statement": "Bangladeshi officials have twice in two years publicly linked CHT violence to foreign states (October 2025: India named by the Home Affairs Adviser; December 2026: 'two countries' unnamed by the Home Minister) without publishing evidence; India denied the first.",
+    "subject": "Foreign-involvement allegations",
+    "claim_type": "interpretation",
+    "event_date": "2025-2026",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Pattern built from two documented statements (CLM-GEO-001; CLM-BASE-044) and India's denial. The content of the allegations remains unverified.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-001",
+        "direction": "supports",
+        "excerpt": "Chowdhury had also claimed that 'certain quarters' were attempting to inflame communal tensions during the Durga Puja festival, though he presented no supporting evidence.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-028",
+        "direction": "contextualises",
+        "excerpt": "identified several organisations and two countries",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-003",
+    "statement": "The National Security Adviser said on 21 May 2025 that the government had discussed only channelling UN aid to Rakhine, not a 'corridor', and had told the Arakan Army through the UN that aid must be impartial and not used for military purposes.",
+    "subject": "Rakhine aid channel",
+    "claim_type": "official_statement",
+    "event_date": "2025-05-21",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Direct quotation in a TBS report of the briefing. Confirms indirect Bangladesh-AA communication via the UN in 2025.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-002",
+        "direction": "supports",
+        "excerpt": "Bangladesh has informed the Arakan Army, through the UN, that aid distribution must be impartial and not used for military purposes",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-004",
+    "statement": "India's Kaladan project remains incomplete at its Myanmar road link: in October 2026 the Mizoram Governor urged faster work on the 109.2-km Paletwa-Zorinpui road, which runs through territory held by the Arakan Army since 2024.",
+    "subject": "India: Kaladan connectivity",
+    "claim_type": "fact",
+    "event_date": "2026-10-05",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "UNI report (opened, first paragraph) and multiple search results on the AA's capture of Paletwa (also CLM-MMR-076) agree.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-003",
+        "direction": "supports",
+        "excerpt": "step up work on the long-delayed 109.2-km Paletwa-Zorinpui road",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-005",
+        "direction": "contextualises",
+        "excerpt": "AA control of Paletwa (see CLM-MMR-024/076)",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-005",
+    "statement": "During Prime Minister Tarique Rahman's June 2026 Beijing visit, Bangladesh signed an MoU with a Chinese state firm for an economic zone on 110 acres at Mongla previously allocated to an Indian economic zone, which the interim government had delisted in October 2025.",
+    "subject": "China: investment",
+    "claim_type": "fact",
+    "event_date": "2026-06-25",
+    "verification_status": "reported",
+    "confidence": "high",
+    "confidence_rationale": "One detailed TBS report read directly; consistent with several Indian and Bangladeshi reports in search results.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-004",
+        "direction": "supports",
+        "excerpt": "will be developed on 110 acres of land adjacent to Mongla Port in Bagerhat.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-GEO-004",
+        "direction": "supports",
+        "excerpt": "the interim government delisted the project in October 2025 after the Indian government-nominated developer failed to begin work",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-006",
+    "statement": "Before the June 2026 visit Bangladesh had nine projects worth US$4.34 billion awaiting Chinese government finance, including the Teesta river project, Mongla port expansion and the Chinese economic zone at Anwara, Chattogram.",
+    "subject": "China: investment",
+    "claim_type": "fact",
+    "event_date": "2026-06",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Figures attributed to ERD officials by one newspaper.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-005",
+        "direction": "supports",
+        "excerpt": "Bangladesh currently has nine projects awaiting financing from the Chinese government, with proposed loans amounting to $4.34 billion.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-007",
+    "statement": "An Indian think-tank analysis notes Delhi's concern that the BNP government continues the Teesta project with China, and links Indian anxieties to the interim government's remarks on India's Northeast and a reported Chinese interest in a Lalmonirhat airbase.",
+    "subject": "India-China competition",
+    "claim_type": "interpretation",
+    "event_date": "2026",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Analysis from an Indian perspective; the airbase report is described as 'reported' even there.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-006",
+        "direction": "supports",
+        "excerpt": "The Teesta project is also being pursued by the current Bangladesh Nationalist Party (BNP) government in Dhaka, fuelling concerns in New Delhi about strategic sensitivities.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-008",
+    "statement": "No document located links China to any CHT armed group, and no Chinese official statement on the CHT was found; documented Chinese engagement in the region concerns Rakhine (mediation with the AA since at least 2020, and investment at Kyaukphyu).",
+    "subject": "China: CHT",
+    "claim_type": "interpretation",
+    "event_date": "2020-2026",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Absence-of-evidence finding from this project's searches; Rakhine engagement reported by several outlets (search summaries).",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-013",
+        "direction": "contextualises",
+        "excerpt": "search summary: a Chinese Special Envoy met AA leaders and urged the group to reduce clashes",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-GEO-014",
+        "direction": "contextualises",
+        "excerpt": "search summary: China is mediating a ceasefire in Rakhine between the army and the Arakan Army",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-GEO-020",
+        "direction": "contextualises",
+        "excerpt": "search summary: China has warned both the regime and the AA it expects them to protect its investments in Rakhine",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-009",
+    "statement": "Japan's JICA-financed Matarbari deep-sea port (Cox's Bazar) moved into construction: a Notice to Proceed for civil works was issued on 31 August 2026, two of three main packages were under way by November 2026.",
+    "subject": "Japan: infrastructure",
+    "claim_type": "official_statement",
+    "event_date": "2026-11-17",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Shipping minister's statement in Parliament reported by state agency; verified as stated.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-011",
+        "direction": "supports",
+        "excerpt": "the project authorities issued a Notice to Proceed (NTP) to the contractor, PT JV, on August 31, 2026",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-010",
+    "statement": "Rohingya assistance funding has fallen sharply: WFP halved vouchers from US$12.50 to $6 in March 2025 citing a funding gap across donors, and from 1 April 2026 moved to tiers of $12, $10 and $7; AP reports Rohingya programmes were about half funded in 2025 and 19% funded in early 2026.",
+    "subject": "Donor funding: Rohingya",
+    "claim_type": "fact",
+    "event_date": "2025-2026",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "AFP (2025) and AP (2026) wire reports read directly; WFP statements quoted in both.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-010",
+        "direction": "supports",
+        "excerpt": "had forced a cut in monthly food vouchers from US$12.50 to $6 per person.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-GEO-009",
+        "direction": "supports",
+        "excerpt": "Programs to support the Rohingya were only around half funded in 2025, and are only 19 percent funded this year.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-011",
+    "statement": "WFP denied that the 2025 cut was caused specifically by the US aid freeze, attributing it to shortfalls across donors; the US remained a donor.",
+    "subject": "Donor funding: US",
+    "claim_type": "official_statement",
+    "event_date": "2025-03-06",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "WFP spokesperson quoted by AFP. Verified as a statement; the relative weight of US cuts is not established.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-010",
+        "direction": "supports",
+        "excerpt": "WFP spokeswoman Kun Li said the US remained a donor for Rohingya aid and the ration cuts reflected a 'funding gap across multiple sources'.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-012",
+    "statement": "A UNPFII Chair and UN Special Rapporteur statement (after September 2024) expressed concern at violence against the CHT's Jumma peoples, called for an impartial commission of enquiry and urged the interim government to implement the 1997 Accord in line with UNDRIP.",
+    "subject": "UN: CHT",
+    "claim_type": "official_statement",
+    "event_date": "2024/2025",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Statement text read on the UN DESA site; date not printed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-007",
+        "direction": "supports",
+        "excerpt": "conduct an impartial commission of enquiry into allegations of violence and prosecute perpetrators to end the culture of impunity.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-013",
+    "statement": "At UNPFII's 25th session (April 2026) the CHT Affairs secretary told the forum that 65 of 72 Accord clauses were fully implemented, three partially and four under implementation, and cited land surveys and dispute-resolution initiatives.",
+    "subject": "UN: government position",
+    "claim_type": "official_statement",
+    "event_date": "2026-04-28",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "State news agency report of the statement; matches the headline figure recorded as CLM-STATE-056 and the September 2026 statement to Parliament. This is a direct government source for the 65/3/4 split, partly answering DA1-2.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-008",
+        "direction": "supports",
+        "excerpt": "Of the 72 clauses, 65 have already been fully implemented, three partially implemented and four remain under implementation.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-014",
+    "statement": "The June 2026 BGB-BSF Director General talks dealt with fencing near the zero line, 'push-ins' and border killings; Bangladesh objected to construction within 150 yards of the border without its approval. No item specific to the CHT-Mizoram-Tripura frontier was found.",
+    "subject": "India: border management",
+    "claim_type": "fact",
+    "event_date": "2026-06",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Search summaries of Indian and Bangladeshi reports; joint statement not opened.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-012",
+        "direction": "supports",
+        "excerpt": "search summary: BGB raised concerns over unauthorised construction of security-related fencing ... within 150 yards of the international border",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-015",
+    "statement": "Mizoram has repeatedly received people fleeing the CHT (e.g. 28 including 16 children reaching Lawngtlai in early 2025) alongside Myanmar refugees; Indian Chakma organisations lobby New Delhi over CHT violence.",
+    "subject": "India: Mizoram and diaspora",
+    "claim_type": "fact",
+    "event_date": "2025",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "PTI report and India Today NE report (search summaries); consistent with CLM-MMR-062 to 066.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-018",
+        "direction": "supports",
+        "excerpt": "search summary: at least 28 people, including 16 children, fled a military offensive and reached Mizoram's Lawngtlai district",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-GEO-017",
+        "direction": "supports",
+        "excerpt": "search summary: the All India Chakma Students' Union condemned the Guimara killings and urged Indian intervention",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-016",
+    "statement": "Rumours of a US military base on St Martin's Island recur in Bangladeshi politics; the US has repeatedly denied any such plan (2003, 2023) and Bangladeshi interim-government officials dismissed it in 2024-25. No evidence of a base or plan was found.",
+    "subject": "United States: Bay of Bengal",
+    "claim_type": "fact",
+    "event_date": "2003-2025",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Denials reported by several outlets (search summaries); the rumour itself is unverified.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-015",
+        "direction": "supports",
+        "excerpt": "search summary: the foreign affairs adviser dismissed any speculations linking the US with St Martin's Island",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-GEO-016",
+        "direction": "contextualises",
+        "excerpt": "search summary: analysts argue the island is not suitable for any sort of base; the rumour dates from the 1980s",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-017",
+    "statement": "The BNP won the February 2026 election and Tarique Rahman became Prime Minister; Indian commentary framed this as a chance to reset relations strained under the interim government.",
+    "subject": "Bangladesh government 2026",
+    "claim_type": "fact",
+    "event_date": "2026-02",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Widely reported; consistent with Milestone 1 references to the government elected in February 2026.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-GEO-019",
+        "direction": "supports",
+        "excerpt": "search summary: Bangladesh's February 2026 elections returned Tarique Rahman's BNP to power",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-GEO-006",
+        "direction": "supports",
+        "excerpt": "For the Tarique Rahman administration, which came to power in February 2026 after nearly a year and a half of domestic unrest and political turmoil",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-GEO-018",
+    "statement": "No documentary evidence was found that India, China, Myanmar's military or any other state currently arms or funds a CHT armed group; every such claim in the project files remains unverified (historic R&AW support for the Shanti Bahini rests on one interview-based book).",
+    "subject": "External sponsorship: evidence",
+    "claim_type": "interpretation",
+    "event_date": "1975-2026",
+    "verification_status": "unverified",
+    "confidence": "insufficient_evidence",
+    "confidence_rationale": "Systematic absence of documentary, forensic or judicial evidence across HIST, ORG, MMR, BASE and this package.",
+    "contradictory_evidence": null,
+    "assessed_by": "A07",
+    "evidence": [
+      {
+        "source_id": "SRC-HIST-037",
+        "direction": "contextualises",
+        "excerpt": "see CLM-HIST-079 (Bhaumik)",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-GEO-001",
+        "direction": "contextualises",
+        "excerpt": "India denied involvement in 2025",
+        "page_reference": null
+      }
+    ]
+  }
+]

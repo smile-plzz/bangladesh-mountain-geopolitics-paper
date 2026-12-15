@@ -14,7 +14,7 @@
   "historical_period": "2011-2022",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Reports BBS preliminary totals and activists' critiques; no CHT group breakdown.",
+  "limitations": "Reports BBS preliminary totals and activists' critiques; no CHT group breakdown. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -32,7 +32,7 @@
   "historical_period": "2022",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Relays ministerial statement of BBS preliminary figures; only four groups given.",
+  "limitations": "Relays ministerial statement of BBS preliminary figures; only four groups given. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -50,7 +50,7 @@
   "historical_period": "2022-2025",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Compilation of secondary sources (Amnesty, IWGIA, RRAG, media); EUAA states several items could not be corroborated.",
+  "limitations": "Compilation of secondary sources (Amnesty, IWGIA, RRAG, media); EUAA states several items could not be corroborated. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -68,7 +68,7 @@
   "historical_period": "2011-2022",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Tertiary; 2022 table cites BBS PHC 2022 Preliminary Report (Aug 2022) pp.33-34, which could not be opened (sid.portal.gov.bd unreachable).",
+  "limitations": "Tertiary; 2022 table cites BBS PHC 2022 Preliminary Report (Aug 2022) pp.33-34, which could not be opened (sid.portal.gov.bd unreachable). [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -86,7 +86,7 @@
   "historical_period": "2022",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Tertiary; cites BBS PEC-adjusted 2022 figures and Parbattanews analysis; underlying BBS tables not opened.",
+  "limitations": "Tertiary; cites BBS PEC-adjusted 2022 figures and Parbattanews analysis; underlying BBS tables not opened. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -104,7 +104,7 @@
   "historical_period": "1941-2022",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Tertiary; cites BBS PHC 2022 District Report: Bandarban (June 2024), not opened.",
+  "limitations": "Tertiary; cites BBS PHC 2022 District Report: Bandarban (June 2024), not opened. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -122,7 +122,7 @@
   "historical_period": "1991-2022",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Tertiary; cites BBS PHC 2022 District Report: Rangamati (June 2024), not opened. Bengali count derived by summing upazilas.",
+  "limitations": "Tertiary; cites BBS PHC 2022 District Report: Rangamati (June 2024), not opened. Bengali count derived by summing upazilas. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -140,7 +140,7 @@
   "historical_period": "1991-2022",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Tertiary; cites BBS PHC 2022 District Report: Khagrachhari and 2011 Zila Report, not opened.",
+  "limitations": "Tertiary; cites BBS PHC 2022 District Report: Khagrachhari and 2011 Zila Report, not opened. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -158,7 +158,7 @@
   "historical_period": "1872-1991",
   "access_date": "2026-12-09",
   "accessed_directly": false,
-  "limitations": "Known only from search-result summary; URL returned 404 on fetch. Table is itself secondary (Shurawardi 1995, not seen).",
+  "limitations": "Known only from search-result summary; URL returned 404 on fetch. Table is itself secondary (Shurawardi 1995, not seen). [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -176,7 +176,7 @@
   "historical_period": "1947-2025",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Only abstract page read; full text paywalled.",
+  "limitations": "Only abstract page read; full text paywalled. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -194,7 +194,7 @@
   "historical_period": "2010-2026",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Author is president of Bangladesh Indigenous Youth Forum (advocacy perspective); no page numbers.",
+  "limitations": "Author is president of Bangladesh Indigenous Youth Forum (advocacy perspective); no page numbers. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -212,7 +212,7 @@
   "historical_period": "1972-2014",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Unofficial English translation; Bangla text authoritative. Text extracted with pypdf.",
+  "limitations": "Unofficial English translation; Bangla text authoritative. Text extracted with pypdf. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -230,7 +230,7 @@
   "historical_period": "1900-2016",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Heard ex parte. Text extracted with pypdf. Review petitions against related judgment(s) were pending as of 2022.",
+  "limitations": "Heard ex parte. Text extracted with pypdf. Review petitions against related judgment(s) were pending as of 2022. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -248,7 +248,7 @@
   "historical_period": "1900-2020",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Student opinion piece; no case citations for HC ruling.",
+  "limitations": "Student opinion piece; no case citations for HC ruling. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -266,7 +266,7 @@
   "historical_period": "2016-2022",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Does not name review petitioners.",
+  "limitations": "Does not name review petitioners. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -284,7 +284,7 @@
   "historical_period": "2000-2022",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "No later outcome of review petitions found in this run.",
+  "limitations": "No later outcome of review petitions found in this run. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -302,7 +302,7 @@
   "historical_period": "1900-present",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Index page read; schedule (Rules) text not displayed on page.",
+  "limitations": "Index page read; schedule (Rules) text not displayed on page. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -320,7 +320,7 @@
   "historical_period": "2024-2025",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Names some private victims; not reproduced here.",
+  "limitations": "Names some private victims; not reproduced here. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -338,7 +338,7 @@
   "historical_period": "2024-2026",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Relays MoCHTA notification; no reactions.",
+  "limitations": "Relays MoCHTA notification; no reactions. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -356,7 +356,7 @@
   "historical_period": "1989-2018",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "",
+  "limitations": " [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -374,7 +374,7 @@
   "historical_period": "1997",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "English translation; Bangla authoritative. Same document A04 cites as SRC-BASE-001 (reprint). URL is lead for the UN Peacemaker copy, not opened in this run.",
+  "limitations": "English translation; Bangla authoritative. Same document A04 cites as SRC-BASE-001 (reprint). URL is lead for the UN Peacemaker copy, not opened in this run. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -392,7 +392,7 @@
   "historical_period": "2025",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Demands paraphrased by outlet.",
+  "limitations": "Demands paraphrased by outlet. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -410,7 +410,7 @@
   "historical_period": "2022",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Only five of seven demands listed.",
+  "limitations": "Only five of seven demands listed. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -428,7 +428,7 @@
   "historical_period": "2026",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "",
+  "limitations": " [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -446,7 +446,7 @@
   "historical_period": "2024",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Relationship of 'CHT Citizens' Forum' to PCNP not established.",
+  "limitations": "Relationship of 'CHT Citizens' Forum' to PCNP not established. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -464,7 +464,7 @@
   "historical_period": "1997-2026",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "",
+  "limitations": " [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -482,7 +482,7 @@
   "historical_period": "2023-2026",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Same report at https://bdnews24.com/bangladesh/b520g08x1b (derivative copy).",
+  "limitations": "Same report at https://bdnews24.com/bangladesh/b520g08x1b (derivative copy). [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -500,7 +500,7 @@
   "historical_period": "2024-2026",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Arrest total is Bawm Social Council claim.",
+  "limitations": "Arrest total is Bawm Social Council claim. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -518,7 +518,7 @@
   "historical_period": "2024-2025",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Return figures from Bawm Social Council and Army; private returnees named in original, not here.",
+  "limitations": "Return figures from Bawm Social Council and Army; private returnees named in original, not here. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -536,7 +536,7 @@
   "historical_period": "2024",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Figures are a church leader's claim; article misdates bank robberies to April 2023.",
+  "limitations": "Figures are a church leader's claim; article misdates bank robberies to April 2023. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -554,7 +554,7 @@
   "historical_period": "2024",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Urgent Action; relies on family/community testimony.",
+  "limitations": "Urgent Action; relies on family/community testimony. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -572,7 +572,7 @@
   "historical_period": "2024-2025",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "",
+  "limitations": " [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -590,7 +590,7 @@
   "historical_period": "2022",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Circular itself not seen.",
+  "limitations": "Circular itself not seen. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -608,7 +608,7 @@
   "historical_period": "2011",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Page header shows later display date.",
+  "limitations": "Page header shows later display date. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -626,7 +626,7 @@
   "historical_period": "2019",
   "access_date": "2026-12-09",
   "accessed_directly": false,
-  "limitations": "Known from search-result listing only; full list of 50 groups not seen. Dhaka Tribune gives 19 March.",
+  "limitations": "Known from search-result listing only; full list of 50 groups not seen. Dhaka Tribune gives 19 March. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -644,7 +644,7 @@
   "historical_period": "2019-2026",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Plains groups; relevant to counting method.",
+  "limitations": "Plains groups; relevant to counting method. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -662,7 +662,7 @@
   "historical_period": "2010-2020",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Opinion by researcher.",
+  "limitations": "Opinion by researcher. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -680,7 +680,7 @@
   "historical_period": "2026",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Preprint, not peer reviewed; classification follows Peterson and others.",
+  "limitations": "Preprint, not peer reviewed; classification follows Peterson and others. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -698,7 +698,7 @@
   "historical_period": "1991",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "",
+  "limitations": " [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -716,7 +716,7 @@
   "historical_period": "1991",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Gives 1991 Mru population as 222,167, evidently a typographical error (bdnews24 gives 22,178).",
+  "limitations": "Gives 1991 Mru population as 222,167, evidently a typographical error (bdnews24 gives 22,178). [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -734,7 +734,7 @@
   "historical_period": "undated",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Population estimate undated.",
+  "limitations": "Population estimate undated. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -752,7 +752,7 @@
   "historical_period": "2019",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Incumbency after 2019 not verified.",
+  "limitations": "Incumbency after 2019 not verified. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -770,7 +770,7 @@
   "historical_period": "1900-2026",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Tertiary.",
+  "limitations": "Tertiary. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -788,7 +788,7 @@
   "historical_period": "1884-2026",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Tertiary.",
+  "limitations": "Tertiary. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -806,7 +806,7 @@
   "historical_period": "2008-2009",
   "access_date": "2026-12-09",
   "accessed_directly": false,
-  "limitations": "Known from search summary only.",
+  "limitations": "Known from search summary only. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -824,7 +824,7 @@
   "historical_period": "2024",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Interviewee is a party (customary chief); text truncated.",
+  "limitations": "Interviewee is a party (customary chief); text truncated. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -842,7 +842,7 @@
   "historical_period": "1991-2022",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Updated 2024-01-28.",
+  "limitations": "Updated 2024-01-28. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -860,7 +860,7 @@
   "historical_period": "2022-2026",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Text truncated.",
+  "limitations": "Text truncated. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -878,7 +878,7 @@
   "historical_period": "2025",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "",
+  "limitations": " [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -896,7 +896,7 @@
   "historical_period": "1997-2025",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "",
+  "limitations": " [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -914,7 +914,7 @@
   "historical_period": "2022",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Company not named in this article.",
+  "limitations": "Company not named in this article. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -932,7 +932,7 @@
   "historical_period": "2025",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "",
+  "limitations": " [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -950,7 +950,7 @@
   "historical_period": "2026",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Based on organiser's press release.",
+  "limitations": "Based on organiser's press release. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -968,7 +968,7 @@
   "historical_period": "2026",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Same event as SRC-COMM-053; counted as one source.",
+  "limitations": "Same event as SRC-COMM-053; counted as one source. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -986,7 +986,7 @@
   "historical_period": "2024-2025",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Compilation; some items uncorroborated.",
+  "limitations": "Compilation; some items uncorroborated. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -1004,7 +1004,7 @@
   "historical_period": "1997-2007",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Only first 100k characters read.",
+  "limitations": "Only first 100k characters read. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -1022,7 +1022,7 @@
   "historical_period": "1970s-2013",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "Press release for 'Pushed to the Edge' (2013); report itself not opened.",
+  "limitations": "Press release for 'Pushed to the Edge' (2013); report itself not opened. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  },
  {
@@ -1040,7 +1040,7 @@
   "historical_period": "2026",
   "access_date": "2026-12-09",
   "accessed_directly": false,
-  "limitations": "Known from search summaries only; exact date of the denial statement unconfirmed.",
+  "limitations": "Known from search summaries only; exact date of the denial statement unconfirmed. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
   "collected_by": "A02"
  }
 ]

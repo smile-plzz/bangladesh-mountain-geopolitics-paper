@@ -1,0 +1,77 @@
+ok   ACC-A-1 gov=['implemented'] pcjss=['not_implemented'] status='disputed: government=implemented; PCJSS=not_implemented'
+ok   ACC-A-2 gov=['implemented'] pcjss=['not_implemented'] status='disputed: government=implemented; PCJSS=not_implemented'
+ok   ACC-A-3 gov=['implemented'] pcjss=['partially_implemented'] status='disputed: government=implemented; PCJSS=partially_implemented'
+ok   ACC-A-4 gov=['implemented'] pcjss=['implemented', 'implemented'] status='disputed: government=implemented; PCJSS=not_fully_implemented'
+ok   ACC-B-1 not_assessed (no own section in PDF)
+ok   ACC-B-2 not_assessed (no own section in PDF)
+ok   ACC-B-3 gov=['implemented'] pcjss=['not_implemented'] status='disputed: government=implemented; PCJSS=not_implemented'
+ok   ACC-B-4 gov=['implemented'] pcjss=['unclear'] status='implemented'
+ok   ACC-B-5 not_assessed (no own section in PDF)
+ok   ACC-B-6 not_assessed (no own section in PDF)
+ok   ACC-B-7 not_assessed (no own section in PDF)
+ok   ACC-B-8 not_assessed (no own section in PDF)
+ok   ACC-B-9 gov=['implemented'] pcjss=['not_implemented'] status='disputed: government=implemented; PCJSS=not_implemented'
+ok   ACC-B-10 not_assessed (no own section in PDF)
+ok   ACC-B-11 not_assessed (no own section in PDF)
+ok   ACC-B-12 not_assessed (no own section in PDF)
+ok   ACC-B-13 gov=['implemented'] pcjss=['partially_implemented'] status='disputed: government=implemented; PCJSS=partially_implemented'
+ok   ACC-B-14 gov=['implemented'] pcjss=['partially_implemented'] status='disputed: government=implemented; PCJSS=partially_implemented'
+ok   ACC-B-15 not_assessed (no own section in PDF)
+ok   ACC-B-16 not_assessed (no own section in PDF)
+ok   ACC-B-17 not_assessed (no own section in PDF)
+ok   ACC-B-18 not_assessed (no own section in PDF)
+ok   ACC-B-19 gov=['partially_implemented'] pcjss=['not_implemented'] status='disputed: government=partially_implemented; PCJSS=not_implemented'
+ok   ACC-B-20 not_assessed (no own section in PDF)
+ok   ACC-B-21 not_assessed (no own section in PDF)
+ok   ACC-B-22 not_assessed (no own section in PDF)
+ok   ACC-B-23 not_assessed (no own section in PDF)
+ok   ACC-B-24 gov=['under_implementation'] pcjss=['not_implemented'] status='disputed: government=under_implementation; PCJSS=not_implemented'
+ok   ACC-B-25 gov=['under_implementation'] pcjss=['not_implemented'] status='disputed: government=under_implementation; PCJSS=not_implemented'
+ok   ACC-B-26 gov=['under_implementation'] pcjss=['not_implemented'] status='disputed: government=under_implementation; PCJSS=not_implemented'
+ok   ACC-B-27 gov=['partially_implemented'] pcjss=['not_implemented'] status='disputed: government=partially_implemented; PCJSS=not_implemented'
+ok   ACC-B-28 gov=['implemented'] pcjss=['not_implemented'] status='disputed: government=implemented; PCJSS=not_implemented'
+ok   ACC-B-29 gov=['implemented'] pcjss=['not_implemented'] status='disputed: government=implemented; PCJSS=not_implemented'
+ok   ACC-B-30 not_assessed (no own section in PDF)
+ok   ACC-B-31 not_assessed (no own section in PDF)
+ok   ACC-B-32 gov=['implemented'] pcjss=['not_implemented'] status='disputed: government=implemented; PCJSS=not_implemented'
+ok   ACC-B-33 gov=['implemented'] pcjss=['partially_implemented'] status='disputed: government=implemented; PCJSS=partially_implemented'
+ok   ACC-B-34 gov=['implemented'] pcjss=['partially_implemented'] status='disputed: government=implemented; PCJSS=partially_implemented'
+ok   ACC-B-35 gov=['unclear'] pcjss=['partially_implemented'] status='disputed: government=under_implementation; PCJSS=partially_implemented'
+ok   ACC-C-1 gov=['implemented'] pcjss=['partially_implemented'] status='disputed: government=implemented; PCJSS=partially_implemented'
+ok   ACC-C-2 not_assessed (no own section in PDF)
+ok   ACC-C-3 not_assessed (no own section in PDF)
+ok   ACC-C-4 not_assessed (no own section in PDF)
+ok   ACC-C-5 not_assessed (no own section in PDF)
+ok   ACC-C-6 not_assessed (no own section in PDF)
+ok   ACC-C-7 not_assessed (no own section in PDF)
+ok   ACC-C-8 not_assessed (no own section in PDF)
+ok   ACC-C-9 gov=['implemented', 'implemented', 'implemented', 'implemented', 'implemented'] pcjss=['not_implemented', 'not_implemented', 'not_implemented', 'not_implemented', 'not_implemented', 'not_implemented'] status='disputed: government=implemented; PCJSS=not_implemented'
+ok   ACC-C-10 gov=['implemented'] pcjss=['not_implemented'] status='disputed: government=implemented; PCJSS=not_implemented'
+ok   ACC-C-11 gov=['implemented'] pcjss=['not_implemented'] status='disputed: government=implemented; PCJSS=not_implemented'
+ok   ACC-C-12 not_assessed (no own section in PDF)
+ok   ACC-C-13 gov=['implemented'] pcjss=['partially_implemented'] status='disputed: government=implemented; PCJSS=partially_implemented'
+ok   ACC-C-14 gov=['implemented'] pcjss=['partially_implemented'] status='disputed: government=implemented; PCJSS=partially_implemented'
+NOTE ACC-D-1 pcjss_assessment [D.1] is a paraphrase, not a quotation; its figures ['64,609', '12,222'] occur in the section
+NOTE ACC-D-1 pcjss_assessment duplicated segment (cosmetic)
+ok   ACC-D-1 gov=['implemented', 'under_implementation'] pcjss=['not_implemented'] status='disputed: government=implemented/under_implementation; PCJSS=not_implemented/partially_implemented'
+ok   ACC-D-2 gov=['under_implementation'] pcjss=['not_implemented'] status='disputed: government=under_implementation; PCJSS=not_implemented'
+ok   ACC-D-3 gov=['under_implementation'] pcjss=['implemented'] status='disputed: government=under_implementation; PCJSS=not_implemented'
+ok   ACC-D-4 gov=['partially_implemented'] pcjss=['not_implemented'] status='disputed: government=partially_implemented; PCJSS=not_implemented'
+ok   ACC-D-5 gov=['partially_implemented'] pcjss=['not_implemented'] status='disputed: government=partially_implemented; PCJSS=not_implemented'
+ok   ACC-D-6 gov=['partially_implemented'] pcjss=['not_implemented'] status='disputed: government=partially_implemented; PCJSS=not_implemented'
+NOTE ACC-D-7 pcjss_assessment empty (status 'unclear')
+ok   ACC-D-7 gov=['under_implementation'] pcjss=None status='unclear'
+ok   ACC-D-8 gov=['implemented'] pcjss=['implemented'] status='disputed: government=implemented; PCJSS=inadequately_implemented'
+ok   ACC-D-9 gov=['under_implementation'] pcjss=['not_implemented'] status='disputed: government=under_implementation; PCJSS=not_implemented'
+ok   ACC-D-10 gov=['implemented'] pcjss=['partially_implemented'] status='disputed: government=implemented; PCJSS=partially_implemented'
+ok   ACC-D-11 gov=['implemented'] pcjss=['not_implemented'] status='disputed: government=implemented; PCJSS=not_implemented'
+ok   ACC-D-12 gov=['implemented'] pcjss=['implemented'] status='implemented'
+ok   ACC-D-13 gov=['implemented'] pcjss=['implemented'] status='implemented'
+ok   ACC-D-14 gov=['implemented'] pcjss=['partially_implemented'] status='disputed: government=implemented; PCJSS=partially_implemented'
+ok   ACC-D-15 not_assessed (no own section in PDF)
+ok   ACC-D-16 gov=['implemented', 'implemented', 'implemented'] pcjss=['partially_implemented', 'not_implemented', 'partially_implemented', 'not_implemented', 'partially_implemented'] status='disputed: government=implemented; PCJSS=not_implemented/partially_implemented'
+ok   ACC-D-17 gov=['partially_implemented', 'partially_implemented'] pcjss=['not_implemented', 'not_implemented'] status='disputed: government=partially_implemented; PCJSS=not_implemented'
+ok   ACC-D-18 gov=['implemented'] pcjss=['implemented'] status='disputed: government=implemented; PCJSS=inadequately_implemented'
+ok   ACC-D-19 gov=['implemented'] pcjss=['implemented'] status='implemented'
+
+208 checks, 0 failures, 72 clauses

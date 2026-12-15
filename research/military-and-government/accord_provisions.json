@@ -914,7 +914,7 @@
     "pcjss_assessment": "[D.1] PCJSS: most economic facilities were provided to 64,609 refugees of 12,222 families through the Task Force, but returnees' lands remain occupied; government claim of full implementation 'not correct' in substance. | [D.1] PCJSS: most economic facilities were provided to 64,609 refugees of 12,222 families through the Task Force, but returnees' lands remain occupied; government claim of full implementation 'not correct' in substance. | [D.1 and 2] It is the view of the PCJSS that this provision has not been implemented. (SRC-BASE-001)",
     "independent_assessment": null,
     "current_status": "disputed: government=implemented/under_implementation; PCJSS=not_implemented/partially_implemented",
-    "outstanding_issues": null,
+    "outstanding_issues": "[A04 note 2026-12-15: the first [D.1] PCJSS segment is a paraphrase by the parser, not a quotation, and appears twice; its figures (64,609; 12,222) were checked against p.38.]",
     "last_reviewed": "2026-12-07"
   },
   {
@@ -1013,11 +1013,11 @@
     "administrative_requirement": null,
     "evidence_of_implementation": null,
     "government_assessment": "[D.7] The latest statement of the government is that the implementation process of this provision is going on. (as quoted in SRC-BASE-001; government document not seen)",
-    "pcjss_assessment": null,
+    "pcjss_assessment": "[D.7] According to the PCJSS's opinion, this provision has not been implemented. (SRC-BASE-001)",
     "independent_assessment": null,
-    "current_status": "unclear",
-    "outstanding_issues": null,
-    "last_reviewed": "2026-12-07"
+    "current_status": "disputed: government=under_implementation; PCJSS=not_implemented",
+    "outstanding_issues": "[A04 note 2026-12-15, Milestone 2 tracker check: the parser missed PCJSS's view of D.7, which the report gives as 'According to the PCJSS's opinion, this provision has not been implemented. The loans of 879 returnee Jumma refugees have not yet been exempted.' (SRC-BASE-001 p.42). Corrected reading: disputed: government=under_implementation; PCJSS=not_implemented. Fields pcjss_assessment and current_status updated; previous values: null and 'unclear'.]",
+    "last_reviewed": "2026-12-15"
   },
   {
     "provision_id": "ACC-D-8",

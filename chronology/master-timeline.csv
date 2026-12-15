@@ -32,10 +32,12 @@ EVT-1979-HIST-01,1979,1985,range,State transmigration of Bengali settlers,admini
 EVT-1980-HIST-01,1980-03-25,,day,Kaukhali (Kalampati) killings,military,LOC-BD-RAN,contested
 EVT-1983-HIST-01,1983-11-10,,day,M.N. Larma killed; PCJSS split,political,LOC-BD-CHT,corroborated
 EVT-1983-ORG-01,1983-11-10,,day,Killing of M.N. Larma,political,LOC-BD-CHT,corroborated
+EVT-1984-HR-01,1984-05-31,,day,Bhushanchhara killings of Bengali settlers,communal,LOC-BD-RAN,unverified
 EVT-1985-HIST-02,1985,1989,range,Ershad-PCJSS talks,diplomatic,LOC-BD-CHT,corroborated
 EVT-1985-HIST-01,1985-04-29,,day,Priti faction surrender,military,LOC-BD-CHT,corroborated
 EVT-1985-ORG-01,1985-04-29,,day,Priti group surrender,military,LOC-BD-CHT,corroborated
 EVT-1986-HIST-01,1986,,year,Massacres and flight to Tripura,humanitarian,LOC-IN-TRI,corroborated
+EVT-1988-LAND-01,1988-10,,month,Food rations begin for Bengali families in 81 cluster villages,humanitarian,LOC-BD-CHT,reported
 EVT-1989-STATE-01,1989,,year,Only Hill District Council elections held,political,LOC-BD-CHT,verified
 EVT-1989-HIST-01,1989,,year,Hill District Councils created,legal,LOC-BD-CHT,corroborated
 EVT-1989-HIST-02,1989-05,,month,Langadu reprisal killings,communal,LOC-BD-RAN,disputed_attribution
@@ -46,6 +48,7 @@ EVT-1992-HIST-03,1992-08-10,,day,PCJSS unilateral ceasefire,military,LOC-BD-CHT,
 EVT-1993-HIST-01,1993-11-17,,day,Naniarchar killings,communal,LOC-BD-RAN,disputed_attribution
 EVT-1994-HIST-01,1994,,year,Refugee repatriation agreement,humanitarian,LOC-IN-TRI,reported
 EVT-1996-HIST-01,1996-06-12,,day,Kalpana Chakma abduction,political,LOC-BD-RAN,disputed_attribution
+EVT-1996-HR-01,1996-09,,month,"Killing of Bengali woodcutters, Longadu (Pakuakhali)",military,LOC-BD-RAN,reported
 EVT-1996-HIST-02,1996-10,1996-12,range,National Committee formed; talks begin,diplomatic,LOC-BD,corroborated
 EVT-1997-HIST-01,1997-03-09,,day,Tripura refugee return agreement,humanitarian,LOC-IN-TRI,reported
 EVT-1997-STATE-01,1997-12-02,,day,CHT Accord signed,political,LOC-BD,verified
@@ -54,6 +57,7 @@ EVT-1998-ORG-01,1998-02-09,1998-02-28,range,Shanti Bahini arms surrender,militar
 EVT-1998-HIST-01,1998-02-10,1998-03-05,range,Shanti Bahini arms surrender,military,LOC-BD-KHA,corroborated
 EVT-1998-HIST-02,1998-05,,month,Regional Council Act enacted,legal,LOC-BD,reported
 EVT-1998-STATE-01,1998-05-24,,day,CHT Regional Council Act enacted,legal,LOC-BD-CHT,verified
+EVT-1998-LAND-01,1998-06-27,,day,Task Force adopts definition of internally displaced persons,administrative,LOC-BD-KHA,reported
 EVT-1998-STATE-02,1998-07-15,,day,Ministry of CHT Affairs established,administrative,LOC-BD,corroborated
 EVT-1998-HIST-03,1998-12-26,,day,UPDF founded,political,LOC-BD,reported
 EVT-1998-ORG-02,1998-12-26,,day,Founding of UPDF,political,LOC-BD,corroborated
@@ -62,7 +66,9 @@ EVT-2001-HIST-01,2001-07-17,,day,Land Commission Act,legal,LOC-BD,reported
 EVT-2001-STATE-02,2001-09-01,,day,Operation Uttoron replaces Operation Dabanol,military,LOC-BD-CHT,corroborated
 EVT-2003-HIST-01,2003,,year,Regulation amended by Act 38,legal,LOC-BD-CHT,verified
 EVT-2010-ORG-01,2007,2010,range,PCJSS (M.N. Larma) split,political,LOC-BD-CHT,contested
+EVT-2009-LAND-01,2009-07,2009-11-19,month,"Bandarban plantation leases cancelled, then mostly restored",administrative,LOC-BD-BAN,contested
 EVT-2009-STATE-01,2009-07-29,2009-09,month,Brigade and 35 camps withdrawal announced,military,LOC-BD-CHT,verified
+EVT-2010-HR-01,2010-02-19,,day,"Baghaihat arson, Sajek",communal,LOC-BD-RAN,disputed_attribution
 EVT-2010-STATE-01,2010-04-13,,day,High Court declares CHTRC Act unconstitutional,legal,LOC-BD,verified
 EVT-2010-HIST-01,2010-04-13,,day,HC declares RC Act unconstitutional,legal,LOC-BD,corroborated
 EVT-2010-STATE-02,2010-12-08,,day,BDR renamed Border Guard Bangladesh,legal,LOC-BD,verified
@@ -72,7 +78,10 @@ EVT-2015-MMR-01,2015-08-26,2015-08-26,day,"BGB-Arakan Army exchange of fire, Tha
 EVT-2016-HIST-01,2016,,year,Land Commission Act amended,legal,LOC-BD,reported
 EVT-2016-STATE-01,2016-10-06,,day,Land Commission Act amended,legal,LOC-BD-CHT,reported
 EVT-2016-HIST-02,2016-11-22,,day,Appellate Division: Regulation in force,legal,LOC-BD,verified
+EVT-2017-LAND-01,2017-01-01,,day,Regional Council sends draft Land Commission rules to Ministry of Land,legal,LOC-BD,corroborated
+EVT-2017-HR-01,2017-06-02,,day,Longadu arson after Jubo League organiser's murder,communal,LOC-BD-RAN,contested
 EVT-2017-ORG-01,2017-11,,month,UPDF (Democratic) split,political,LOC-BD-CHT,corroborated
+EVT-2018-PE-01,2018-01-01,,day,"Construction of the 1,036 km CHT border road begins",economic,LOC-BD-CHT,corroborated
 EVT-2018-ORG-01,2018-05-03,2018-05-04,range,Naniarchar killings,political,LOC-BD-RAN,disputed_attribution
 EVT-2020-MMR-01,2020-11,,month,AA-military informal ceasefire,ceasefire,LOC-MM-RAK,reported
 EVT-2022-STATE-01,2022-04-13,,day,APBn deployment directive at vacated camp sites (reported),administrative,LOC-BD-CHT,reported
@@ -85,6 +94,7 @@ EVT-2024-MMR-02,2024-02-04,2024-02-15,day,Myanmar BGP flee into Bangladesh; cros
 EVT-2024-MMR-03,2024-04,2024-05,month,Destruction of Rohingya homes in Buthidaung,civilian_harm,LOC-MM-RAK,disputed_attribution
 EVT-2024-ORG-01,2024-04-02,2024-04-03,range,Ruma/Thanchi bank robberies,military,LOC-BD-BAN,corroborated
 EVT-2024-ORG-02,2024-04-06,,range,Post-robbery operation and Bawm arrests,military,LOC-BD-BAN,reported
+EVT-2024-HR-01,2024-04-23,,day,Kalpana Chakma case closed by Rangamati court,legal,LOC-BD-RAN,corroborated
 EVT-2024-MMR-04,2024-05-02,2024-05-02,day,Killings of fleeing Rohingya in Buthidaung township,civilian_harm,LOC-MM-RAK,corroborated
 EVT-2024-MMR-05,2024-08-05,2024-08-06,day,Naf riverbank attack on fleeing Rohingya,civilian_harm,LOC-MM-RAK,disputed_attribution
 EVT-2024-HIST-01,2024-09-18,2024-09-22,range,Khagrachhari-Rangamati violence,communal,LOC-BD-KHA,reported
@@ -94,22 +104,33 @@ EVT-2024-MMR-07,2024-12-08,,day,Fall of Maungdaw; AA controls full border,territ
 EVT-2024-MMR-09,2024-12-19,2024-12-22,day,Dhaka: border held by non-state actors,diplomatic_statement,LOC-BD,verified
 EVT-2024-MMR-08,2024-12-20,,day,"Fall of Western Command HQ, Ann",territorial_change,LOC-MM-RAK,corroborated
 EVT-2025-STATE-01,2025-01-12,,day,Accord Implementation Committee reconstituted,administrative,LOC-BD,verified
+EVT-2025-GEO-01,2025-03-05,,day,WFP announces halving of Rohingya food vouchers,humanitarian,LOC-BD-COX,verified
 EVT-2025-MMR-01,2025-03-17,2025-03-18,day,Arrest of ARSA leader,arrest,LOC-BD,corroborated
 EVT-2025-MMR-03,2025-04-07,2025-06,month,Humanitarian corridor controversy,policy_dispute,LOC-BD,corroborated
 EVT-2025-MMR-02,2025-04-12,,day,Teknaf land port trade halt,economic_disruption,LOC-BD-COX,reported
+EVT-2025-GEO-02,2025-05-21,,day,"Security adviser says no Rakhine corridor, only UN aid channel",diplomatic,LOC-BD,verified
 EVT-2025-ORG-01,2025-09-19,2025-09-28,range,Khagrachhari/Guimara unrest,communal,LOC-BD-KHA,contested
+EVT-2025-HR-01,2025-09-28,,day,Guimara (Ramsu Bazar) killings during blockade,communal,LOC-BD-KHA,disputed_attribution
+EVT-2025-GEO-03,2025-10-03,,day,India rejects Bangladeshi allegation over Khagrachhari unrest,diplomatic,LOC-IN,verified
+EVT-2025-LAND-01,2025-10-16,,day,Land Commission meeting postponed after hartal threat,political,LOC-BD-RAN,corroborated
 EVT-2025-STATE-02,2025-10-19,,day,Land Commission meeting postponed after hartal,administrative,LOC-BD-RAN,corroborated
 EVT-2025-MMR-04,2025-11-05,,day,"BGB-AA border firing, Ukhiya",armed_incident,LOC-BD-COX,disputed_attribution
 EVT-2025-MMR-05,2025-12-28,2026-01-25,day,Myanmar military-run election,election,LOC-MM,reported
+EVT-2026-GEO-01,2026-02,,month,BNP wins general election,political,LOC-BD,corroborated
 EVT-2026-ORG-01,2026-03-27,,day,Panchhari UPDF-D killing,political,LOC-BD-KHA,disputed_attribution
 EVT-2026-ORG-02,2026-04-17,,day,Rangamati UPDF youth leader killing,political,LOC-BD-RAN,disputed_attribution
 EVT-2026-STATE-01,2026-04-28,,day,Government tells UNPFII 65 of 72 clauses implemented,diplomatic,LOC-BD,verified
 EVT-2026-HIST-01,2026-04-28,,day,Govt tells UNPFII 65/72 implemented,diplomatic,LOC-BD,reported
+EVT-2026-GEO-02,2026-04-28,,day,Bangladesh restates 65/72 clause figure at UNPFII 25,diplomatic,LOC-BD,verified
+EVT-2026-PE-01,2026-06-11,,day,"FY2026-27 budget allocates Tk 1,457 crore to CHT Affairs ministry",economic,LOC-BD,verified
+EVT-2026-GEO-03,2026-06-25,,day,Bangladesh-China Mongla economic zone MoU during PM's Beijing visit,economic,LOC-BD,reported
 EVT-2026-STATE-02,2026-08-20,,day,HDCs reconstituted by elected government,administrative,LOC-BD-CHT,reported
+EVT-2026-GEO-04,2026-08-31,,day,Matarbari port civil works begin (Notice to Proceed),economic,LOC-BD-COX,verified
 EVT-2026-MMR-01,2026-09-04,,day,Military 'Operation 4926' in Rakhine,offensive,LOC-MM-RAK,reported
 EVT-2026-STATE-03,2026-09-10,,day,Three CHT committees created by Cabinet Division,administrative,LOC-BD,corroborated
 EVT-2026-HIST-02,2026-09-10,,day,Three Accord review committees formed,administrative,LOC-BD,reported
 EVT-2026-BASE-01,2026-09-10,,day,Government reports 65 of 72 Accord clauses implemented to Parliament; three CHT committees formed,political,LOC-BD,reported
+EVT-2026-LAND-01,2026-11-05,,day,Parliamentary committee flags ration-card irregularities,administrative,LOC-BD,verified
 EVT-2026-MMR-02,2026-11-08,,day,Dhaka confirms contacts with the AA,diplomatic_statement,LOC-BD,reported
 EVT-2026-BASE-02,2026-11-11,,day,Home Minister's parliamentary figures on CHT armed attacks,political,LOC-BD,reported
 EVT-2026-BASE-03,2026-11-28,,day,Regional dialogue in Chattogram cites 65-of-72 figure,political,LOC-BD-CTG,reported

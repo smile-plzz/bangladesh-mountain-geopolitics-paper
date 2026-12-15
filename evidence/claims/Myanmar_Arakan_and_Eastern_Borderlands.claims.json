@@ -1643,9 +1643,9 @@
     "subject": "Home Minister on KNF foreign support",
     "claim_type": "official_statement",
     "event_date": "2026-12",
-    "verification_status": "reported",
+    "verification_status": "verified",
     "confidence": "medium",
-    "confidence_rationale": "Statement relayed by Prothom Alo; verified as said with reasonable confidence; content unverified.",
+    "confidence_rationale": "Statement relayed by Prothom Alo; verified as said with reasonable confidence; content unverified. [A06 reassessment 2026-12-15: A-19 / U-7 harmonisation: graded as a statement (verified as said; also CLM-BASE-044). The content (support, training, weapons from two countries) remains unverified. Previous grading: reported/medium.]",
     "contradictory_evidence": null,
     "assessed_by": "A06",
     "evidence": [

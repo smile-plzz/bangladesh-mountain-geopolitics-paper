@@ -14,7 +14,7 @@
     "historical_period": "1997-2026",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. PDF downloaded via WebFetch and converted with pdftotext (67 pp.). Primary for PCJSS's own position only; government positions in it are as quoted by PCJSS. Gives 'two-thirds' as headline, not a numeric clause count. PDF metadata LastModified 2026-11-26; Daily Star reports release on 29 Nov 2026 although the report is dated 2 Dec 2026. Parsed into accord_provisions.json by scripts/build_accord_tracker.py.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. PDF downloaded via WebFetch and converted with pdftotext (67 pp.). Primary for PCJSS's own position only; government positions in it are as quoted by PCJSS. Gives 'two-thirds' as headline, not a numeric clause count. PDF metadata LastModified 2026-11-26; Daily Star reports release on 29 Nov 2026 although the report is dated 2 Dec 2026. Parsed into accord_provisions.json by scripts/build_accord_tracker.py. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.] [A11 note 2026-12-15: Re-opened 2026-12-15 (PDF re-downloaded, 120 pages by pdftotext) for the Milestone 2 tracker check and land package; page numbers cited in Milestone 2 claims are the report's printed page numbers.]",
     "collected_by": "A10"
   },
   {
@@ -32,7 +32,7 @@
     "historical_period": "1997-2026",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Attributes part-level PCJSS figures (HDC 16/4/15 of 35; RC 4/6/4 of 14) that do not appear in the English PDF text of SRC-BASE-001; their origin (Bangla edition or press briefing) is not established.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Attributes part-level PCJSS figures (HDC 16/4/15 of 35; RC 4/6/4 of 14) that do not appear in the English PDF text of SRC-BASE-001; their origin (Bangla edition or press briefing) is not established. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -50,7 +50,7 @@
     "historical_period": "2026",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Reports a minister's reply in Parliament; the parliamentary record itself was not seen. No breakdown of the remaining seven clauses.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Reports a minister's reply in Parliament; the parliamentary record itself was not seen. No breakdown of the remaining seven clauses. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -68,7 +68,7 @@
     "historical_period": "2026",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. State news agency report of a government statement at the 25th session of UNPFII; the statement text itself was not seen. Gives 65 fully / 3 partially / 4 under implementation.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. State news agency report of a government statement at the 25th session of UNPFII; the statement text itself was not seen. Gives 65 fully / 3 partially / 4 under implementation. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -86,7 +86,7 @@
     "historical_period": "1997-2026",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Background piece; restates both sides' figures without new evidence. Says the attack was on 'Friday', which conflicts with all other reports (Thursday 3 Dec).",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Background piece; restates both sides' figures without new evidence. Says the attack was on 'Friday', which conflicts with all other reports (Thursday 3 Dec). [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -104,7 +104,7 @@
     "historical_period": "1997-2026",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Reports a press conference of PCJSS (MN Larma faction), a separate organisation from the Santu Larma-led PCJSS that issued SRC-BASE-001. Outlet's reliability not assessed.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Reports a press conference of PCJSS (MN Larma faction), a separate organisation from the Santu Larma-led PCJSS that issued SRC-BASE-001. Outlet's reliability not assessed. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -122,7 +122,7 @@
     "historical_period": "2026",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Single outlet account of a Dhaka discussion organised by PCJSS and Bangladesh Adivasi Forum.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Single outlet account of a Dhaka discussion organised by PCJSS and Bangladesh Adivasi Forum. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -140,7 +140,7 @@
     "historical_period": "2026",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -158,7 +158,7 @@
     "historical_period": "2026",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. State agency report of a Ministry of CHT Affairs anniversary seminar. Lists Dipen Dewan as MP for Bandarban-300, which conflicts with SRC-BASE-001 (Rangamati); not resolved.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. State agency report of a Ministry of CHT Affairs anniversary seminar. Lists Dipen Dewan as MP for Bandarban-300, which conflicts with SRC-BASE-001 (Rangamati); not resolved. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -176,7 +176,7 @@
     "historical_period": "2024",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Dated 2024, used only as the most recent directly read statement of a CHT citizens' forum critical of the Accord. No December 2026 statement by a Bengali residents' organisation was found.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Dated 2024, used only as the most recent directly read statement of a CHT citizens' forum critical of the Accord. No December 2026 statement by a Bengali residents' organisation was found. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -194,7 +194,7 @@
     "historical_period": "2026-12-03",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Timestamp 16:57 on 3 Dec; relies on ISPR release. Derivative of SRC-BASE-016.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Timestamp 16:57 on 3 Dec; relies on ISPR release. Derivative of SRC-BASE-016. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -212,7 +212,7 @@
     "historical_period": "2026-12-03",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Updated 16:58 on 3 Dec. ISPR-derived for casualties and attribution; adds a local union chairman's description of the area (independent element).",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Updated 16:58 on 3 Dec. ISPR-derived for casualties and attribution; adds a local union chairman's description of the area (independent element). [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -230,7 +230,7 @@
     "historical_period": "2026-12-03",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Published 23:33 on 3 Dec, updated 12:15 on 4 Dec. Reports ISPR as placing the incident at 'Dhupani Chhara' at about 4pm and naming KNF and UPDF; also uses BGB officials.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Published 23:33 on 3 Dec, updated 12:15 on 4 Dec. Reports ISPR as placing the incident at 'Dhupani Chhara' at about 4pm and naming KNF and UPDF; also uses BGB officials. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -248,7 +248,7 @@
     "historical_period": "2026-12-03",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Published 22:37 on 3 Dec. ISPR-derived for confirmation; KNF-UPDF-Arakan Army allegation attributed to unnamed military intelligence sources. Operational details in the article are deliberately not reproduced.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Published 22:37 on 3 Dec. ISPR-derived for confirmation; KNF-UPDF-Arakan Army allegation attributed to unnamed military intelligence sources. Operational details in the article are deliberately not reproduced. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -266,7 +266,7 @@
     "historical_period": "2026-12-03",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Published 23:05 on 3 Dec. ISPR- and BGB-derived; UPDF and Arakan Army allegations attributed to 'local sources'.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Published 23:05 on 3 Dec. ISPR- and BGB-derived; UPDF and Arakan Army allegations attributed to 'local sources'. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -284,7 +284,7 @@
     "historical_period": "2026-12-03",
     "access_date": "2026-12-09",
     "accessed_directly": false,
-    "limitations": "Original release not located or opened; known only from SRC-BASE-011 to -015, which disagree on what it said about location (Ruma upazila/Hatichhara vs Dhupani Chhara) and on whether it named UPDF.",
+    "limitations": "Original release not located or opened; known only from SRC-BASE-011 to -015, which disagree on what it said about location (Ruma upazila/Hatichhara vs Dhupani Chhara) and on whether it named UPDF. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -302,7 +302,7 @@
     "historical_period": "2026-12-04",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Timestamp 05:47 on 4 Dec (time zone not stated); BGB- and ISPR-derived.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Timestamp 05:47 on 4 Dec (time zone not stated); BGB- and ISPR-derived. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -320,7 +320,7 @@
     "historical_period": "2026-12-04",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Published 11:03 on 4 Dec. BGB-derived for casualties; KNF-UPDF joint-group allegation attributed to intelligence sources and presented in the headline without qualification.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Published 11:03 on 4 Dec. BGB-derived for casualties; KNF-UPDF joint-group allegation attributed to intelligence sources and presented in the headline without qualification. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -338,7 +338,7 @@
     "historical_period": "2026-12-04",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Timestamp 11:27 on 4 Dec. Places Hatichhara Para in Bilaichhari (Rangamati) and notes parts of the upazila fall under Bandarban-based security commands. Contains an apparent error naming 'Rangpur'.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Timestamp 11:27 on 4 Dec. Places Hatichhara Para in Bilaichhari (Rangamati) and notes parts of the upazila fall under Bandarban-based security commands. Contains an apparent error naming 'Rangpur'. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -356,7 +356,7 @@
     "historical_period": "2026-12-04",
     "access_date": "2026-12-09",
     "accessed_directly": false,
-    "limitations": "Original statements not opened; known via SRC-BASE-017, -019, -023, -043.",
+    "limitations": "Original statements not opened; known via SRC-BASE-017, -019, -023, -043. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -374,7 +374,7 @@
     "historical_period": "2026-12-04",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Original bdnews24 report of the BGB DG's on-site briefing (18:58 per bdnews24). A Financial Express copy (SRC-BASE-022) carries an earlier 13:23 timestamp; time stamps conflict. Contains a since-contradicted early report on one driver's condition.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Original bdnews24 report of the BGB DG's on-site briefing (18:58 per bdnews24). A Financial Express copy (SRC-BASE-022) carries an earlier 13:23 timestamp; time stamps conflict. Contains a since-contradicted early report on one driver's condition. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -392,7 +392,7 @@
     "historical_period": "2026-12-04",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Copy of SRC-BASE-021.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Copy of SRC-BASE-021. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -410,7 +410,7 @@
     "historical_period": "2026-12-04",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 15:43 on 4 Dec. Describes the video; no verification reported.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 15:43 on 4 Dec. Describes the video; no verification reported. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -428,7 +428,7 @@
     "historical_period": "2026-12-04",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Cause-of-death claim rests on one anonymous autopsy-team member; no official medical statement seen.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Cause-of-death claim rests on one anonymous autopsy-team member; no official medical statement seen. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -446,7 +446,7 @@
     "historical_period": "2026-12-04",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 19:30 on 4 Dec; reports a 5pm press conference.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 19:30 on 4 Dec; reports a 5pm press conference. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -464,7 +464,7 @@
     "historical_period": "2026-12-04",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 21:20 on 4 Dec. Includes photo/video-based description and border road project background.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 21:20 on 4 Dec. Includes photo/video-based description and border road project background. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -482,7 +482,7 @@
     "historical_period": "2026-12-04",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 16:21 on 4 Dec. Party statements paraphrased; also describes the confrontation as involving KNF and UPDF without attribution.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 16:21 on 4 Dec. Party statements paraphrased; also describes the confrontation as involving KNF and UPDF without attribution. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -500,7 +500,7 @@
     "historical_period": "2026-12-05",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 10:23 on 5 Dec; remarks to reporters at Purbachal. No evidence cited by the minister.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 10:23 on 5 Dec; remarks to reporters at Purbachal. No evidence cited by the minister. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -518,7 +518,7 @@
     "historical_period": "2022-2026",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 14:00 on 5 Dec. Places the attack in Belaichhari, Rangamati.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 14:00 on 5 Dec. Places the attack in Belaichhari, Rangamati. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -536,7 +536,7 @@
     "historical_period": "2021-2026",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Updated 04:42 on 5 Dec; places attack in Ruma upazila, Bandarban.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Updated 04:42 on 5 Dec; places attack in Ruma upazila, Bandarban. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -554,7 +554,7 @@
     "historical_period": "2012-2026",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -572,7 +572,7 @@
     "historical_period": "2026-12-05",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -590,7 +590,7 @@
     "historical_period": "2026-12-05",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Indian wire agency; lists three KNF conditions from a video, while Bangladeshi reports refer to four conditions.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Indian wire agency; lists three KNF conditions from a video, while Bangladeshi reports refer to four conditions. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -608,7 +608,7 @@
     "historical_period": "2021-2026",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Case figures from district police offices.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Case figures from district police offices. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -626,7 +626,7 @@
     "historical_period": "2026-12-06",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 17:31 on 6 Dec; partly derived from bdnews24 and international wire copy.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 17:31 on 6 Dec; partly derived from bdnews24 and international wire copy. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -644,7 +644,7 @@
     "historical_period": "2026-12-06",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -662,7 +662,7 @@
     "historical_period": "2026-12-06/07",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -680,7 +680,7 @@
     "historical_period": "2026-12-06",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Copy of bdnews24 report of the Home Minister's Sunday 6 Dec briefing.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Copy of bdnews24 report of the Home Minister's Sunday 6 Dec briefing. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -698,7 +698,7 @@
     "historical_period": "2026-12-03/07",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. International wire; describes all four dead as 'soldiers' (three were BGB).",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. International wire; describes all four dead as 'soldiers' (three were BGB). [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -716,7 +716,7 @@
     "historical_period": "2026-12-07",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 15:50 on 7 Dec.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 15:50 on 7 Dec. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -734,7 +734,7 @@
     "historical_period": "2026-12-07",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 21:22 on 7 Dec. The Financial Express carried a version under the headline 'Bawm community rejects responsibility for KNF, demand hostages' release' (SRC-BASE-042).",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 21:22 on 7 Dec. The Financial Express carried a version under the headline 'Bawm community rejects responsibility for KNF, demand hostages' release' (SRC-BASE-042). [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -752,7 +752,7 @@
     "historical_period": "2026-12-07",
     "access_date": "2026-12-09",
     "accessed_directly": false,
-    "limitations": "Only headline and caption were retrievable via search; body not read. Content taken from SRC-BASE-041.",
+    "limitations": "Only headline and caption were retrievable via search; body not read. Content taken from SRC-BASE-041. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -770,7 +770,7 @@
     "historical_period": "2026-12-03/07",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Arakan Army and UPDF allegations attributed to an anonymous security official.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Arakan Army and UPDF allegations attributed to an anonymous security official. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -788,7 +788,7 @@
     "historical_period": "2026-12-07",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 00:21 on 8 Dec.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 00:21 on 8 Dec. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -806,7 +806,7 @@
     "historical_period": "2026-12-06/08",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -824,7 +824,7 @@
     "historical_period": "2024-2026",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 01:37 on 8 Dec. Names the incident site as 'Betchhari, Bilaichhari' - a further location variant.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. 01:37 on 8 Dec. Names the incident site as 'Betchhari, Bilaichhari' - a further location variant. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -842,7 +842,7 @@
     "historical_period": "2026-12-08",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Published 9 Dec, one day after the research cut-off; used only for what it reports about 8 Dec (Tuesday) contacts.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Published 9 Dec, one day after the research cut-off; used only for what it reports about 8 Dec (Tuesday) contacts. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -860,7 +860,7 @@
     "historical_period": "2021-2026",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Copy of UNB report of a written parliamentary reply; parliamentary record not seen; figures are government data, not independently verified.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Copy of UNB report of a written parliamentary reply; parliamentary record not seen; figures are government data, not independently verified. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -878,7 +878,7 @@
     "historical_period": "2026-12",
     "access_date": "2026-12-09",
     "accessed_directly": false,
-    "limitations": "Returned HTTP 403 to WebFetch (also the AMP version). Known only from search-result listing; content not used.",
+    "limitations": "Returned HTTP 403 to WebFetch (also the AMP version). Known only from search-result listing; content not used. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -896,7 +896,7 @@
     "historical_period": "2025",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Only the headline was retrievable; date inferred from a search summary (August 2025), not confirmed. Pre-dates the Hatichhara incident; no December 2026 AA response found.",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Only the headline was retrievable; date inferred from a search summary (August 2025), not confirmed. Pre-dates the Hatichhara incident; no December 2026 AA response found. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -914,7 +914,7 @@
     "historical_period": "2026-12-04/05",
     "access_date": "2026-12-09",
     "accessed_directly": false,
-    "limitations": "Not viewed by A10 (and would not be reproduced: shows captives). Known via SRC-BASE-023, -033, -035, -036. Authenticity not confirmed by BGB at time of reporting.",
+    "limitations": "Not viewed by A10 (and would not be reproduced: shows captives). Known via SRC-BASE-023, -033, -035, -036. Authenticity not confirmed by BGB at time of reporting. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   },
   {
@@ -932,7 +932,7 @@
     "historical_period": "2022",
     "access_date": "2026-12-09",
     "accessed_directly": true,
-    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Background only; 2022 article (site shows 2026 display dates).",
+    "limitations": "Opened with WebFetch (HTML converted to text by the fetch tool); quotations taken from the fetch tool's rendering of the page. Background only; 2022 article (site shows 2026 display dates). [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A10"
   }
 ]

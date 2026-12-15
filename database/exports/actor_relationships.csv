@@ -1,4 +1,16 @@
 relationship_id,actor_a,actor_b,relationship_type,valid_from,valid_to,verification_status,supporting_claim_id
+REL-M2-001,ACT-INDIA,ACT-PCJSS,sponsorship_alleged,1975,1997,unverified,CLM-HIST-079
+REL-M2-002,ACT-INDIA,ACT-BD-GOV,diplomatic_dispute,2025-10,,verified,CLM-GEO-001
+REL-M2-003,ACT-CHINA,ACT-AA,mediation_engagement,2020,,reported,CLM-GEO-008
+REL-M2-004,ACT-PCCP,ACT-LANDCOM,political_opponent,2025-10,,corroborated,CLM-LAND-005
+REL-M2-005,ACT-PCNP,ACT-LANDCOM,political_opponent,2016,,corroborated,CLM-LAND-006
+REL-M2-006,ACT-SENA-KALYAN,ACT-ARMY,affiliated_enterprise_of,,,reported,CLM-PE-010
+REL-M2-007,ACT-MIZORAM-GOV,ACT-BAWM,hosted_displaced,2022-11,,corroborated,CLM-HR-011
+REL-M2-008,ACT-BAWM-SC,ACT-KNF,disavows,2026-12-07,,verified,CLM-BASE-051
+REL-M2-009,ACT-WFP,ACT-ROHINGYA-REFUGEES,assistance_provider,2017,,verified,CLM-GEO-010
+REL-M2-010,ACT-BGB,ACT-BSF,border_counterpart,,,reported,CLM-GEO-014
+REL-M2-011,ACT-BD-GOV,ACT-AA,indirect_contact,2025-05,,verified,CLM-GEO-003
+REL-M2-012,ACT-UPDF,ACT-ARMY,mutual_accusation,2025-09,,reported,CLM-HR-004
 REL-ORG-001,ACT-SHANTI-BAHINI,ACT-PCJSS,armed_wing_of,1973,1998,verified,CLM-ORG-003
 REL-ORG-002,ACT-PCJSS-PRITI,ACT-PCJSS,split_from,1982,1985,corroborated,CLM-ORG-004
 REL-ORG-003,ACT-PCJSS-PRITI,ACT-PCJSS,rival,1982,1985,corroborated,CLM-ORG-005

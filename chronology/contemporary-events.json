@@ -100,6 +100,16 @@
     "verification_status": "reported"
   },
   {
+    "event_id": "EVT-2024-HR-01",
+    "start_date": "2024-04-23",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Kalpana Chakma case closed by Rangamati court",
+    "event_type": "legal",
+    "location_id": "LOC-BD-RAN",
+    "verification_status": "corroborated"
+  },
+  {
     "event_id": "EVT-2024-MMR-04",
     "start_date": "2024-05-02",
     "end_date": "2024-05-02",
@@ -190,6 +200,16 @@
     "verification_status": "verified"
   },
   {
+    "event_id": "EVT-2025-GEO-01",
+    "start_date": "2025-03-05",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "WFP announces halving of Rohingya food vouchers",
+    "event_type": "humanitarian",
+    "location_id": "LOC-BD-COX",
+    "verification_status": "verified"
+  },
+  {
     "event_id": "EVT-2025-MMR-01",
     "start_date": "2025-03-17",
     "end_date": "2025-03-18",
@@ -220,6 +240,16 @@
     "verification_status": "reported"
   },
   {
+    "event_id": "EVT-2025-GEO-02",
+    "start_date": "2025-05-21",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Security adviser says no Rakhine corridor, only UN aid channel",
+    "event_type": "diplomatic",
+    "location_id": "LOC-BD",
+    "verification_status": "verified"
+  },
+  {
     "event_id": "EVT-2025-ORG-01",
     "start_date": "2025-09-19",
     "end_date": "2025-09-28",
@@ -228,6 +258,36 @@
     "event_type": "communal",
     "location_id": "LOC-BD-KHA",
     "verification_status": "contested"
+  },
+  {
+    "event_id": "EVT-2025-HR-01",
+    "start_date": "2025-09-28",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Guimara (Ramsu Bazar) killings during blockade",
+    "event_type": "communal",
+    "location_id": "LOC-BD-KHA",
+    "verification_status": "disputed_attribution"
+  },
+  {
+    "event_id": "EVT-2025-GEO-03",
+    "start_date": "2025-10-03",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "India rejects Bangladeshi allegation over Khagrachhari unrest",
+    "event_type": "diplomatic",
+    "location_id": "LOC-IN",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-2025-LAND-01",
+    "start_date": "2025-10-16",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Land Commission meeting postponed after hartal threat",
+    "event_type": "political",
+    "location_id": "LOC-BD-RAN",
+    "verification_status": "corroborated"
   },
   {
     "event_id": "EVT-2025-STATE-02",
@@ -258,6 +318,16 @@
     "event_type": "election",
     "location_id": "LOC-MM",
     "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-2026-GEO-01",
+    "start_date": "2026-02",
+    "end_date": null,
+    "date_precision": "month",
+    "title": "BNP wins general election",
+    "event_type": "political",
+    "location_id": "LOC-BD",
+    "verification_status": "corroborated"
   },
   {
     "event_id": "EVT-2026-ORG-01",
@@ -300,6 +370,36 @@
     "verification_status": "reported"
   },
   {
+    "event_id": "EVT-2026-GEO-02",
+    "start_date": "2026-04-28",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Bangladesh restates 65/72 clause figure at UNPFII 25",
+    "event_type": "diplomatic",
+    "location_id": "LOC-BD",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-2026-PE-01",
+    "start_date": "2026-06-11",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "FY2026-27 budget allocates Tk 1,457 crore to CHT Affairs ministry",
+    "event_type": "economic",
+    "location_id": "LOC-BD",
+    "verification_status": "verified"
+  },
+  {
+    "event_id": "EVT-2026-GEO-03",
+    "start_date": "2026-06-25",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Bangladesh-China Mongla economic zone MoU during PM's Beijing visit",
+    "event_type": "economic",
+    "location_id": "LOC-BD",
+    "verification_status": "reported"
+  },
+  {
     "event_id": "EVT-2026-STATE-02",
     "start_date": "2026-08-20",
     "end_date": null,
@@ -308,6 +408,16 @@
     "event_type": "administrative",
     "location_id": "LOC-BD-CHT",
     "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-2026-GEO-04",
+    "start_date": "2026-08-31",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Matarbari port civil works begin (Notice to Proceed)",
+    "event_type": "economic",
+    "location_id": "LOC-BD-COX",
+    "verification_status": "verified"
   },
   {
     "event_id": "EVT-2026-MMR-01",
@@ -348,6 +458,16 @@
     "event_type": "political",
     "location_id": "LOC-BD",
     "verification_status": "reported"
+  },
+  {
+    "event_id": "EVT-2026-LAND-01",
+    "start_date": "2026-11-05",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Parliamentary committee flags ration-card irregularities",
+    "event_type": "administrative",
+    "location_id": "LOC-BD",
+    "verification_status": "verified"
   },
   {
     "event_id": "EVT-2026-MMR-02",

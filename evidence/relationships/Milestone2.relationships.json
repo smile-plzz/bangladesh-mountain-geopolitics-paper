@@ -1,0 +1,134 @@
+[
+  {
+    "relationship_id": "REL-M2-001",
+    "actor_a": "ACT-INDIA",
+    "actor_b": "ACT-PCJSS",
+    "relationship_type": "sponsorship_alleged",
+    "valid_from": "1975",
+    "valid_to": "1997",
+    "verification_status": "unverified",
+    "supporting_claim_id": "CLM-HIST-079",
+    "source_id": "SRC-HIST-037"
+  },
+  {
+    "relationship_id": "REL-M2-002",
+    "actor_a": "ACT-INDIA",
+    "actor_b": "ACT-BD-GOV",
+    "relationship_type": "diplomatic_dispute",
+    "valid_from": "2025-10",
+    "valid_to": null,
+    "verification_status": "verified",
+    "supporting_claim_id": "CLM-GEO-001",
+    "source_id": "SRC-GEO-001"
+  },
+  {
+    "relationship_id": "REL-M2-003",
+    "actor_a": "ACT-CHINA",
+    "actor_b": "ACT-AA",
+    "relationship_type": "mediation_engagement",
+    "valid_from": "2020",
+    "valid_to": null,
+    "verification_status": "reported",
+    "supporting_claim_id": "CLM-GEO-008",
+    "source_id": "SRC-GEO-013"
+  },
+  {
+    "relationship_id": "REL-M2-004",
+    "actor_a": "ACT-PCCP",
+    "actor_b": "ACT-LANDCOM",
+    "relationship_type": "political_opponent",
+    "valid_from": "2025-10",
+    "valid_to": null,
+    "verification_status": "corroborated",
+    "supporting_claim_id": "CLM-LAND-005",
+    "source_id": "SRC-LAND-001"
+  },
+  {
+    "relationship_id": "REL-M2-005",
+    "actor_a": "ACT-PCNP",
+    "actor_b": "ACT-LANDCOM",
+    "relationship_type": "political_opponent",
+    "valid_from": "2016",
+    "valid_to": null,
+    "verification_status": "corroborated",
+    "supporting_claim_id": "CLM-LAND-006",
+    "source_id": "SRC-BASE-001"
+  },
+  {
+    "relationship_id": "REL-M2-006",
+    "actor_a": "ACT-SENA-KALYAN",
+    "actor_b": "ACT-ARMY",
+    "relationship_type": "affiliated_enterprise_of",
+    "valid_from": null,
+    "valid_to": null,
+    "verification_status": "reported",
+    "supporting_claim_id": "CLM-PE-010",
+    "source_id": "SRC-BASE-001"
+  },
+  {
+    "relationship_id": "REL-M2-007",
+    "actor_a": "ACT-MIZORAM-GOV",
+    "actor_b": "ACT-BAWM",
+    "relationship_type": "hosted_displaced",
+    "valid_from": "2022-11",
+    "valid_to": null,
+    "verification_status": "corroborated",
+    "supporting_claim_id": "CLM-HR-011",
+    "source_id": "SRC-HR-015"
+  },
+  {
+    "relationship_id": "REL-M2-008",
+    "actor_a": "ACT-BAWM-SC",
+    "actor_b": "ACT-KNF",
+    "relationship_type": "disavows",
+    "valid_from": "2026-12-07",
+    "valid_to": null,
+    "verification_status": "verified",
+    "supporting_claim_id": "CLM-BASE-051",
+    "source_id": "SRC-BASE-040"
+  },
+  {
+    "relationship_id": "REL-M2-009",
+    "actor_a": "ACT-WFP",
+    "actor_b": "ACT-ROHINGYA-REFUGEES",
+    "relationship_type": "assistance_provider",
+    "valid_from": "2017",
+    "valid_to": null,
+    "verification_status": "verified",
+    "supporting_claim_id": "CLM-GEO-010",
+    "source_id": "SRC-GEO-009"
+  },
+  {
+    "relationship_id": "REL-M2-010",
+    "actor_a": "ACT-BGB",
+    "actor_b": "ACT-BSF",
+    "relationship_type": "border_counterpart",
+    "valid_from": null,
+    "valid_to": null,
+    "verification_status": "reported",
+    "supporting_claim_id": "CLM-GEO-014",
+    "source_id": "SRC-GEO-012"
+  },
+  {
+    "relationship_id": "REL-M2-011",
+    "actor_a": "ACT-BD-GOV",
+    "actor_b": "ACT-AA",
+    "relationship_type": "indirect_contact",
+    "valid_from": "2025-05",
+    "valid_to": null,
+    "verification_status": "verified",
+    "supporting_claim_id": "CLM-GEO-003",
+    "source_id": "SRC-GEO-002"
+  },
+  {
+    "relationship_id": "REL-M2-012",
+    "actor_a": "ACT-UPDF",
+    "actor_b": "ACT-ARMY",
+    "relationship_type": "mutual_accusation",
+    "valid_from": "2025-09",
+    "valid_to": null,
+    "verification_status": "reported",
+    "supporting_claim_id": "CLM-HR-004",
+    "source_id": "SRC-HR-018"
+  }
+]

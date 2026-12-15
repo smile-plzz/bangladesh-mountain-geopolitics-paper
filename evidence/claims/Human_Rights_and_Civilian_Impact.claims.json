@@ -1,0 +1,388 @@
+[
+  {
+    "claim_id": "CLM-HR-001",
+    "statement": "On 23 April 2024 a Rangamati senior judicial magistrate accepted the police final report in the Kalpana Chakma abduction case (filed September 2016 by the 39th investigating officer), rejecting the family's naraji petition; no one has been tried in the 28 years since her June 1996 abduction.",
+    "subject": "Accountability: Kalpana Chakma",
+    "claim_type": "fact",
+    "event_date": "2024-04-23",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Op-ed (read directly) and news reports (search summaries) agree on the court's decision and the 2016 report; extends CLM-HIST-061.",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-001",
+        "direction": "supports",
+        "excerpt": "The court also rejected a naraji (no-confidence) petition filed by the Kalpana Chakma family challenging the police report submitted in September 2016.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HR-002",
+        "direction": "supports",
+        "excerpt": "search summary: the court of Senior Judicial Magistrate ... on April 23 decided to accept the police's final report, thereby absolving all suspects",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HR-003",
+        "direction": "contextualises",
+        "excerpt": "search summary: Amnesty called the 2016 closure the final nail in the coffin for justice",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HR-002",
+    "statement": "Official inquiries into major CHT incidents have rarely published findings: no report was found for Logang (1992), Naniarchar (1993), the September 2024 seven-member committee, or the September 2025 Guimara committee.",
+    "subject": "Accountability: inquiries",
+    "claim_type": "interpretation",
+    "event_date": "1992-2026",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Absence of published reports established for each case from HIST (CLM-HIST-056, -060) and this package's searches; civil-society statements make the same point. 'Rarely' because this search was not exhaustive.",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-008",
+        "direction": "supports",
+        "excerpt": "search summary: similar committees have been formed after every major attack ... and none have provided justice or made their findings public",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HR-005",
+        "direction": "contextualises",
+        "excerpt": "the district administration has formed a five-member committee",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HR-003",
+    "statement": "In the September 2024 violence in Khagrachhari (Dighinala) and Rangamati, four people were killed and at least 80 injured; the NHRC called for legal action and a seven-member government committee was formed, whose findings were not published.",
+    "subject": "Communal violence 2024",
+    "claim_type": "fact",
+    "event_date": "2024-09-18",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "NHRC report (direct) and multiple reports (search) agree on four dead; identities and attribution are disputed (CLM-COMM-060, -061).",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-007",
+        "direction": "supports",
+        "excerpt": "In total, four people were killed and at least 80 others were injured across the two hill districts.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HR-008",
+        "direction": "supports",
+        "excerpt": "search summary: a seven-member committee ... asked to submit the report within two weeks",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HR-004",
+    "statement": "On 28 September 2025, during a blockade protesting the alleged rape of a schoolgirl, three Marma residents were shot dead and at least 16 people injured at Ramsu Bazar, Guimara, and at least 85 shops and houses were burnt; who fired is disputed.",
+    "subject": "Communal violence 2025",
+    "claim_type": "fact",
+    "event_date": "2025-09-28",
+    "verification_status": "disputed_attribution",
+    "confidence": "medium",
+    "confidence_rationale": "TBS (direct) for the toll; the Home Ministry blamed 'miscreants', PCJSS alleges settlers backed by the army (CLM-ORG-029), and the Army blamed UPDF-linked actors (SRC-HR-018). No published investigation.",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-005",
+        "direction": "supports",
+        "excerpt": "three Marma residents were shot dead, and at least 16 others, including law enforcers, were injured in Ramsu Bazar.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HR-018",
+        "direction": "contradicts",
+        "excerpt": "search summary: the army said UPDF and its affiliates are deliberately trying to destabilise the CHT",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HR-005",
+    "statement": "A three-member medical board reported no evidence of rape in the Khagrachhari case that triggered the September 2025 protests; the protest platform called the report fabricated.",
+    "subject": "Communal violence 2025: trigger",
+    "claim_type": "fact",
+    "event_date": "2025-09-30",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "Medical board finding confirmed by the civil surgeon and SP (direct report); a medical finding does not settle the criminal case, which this project did not follow further.",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-006",
+        "direction": "supports",
+        "excerpt": "The report stated that no evidence of rape was found.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HR-006",
+    "statement": "In February 2010 arson in Baghaihat (Sajek, Rangamati) destroyed hill people's homes after a land dispute with settlers; counts range from 33 houses (openDemocracy) to 'over 200' (CHT Commission). The Army zone commander denied involvement.",
+    "subject": "Communal violence 2010",
+    "claim_type": "fact",
+    "event_date": "2010-02-19",
+    "verification_status": "disputed_attribution",
+    "confidence": "low",
+    "confidence_rationale": "Search summaries only; partisan and advocacy sources dominate; the burning is not disputed but the scale and responsibility are.",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-016",
+        "direction": "supports",
+        "excerpt": "search summary: settlers torched 33 indigenous houses in Retkaba and Gangaram Mukh; the CHT Commission wrote of arson on over 200 Pahari homes",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-LAND-007",
+        "direction": "contextualises",
+        "excerpt": "dispute over land preceded the violence",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HR-007",
+    "statement": "On 2 June 2017 a procession with the body of a murdered Jubo League organiser led to arson in three hill villages in Longadu; indigenous accounts give over 200 homes burnt, an upazila official 110; one elderly woman's death is reported by some sources and denied by an official. A case was filed against more than 300 people.",
+    "subject": "Communal violence 2017",
+    "claim_type": "fact",
+    "event_date": "2017-06-02",
+    "verification_status": "contested",
+    "confidence": "medium",
+    "confidence_rationale": "ASK and news reports via search summary; figures diverge; the arson itself is not disputed.",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-012",
+        "direction": "supports",
+        "excerpt": "search summary: over 200 homes and shops were looted, vandalised and burned (indigenous claim); an upazila parishad official put the figure at 110",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HR-008",
+    "statement": "Bengali residents were also victims of insurgent-era massacres. Human Rights Watch reported Shanti Bahini militants killed about thirty Bengali settlers (woodcutters) in Longadu in September 1996; local Bengali accounts give 28-36.",
+    "subject": "Non-hill victims: Pakuakhali 1996",
+    "claim_type": "fact",
+    "event_date": "1996-09",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "HRW World Report 1997 (search summary) plus partisan local accounts; dates (9 or 11 September) and toll differ. Fills the Milestone 1 gap on non-hill victims.",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-010",
+        "direction": "supports",
+        "excerpt": "search summary: Shanti Bahini militants killed thirty Bengali settlers, beheading most of them",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HR-011",
+        "direction": "contradicts",
+        "excerpt": "search summary: 36 Bengali woodcutters were abducted and murdered in the Pankhuali area of Longadu upazila",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HR-009",
+    "statement": "Bengali community sources and a local government officer say about 400 Bengalis were killed by the Shanti Bahini at Bhushanchhara, Barkal, on 31 May 1984; no case was filed then and no independent count was found. A former BNP deputy minister named by locals denies the accusation.",
+    "subject": "Non-hill victims: Bhushanchhara 1984",
+    "claim_type": "allegation",
+    "event_date": "1984-05-31",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Read directly, but the toll rests on local claims; no human-rights organisation's contemporaneous record was found (press restrictions at the time are alleged).",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-009",
+        "direction": "supports",
+        "excerpt": "In just four hours from 4 am to 8 am, they brutally killed four hundred innocent Bengalis, including women and children.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HR-009",
+        "direction": "contradicts",
+        "excerpt": "dismissed it as propaganda",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HR-010",
+    "statement": "Amnesty International reports that of 142 Bawm people arrested from April 2024, 59 (including three children) remained jailed without trial about 18 months later, 80 were bailed and three died in custody; it says the arrests may amount to racial discrimination and that there are about 11,000 Bawm in Bangladesh.",
+    "subject": "Detention: Bawm",
+    "claim_type": "fact",
+    "event_date": "2025-10",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Amnesty urgent action read directly; one organisation; government response not located. Duplicates CLM-COMM-050/ORG-067 in substance.",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-004",
+        "direction": "supports",
+        "excerpt": "80 people have been released on bail, but the other 59 Bawm people, including three children, continue to be jailed without trial.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HR-011",
+    "statement": "Nearly 300 displaced Bawm families had returned from Mizoram and forests by mid-2025 (Bawm Social Council), many to damaged homes and food shortages; the Army reported 122 families returned to Ruma.",
+    "subject": "Displacement: Bawm",
+    "claim_type": "fact",
+    "event_date": "2025-06-27",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "bdnews24 report (direct) quoting both the Council and the Army statement; matches CLM-COMM-054 and CLM-MMR-066.",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-015",
+        "direction": "supports",
+        "excerpt": "In a media statement issued on Jun 27, the Bandarban Army Region confirmed that 122 Bawm families had returned safely to their villages in Ruma upazila.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HR-012",
+    "statement": "Kapaeeng Foundation recorded 24 cases of violence against indigenous women in January-July 2025, 21 of them in the CHT, and documented land grabbing, criminalisation, torture and arbitrary detention there; it describes a 'deep-seated culture of impunity'.",
+    "subject": "Violence against women",
+    "claim_type": "estimate",
+    "event_date": "2025-07",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "NGO count reported by a newspaper; methodology not seen; counts only cases the NGO learned of.",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-013",
+        "direction": "supports",
+        "excerpt": "The organisation recorded 24 cases of violence against indigenous women during the period, with 21 of them taking place in the CHT.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HR-013",
+    "statement": "The Commission of Inquiry on Enforced Disappearances (final report released January 2026) received more than 1,900 complaints for 2009-2024 and called disappearances an instrument of governance; no breakdown for the CHT or for indigenous victims was found.",
+    "subject": "Enforced disappearance",
+    "claim_type": "fact",
+    "event_date": "2026-01-13",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "TBS report (direct); the report itself was not opened, so a CHT section may exist unseen.",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-014",
+        "direction": "supports",
+        "excerpt": "Enforced disappearances weren't isolated incidents, but instrument of governance: Commission (headline)",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HR-014",
+    "statement": "An indigenous rights group counted 154 people affected by human-rights violations in the CHT in the first half of 2026, attributing them to security forces, armed groups and settlers; the UPDF's own monitoring cell reported 13 extrajudicial killings and 71 abductions in 2025.",
+    "subject": "Monitoring counts 2025-2026",
+    "claim_type": "allegation",
+    "event_date": "2026-06",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Counts by an advocacy group (search summary) and by a party (UPDF; CLM-ORG-026); no independent monitor publishes a comparable series.",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-017",
+        "direction": "supports",
+        "excerpt": "search summary: at least 154 people affected by human rights violations in the CHT in the first half of 2026",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HR-019",
+        "direction": "supports",
+        "excerpt": "search summary: UPDF Human Rights Monitoring Cell 2025 annual report alleging widespread violations",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HR-015",
+    "statement": "No independent, comparable time series of civilian casualties in the CHT exists: the available counts come from the government (2026), a single Indian compiler (ICM/SATP), parties (UPDF, PCJSS) and NGOs, each covering different victims and periods.",
+    "subject": "Data gap",
+    "claim_type": "interpretation",
+    "event_date": "1997-2026",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Established by comparing the counts recorded across ORG, BASE and this package (CLM-ORG-042 to -046, CLM-BASE-026, CLM-HR-012, -014).",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-017",
+        "direction": "contextualises",
+        "excerpt": "advocacy count",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HR-019",
+        "direction": "contextualises",
+        "excerpt": "party count",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-HR-016",
+    "statement": "Both hill and Bengali communities report victims who were never the subject of prosecution: hill organisations cite Logang, Naniarchar, Kalpana Chakma and 2017-2025 arson; Bengali organisations cite Bhushanchhara and Pakuakhali. In none of these named cases was a conviction found.",
+    "subject": "Accountability: comparative",
+    "claim_type": "interpretation",
+    "event_date": "1984-2026",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Built from this package's claims and HIST; 'no conviction found' reflects this project's searches, not a court-record search.",
+    "contradictory_evidence": null,
+    "assessed_by": "A08",
+    "evidence": [
+      {
+        "source_id": "SRC-HR-009",
+        "direction": "supports",
+        "excerpt": "no case was filed at that time",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-HR-001",
+        "direction": "supports",
+        "excerpt": "absolving all suspects",
+        "page_reference": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "claim_id": "CLM-PE-001",
+    "statement": "Estimates of extortion by CHT armed groups range from Tk 381 crore in one year and Tk 1,200 crore over three years (intelligence agencies via TBS, 2021) through Tk 450 crore a year (2019) to Tk 1,000 crore a year (2023) and Tk 1,000-1,200 crore (Ex-Forces Association, 2026); none rests on a published method.",
+    "subject": "Extortion: scale",
+    "claim_type": "estimate",
+    "event_date": "2019-2026",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "All figures trace to unnamed security sources or an interested association; they differ by a factor of two or more. Recorded as estimates attributed to their sources (see also CLM-ORG-046).",
+    "contradictory_evidence": "UPDF denies extortion (CLM-ORG-027); PCJSS's position on extortion figures not located.",
+    "assessed_by": "A09",
+    "evidence": [
+      {
+        "source_id": "SRC-PE-001",
+        "direction": "supports",
+        "excerpt": "the groups extorted around Tk1,200 crore in Rangamati, Bandarban and Khagrachari in the last three years. Of this, around Tk381 crore was extorted last year alone.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-PE-002",
+        "direction": "supports",
+        "excerpt": "search summary: at least Tk 450 crore every year (2019); Tk 1,000 crore a year (2023)",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-PE-002",
+    "statement": "Law-enforcement officials name JSS, JSS (Reformist), UPDF and UPDF (Democratic) as collecting levies, and locals told TBS levies reach up to 10% on businesses, fishing and market sales; officials say collection moved to mobile banking under security pressure.",
+    "subject": "Extortion: structure",
+    "claim_type": "allegation",
+    "event_date": "2021-12-07",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "One newspaper; anonymous officials and residents; the organisations' responses are not given. Structure only; no method detail recorded (methodology §6).",
+    "contradictory_evidence": null,
+    "assessed_by": "A09",
+    "evidence": [
+      {
+        "source_id": "SRC-PE-001",
+        "direction": "supports",
+        "excerpt": "the armed groups collect up to 10% extortion from all kinds of businesses, fishing and even selling anything in the market.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-PE-003",
+    "statement": "The government told Parliament in November 2026 that there had been 471 extortion incidents in five years; this is the only official count located and it gives no amounts.",
+    "subject": "Extortion: official count",
+    "claim_type": "official_statement",
+    "event_date": "2026-11-11",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Recorded in ORG/STATE (CLM-ORG-045); verified as stated.",
+    "contradictory_evidence": null,
+    "assessed_by": "A09",
+    "evidence": [
+      {
+        "source_id": "SRC-ORG-050",
+        "direction": "supports",
+        "excerpt": "[paraphrase] 308 civilians, 8 security personnel, 471 extortion incidents.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-PE-004",
+    "statement": "The Ministry of CHT Affairs was allocated Tk 1,457 crore for FY2026-27, Tk 98 crore more than the revised FY2025-26 allocation; the FY2025-26 proposal had been Tk 1,362 crore (Tk 475 crore operating, Tk 887 crore development).",
+    "subject": "Public expenditure",
+    "claim_type": "fact",
+    "event_date": "2026-06-11",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Budget figures read directly from the state news agency (FY27) and via search summary (FY26 split).",
+    "contradictory_evidence": null,
+    "assessed_by": "A09",
+    "evidence": [
+      {
+        "source_id": "SRC-PE-003",
+        "direction": "supports",
+        "excerpt": "A total of Taka 1,457 crore has been allocated for the Ministry of Chittagong Hill Tract Affairs for the fiscal year (FY) 2026-2027",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-PE-004",
+        "direction": "supports",
+        "excerpt": "search summary: TK 475 crore designated for operational expenses, while TK 887 crore earmarked for development expenditure",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-PE-005",
+    "statement": "The 1,036 km CHT border road along the India and Myanmar frontiers, begun on 1 January 2018 and built by Army engineers, is justified officially by patrolling, anti-smuggling and tourism; by November 2023 about 178 km of a 317 km first phase was complete.",
+    "subject": "Infrastructure: border road",
+    "claim_type": "fact",
+    "event_date": "2023-11-30",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Observer (direct) and Daily Star/Dhaka Tribune (search) agree on length and purpose; progress figures differ between reports and no 2025-26 update was found.",
+    "contradictory_evidence": null,
+    "assessed_by": "A09",
+    "evidence": [
+      {
+        "source_id": "SRC-PE-005",
+        "direction": "supports",
+        "excerpt": "Officials say some 178km of road construction has already been completed and another 139km of the construction work is expected to be completed by middle of June next year.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-PE-006",
+        "direction": "supports",
+        "excerpt": "search summary: 1,036km to pave way for surveillance",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-PE-006",
+    "statement": "The 3 December 2026 Hatichhara attack targeted a supply escort for border-road construction; a link between the road and armed-group opposition is suggested by officials but unproven (CLM-BASE-062).",
+    "subject": "Infrastructure: contested",
+    "claim_type": "interpretation",
+    "event_date": "2026-12-03",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Motive is speculative in all sources.",
+    "contradictory_evidence": null,
+    "assessed_by": "A09",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-029",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Opposition to border road construction may be a factor, per some sources",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-BASE-030",
+        "direction": "supports",
+        "excerpt": "[paraphrase] Unnamed law enforcement believe aim may have been obstructing road construction",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-PE-007",
+    "statement": "Tobacco has displaced jhum and food crops in parts of Bandarban: BBS data show tobacco area rising from 127 hectares (1995-96) to over 1,437 hectares (2007-08), and in Alikadam it covers an estimated 85-90% of cultivable land at peak season; curing kilns are a major driver of fuelwood extraction.",
+    "subject": "Agriculture: tobacco",
+    "claim_type": "fact",
+    "event_date": "1995-2026",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "One detailed feature (direct) citing BBS data and field reporting; the 85-90% figure is the feature's estimate.",
+    "contradictory_evidence": null,
+    "assessed_by": "A09",
+    "evidence": [
+      {
+        "source_id": "SRC-PE-007",
+        "direction": "supports",
+        "excerpt": "tobacco cultivation in Bandarban district grew from 127 hectares in 1995–96 to over 1,437 hectares by 2007–08, an elevenfold increase in 12 years.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-PE-007",
+        "direction": "supports",
+        "excerpt": "In Alikadam upazila, Bandarban, commercial tobacco now covers an estimated 85% to 90% of cultivable land at peak season.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-PE-008",
+    "statement": "Methamphetamine (yaba) enters Bangladesh through the Bandarban-Myanmar border in large quantities: BGB reported seizing 2.1 million tablets nationally in July 2026 and repeated six-figure seizures at Naikhongchhari; no seizure report located links the trade to the Arakan Army or to CHT armed groups.",
+    "subject": "Illicit economy: narcotics",
+    "claim_type": "fact",
+    "event_date": "2026",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "BGB figures via news agencies (search summary; derivative of BGB releases). The absence of an AA link is a finding of this search only.",
+    "contradictory_evidence": null,
+    "assessed_by": "A09",
+    "evidence": [
+      {
+        "source_id": "SRC-PE-008",
+        "direction": "supports",
+        "excerpt": "search summary: BGB seized 2,110,258 yaba tablets in July alone ... Naikhongchhari battalion seized about 100,000 tablets",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-PE-009",
+    "statement": "Tourism growth is contested over land and control: a 2025 study of Sajek reports exclusion of Tripura and Lusai residents from planning and some displacement; a 2015 study cited in the Daily Star reported 1,700 acres allocated for resorts and over 700 Jumma families evicted from 26 villages.",
+    "subject": "Tourism",
+    "claim_type": "interpretation",
+    "event_date": "2015-2025",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Academic study and an opinion column, both via search summaries; the 2015 figures not traced to the original study.",
+    "contradictory_evidence": null,
+    "assessed_by": "A09",
+    "evidence": [
+      {
+        "source_id": "SRC-PE-009",
+        "direction": "supports",
+        "excerpt": "search summary: political exclusion manifested through lack of involvement in tourism planning, forced displacement",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-PE-010",
+        "direction": "supports",
+        "excerpt": "search summary: 1,700 acres of land had been allocated to build tourist resorts, resulting in the eviction of more than 700 Jumma families from 26 villages",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-PE-010",
+    "statement": "The Army's own commercial and welfare bodies are reported as investors in CHT tourism (Sena Kalyan Trust in the Chimbuk hotel per PCJSS; the Daily Star reported the 69th Brigade as joint-venture partner); the hotel company says land was leased lawfully from the Bandarban Hill District Council for an 8% share.",
+    "subject": "Military and economy",
+    "claim_type": "allegation",
+    "event_date": "2020-2026",
+    "verification_status": "contested",
+    "confidence": "low",
+    "confidence_rationale": "Different sources name different Army entities; the company's lease claim and the critics' view that the council did not own the land conflict (search summaries and PCJSS).",
+    "contradictory_evidence": null,
+    "assessed_by": "A09",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "joint investment of Bangladesh Army's corporate institution 'Sena Kalyan Trust' and the controversial Sikdar Group (R&R Holdings)",
+        "page_reference": "p.43 (D.9)"
+      },
+      {
+        "source_id": "SRC-LAND-002",
+        "direction": "contradicts",
+        "excerpt": "We are constructing the five-star hotel in Bandarban with proper documentation.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-PE-011",
+    "statement": "Household poverty in the hill districts has been reported at around 39-41% of households (Bandarban 39%, Rangamati 40%, Khagrachhari 41%, survey year unclear), against a national poverty rate of 18.7% in HIES 2022; no district-level HIES 2022 figures for the CHT were located.",
+    "subject": "Poverty",
+    "claim_type": "estimate",
+    "event_date": "2020/2022",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Search summaries; the two figures use different measures and years and are not directly comparable.",
+    "contradictory_evidence": null,
+    "assessed_by": "A09",
+    "evidence": [
+      {
+        "source_id": "SRC-PE-011",
+        "direction": "supports",
+        "excerpt": "search summary: poor-household shares of 39% in Bandarban, 40% in Rangamati and 41% in Khagrachhari",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-PE-012",
+    "statement": "Cross-border trade with Myanmar through Teknaf has been disrupted since the AA took control of the border (halted from April 2025 amid AA 'tax' demands), while Crisis Group judges the AA depends partly on trade with Bangladesh; formal trade has thus become a bargaining point.",
+    "subject": "Border trade",
+    "claim_type": "interpretation",
+    "event_date": "2025-2026",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Built on MMR claims CLM-MMR-037 and CLM-MMR-075; no new data.",
+    "contradictory_evidence": null,
+    "assessed_by": "A09",
+    "evidence": [
+      {
+        "source_id": "SRC-MMR-045",
+        "direction": "supports",
+        "excerpt": "Why should we pay taxes to a rebel group?",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-MMR-001",
+        "direction": "supports",
+        "excerpt": "To some extent, it is reliant on trade with these countries for its proto-state",
+        "page_reference": null
+      }
+    ]
+  }
+]

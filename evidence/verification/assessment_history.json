@@ -1,0 +1,162 @@
+[
+  {
+    "claim_id": "CLM-STATE-035",
+    "changed_at": "2026-12-15",
+    "changed_by": "A04",
+    "old_verification_status": "corroborated",
+    "new_verification_status": "reported",
+    "old_confidence": "medium",
+    "new_confidence": "medium",
+    "reason": "Stage 2.5 finding A-07 / Stage 4.5 F-3: graded corroborated on one distinct work; methodology §3 requires two or more independent sources. No second independent source was found in the Milestone 2 searches. Regraded to reported; confidence unchanged."
+  },
+  {
+    "claim_id": "CLM-STATE-058",
+    "changed_at": "2026-12-15",
+    "changed_by": "A04",
+    "old_verification_status": "reported",
+    "new_verification_status": "reported",
+    "old_confidence": "medium",
+    "new_confidence": "medium",
+    "reason": "A-15: claim_type 'allegation' was a coding slip for a party's own count; changed to official_statement. Status and confidence unchanged. Old claim_type: allegation."
+  },
+  {
+    "claim_id": "CLM-BASE-005",
+    "changed_at": "2026-12-15",
+    "changed_by": "A10",
+    "old_verification_status": "reported",
+    "new_verification_status": "verified",
+    "old_confidence": "low",
+    "new_confidence": "high",
+    "reason": "F-3 / A-01: origin confirmed as the PCJSS supplementary statement (SRC-ORG-002), opened by A03 and re-opened by A11 on 2026-12-12. Verified as a PCJSS statement; the figures' accuracy is not thereby established."
+  },
+  {
+    "claim_id": "CLM-BASE-015",
+    "changed_at": "2026-12-15",
+    "changed_by": "A10",
+    "old_verification_status": "reported",
+    "new_verification_status": "contested",
+    "old_confidence": "medium",
+    "new_confidence": "low",
+    "reason": "F-3 / A-02: three directly opened reports attribute 25/18/29 to the Santu Larma-led PCJSS and one to the M.N. Larma faction; the figure is in neither written PCJSS document. Attribution contested."
+  },
+  {
+    "claim_id": "CLM-COMM-020",
+    "changed_at": "2026-12-15",
+    "changed_by": "A02",
+    "old_verification_status": "corroborated",
+    "new_verification_status": "reported",
+    "old_confidence": "high",
+    "new_confidence": "high",
+    "reason": "Stage 2.5 finding A-07 / Stage 4.5 F-3: graded corroborated on one distinct work; methodology §3 requires two or more independent sources. No second independent source was found in the Milestone 2 searches. Regraded to reported; confidence unchanged."
+  },
+  {
+    "claim_id": "CLM-COMM-021",
+    "changed_at": "2026-12-15",
+    "changed_by": "A02",
+    "old_verification_status": "corroborated",
+    "new_verification_status": "reported",
+    "old_confidence": "medium",
+    "new_confidence": "medium",
+    "reason": "Stage 2.5 finding A-07 / Stage 4.5 F-3: graded corroborated on one distinct work; methodology §3 requires two or more independent sources. No second independent source was found in the Milestone 2 searches. Regraded to reported; confidence unchanged."
+  },
+  {
+    "claim_id": "CLM-COMM-037",
+    "changed_at": "2026-12-15",
+    "changed_by": "A02",
+    "old_verification_status": "corroborated",
+    "new_verification_status": "reported",
+    "old_confidence": "high",
+    "new_confidence": "high",
+    "reason": "Stage 2.5 finding A-07 / Stage 4.5 F-3: graded corroborated on one distinct work; methodology §3 requires two or more independent sources. No second independent source was found in the Milestone 2 searches. Regraded to reported; confidence unchanged."
+  },
+  {
+    "claim_id": "CLM-COMM-051",
+    "changed_at": "2026-12-15",
+    "changed_by": "A02",
+    "old_verification_status": "corroborated",
+    "new_verification_status": "reported",
+    "old_confidence": "medium",
+    "new_confidence": "medium",
+    "reason": "Stage 2.5 finding A-07 / Stage 4.5 F-3: graded corroborated on one distinct work; methodology §3 requires two or more independent sources. No second independent source was found in the Milestone 2 searches. Regraded to reported; confidence unchanged."
+  },
+  {
+    "claim_id": "CLM-COMM-055",
+    "changed_at": "2026-12-15",
+    "changed_by": "A02",
+    "old_verification_status": "verified",
+    "new_verification_status": "verified",
+    "old_confidence": "high",
+    "new_confidence": "high",
+    "reason": "F-2: statement text named the contested upazila '(Bilaichhari, Rangamati)' as fact; replaced with a pointer to CLM-BASE-030. Old text kept in this note. Status unchanged. Previous statement: After the 3 December 2026 attack near Hatichhara Para (Bilaichhari, Rangamati), the Bawm Social Council rejected responsibility for KNF actions, condemned attacks on security forces, demanded release of three hostages and warned against renewed collective persecution."
+  },
+  {
+    "claim_id": "CLM-COMM-056",
+    "changed_at": "2026-12-15",
+    "changed_by": "A02",
+    "old_verification_status": "corroborated",
+    "new_verification_status": "reported",
+    "old_confidence": "medium",
+    "new_confidence": "medium",
+    "reason": "Stage 2.5 finding A-07 / Stage 4.5 F-3: graded corroborated on one distinct work; methodology §3 requires two or more independent sources. No second independent source was found in the Milestone 2 searches. Regraded to reported; confidence unchanged."
+  },
+  {
+    "claim_id": "CLM-COMM-058",
+    "changed_at": "2026-12-15",
+    "changed_by": "A02",
+    "old_verification_status": "unverified",
+    "new_verification_status": "verified",
+    "old_confidence": "low",
+    "new_confidence": "medium",
+    "reason": "A-19 / U-7 harmonisation: the statement is graded as a statement (verified as said, matching BASE and ORG); its content remains unverified with insufficient evidence (CLM-BASE-045). Confidence medium because the claim text also asserts that no verifiable information has been published, which rests on this project's searches."
+  },
+  {
+    "claim_id": "CLM-COMM-060",
+    "changed_at": "2026-12-15",
+    "changed_by": "A02",
+    "old_verification_status": "corroborated",
+    "new_verification_status": "reported",
+    "old_confidence": "medium",
+    "new_confidence": "medium",
+    "reason": "Stage 2.5 finding A-07 / Stage 4.5 F-3: graded corroborated on one distinct work; methodology §3 requires two or more independent sources. No second independent source was found in the Milestone 2 searches. Regraded to reported; confidence unchanged."
+  },
+  {
+    "claim_id": "CLM-MMR-070",
+    "changed_at": "2026-12-15",
+    "changed_by": "A06",
+    "old_verification_status": "reported",
+    "new_verification_status": "verified",
+    "old_confidence": "medium",
+    "new_confidence": "medium",
+    "reason": "A-19 / U-7 harmonisation: graded as a statement (verified as said; also CLM-BASE-044). The content (support, training, weapons from two countries) remains unverified."
+  },
+  {
+    "claim_id": "CLM-ORG-006",
+    "changed_at": "2026-12-15",
+    "changed_by": "A03",
+    "old_verification_status": "corroborated",
+    "new_verification_status": "reported",
+    "old_confidence": "medium",
+    "new_confidence": "medium",
+    "reason": "Stage 2.5 finding A-07 / Stage 4.5 F-3: graded corroborated on one distinct work; methodology §3 requires two or more independent sources. No second independent source was found in the Milestone 2 searches. Regraded to reported; confidence unchanged."
+  },
+  {
+    "claim_id": "CLM-ORG-039",
+    "changed_at": "2026-12-15",
+    "changed_by": "A03",
+    "old_verification_status": "corroborated",
+    "new_verification_status": "reported",
+    "old_confidence": "high",
+    "new_confidence": "high",
+    "reason": "Stage 2.5 finding A-07 / Stage 4.5 F-3: graded corroborated on one distinct work; methodology §3 requires two or more independent sources. No second independent source was found in the Milestone 2 searches. Regraded to reported; confidence unchanged."
+  },
+  {
+    "claim_id": "CLM-ORG-084",
+    "changed_at": "2026-12-15",
+    "changed_by": "A03",
+    "old_verification_status": "corroborated",
+    "new_verification_status": "reported",
+    "old_confidence": "medium",
+    "new_confidence": "medium",
+    "reason": "Stage 2.5 finding A-07 / Stage 4.5 F-3: graded corroborated on one distinct work; methodology §3 requires two or more independent sources. No second independent source was found in the Milestone 2 searches. Regraded to reported; confidence unchanged."
+  }
+]

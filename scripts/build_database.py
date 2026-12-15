@@ -139,6 +139,20 @@ def main():
         for e in load(path):
             insert(conn, "estimates", e, "estimate")
 
+    # Assessment changes (methodology §8: never overwrite; every regrade is logged here)
+    hist_path = os.path.join(ev, "verification", "assessment_history.json")
+    if os.path.exists(hist_path):
+        for h in load(hist_path):
+            for f in ("old_verification_status", "new_verification_status"):
+                h[f] = check_vocab("history", h.get("claim_id"), "verification_status", h.get(f))
+            for f in ("old_confidence", "new_confidence"):
+                h[f] = check_vocab("history", h.get("claim_id"), "confidence", h.get(f))
+            if insert(conn, "claim_assessment_history", h, "history"):
+                counts["claim_assessment_history"] = counts.get("claim_assessment_history", 0) + 1
+            cur = conn.execute("SELECT verification_status, confidence FROM claims WHERE claim_id=?", (h["claim_id"],)).fetchone()
+            if cur is None:
+                problems.append(f"history {h['claim_id']}: unknown claim")
+
     for path in sorted(glob.glob(os.path.join(ROOT, "research", "**", "accord_provisions.json"), recursive=True)):
         for p in load(path):
             insert(conn, "accord_provisions", p, "provision")
@@ -166,7 +180,7 @@ def main():
     # Exports
     exp = os.path.join(ROOT, "database", "exports")
     os.makedirs(exp, exist_ok=True)
-    for table in ("sources", "claims", "evidence", "actors", "actor_aliases", "events", "event_participants",
+    for table in ("sources", "claims", "evidence", "claim_assessment_history", "actors", "actor_aliases", "events", "event_participants",
                   "actor_relationships", "estimates", "accord_provisions", "locations", "tasks", "reports"):
         cur = conn.execute(f"SELECT * FROM {table}")
         with open(os.path.join(exp, f"{table}.csv"), "w", newline="", encoding="utf-8") as f:
