@@ -13,7 +13,7 @@ Each row gives the earliest recorded date, the event, its verification status an
 | 1947-1971: Pakistan period | 9 | 3 | 3 | 2 | 1 | 0 | HIST 9 |
 | 1972-1997: Constitution, insurgency and the Accord | 30 | 4 | 13 | 6 | 6 | 1 | HIST 24, HR 2, LAND 1, ORG 2, STATE 4 |
 | 1998-2008: Accord institutions | 11 | 1 | 2 | 7 | 1 | 0 | CHR 2, HIST 5, LAND 1, ORG 3, STATE 4 |
-| 2009-2016: Partial implementation and court challenges | 12 | 3 | 5 | 2 | 2 | 0 | CHR 2, HIST 4, HR 1, LAND 1, MMR 1, STATE 5 |
+| 2009-2016: Partial implementation and court challenges | 12 | 3 | 4 | 3 | 2 | 0 | CHR 2, HIST 4, HR 1, LAND 1, MMR 1, STATE 5 |
 | 2017-2022: Rohingya influx, factional violence, KNF | 10 | 0 | 4 | 4 | 2 | 0 | CHR 1, HR 1, LAND 1, MMR 2, ORG 3, PE 1, STATE 1 |
 | 2023-2026: Bawm crisis, transition, Arakan Army frontier | 59 | 11 | 18 | 21 | 8 | 1 | BASE 16, GEO 7, HIST 4, HR 2, LAND 2, MMR 17, ORG 7, PE 1, STATE 6 |
 
@@ -122,7 +122,7 @@ These clusters hold records that give different exact dates for what appears to 
 | 2010-02-19 | Baghaihat arson, Sajek | communal | disputed_attribution | EVT-2010-HR-01 | SRC-HR-016 |
 | 2010-04-13 | HC declares RC Act unconstitutional | legal | corroborated | EVT-2010-HIST-01, EVT-2010-STATE-01 | SRC-STATE-006 |
 | 2010-12-08 | BDR renamed Border Guard Bangladesh | legal | verified | EVT-2010-STATE-02 | SRC-STATE-023 |
-| 2011-04-17 | Ramgarh clashes and arson | communal | corroborated | EVT-2011-CHR-01 | SRC-CHR-003 |
+| 2011-04-17 | Ramgarh clashes and arson | communal | reported | EVT-2011-CHR-01 | SRC-CHR-003 |
 | 2011-06 | Fifteenth Amendment Article 23A | legal | corroborated | EVT-2011-HIST-01 | - |
 | 2013-08-03 | Taindong (Matiranga) attack | communal | corroborated | EVT-2013-CHR-01 | SRC-CHR-004, SRC-CHR-005 |
 | 2015-01-07 | MoHA 11-point CHT directive | administrative | corroborated | EVT-2015-STATE-01 | SRC-STATE-024, SRC-STATE-026 |

@@ -72,6 +72,8 @@ paper_section,subsection,cited_id,id_kind,evidence_prefix,claim_type,verificatio
 "3. Origins, 1860–1997","3.4 Insurgency, settlement and massacres",CLM-HIST-058,claim,HIST,allegation,disputed_attribution,medium
 "3. Origins, 1860–1997","3.4 Insurgency, settlement and massacres",CLM-HIST-059,claim,HIST,estimate,contested,low
 "3. Origins, 1860–1997","3.4 Insurgency, settlement and massacres",CLM-HIST-060,claim,HIST,fact,reported,medium
+"3. Origins, 1860–1997","3.4 Insurgency, settlement and massacres",CLM-HR-008,claim,HR,fact,reported,medium
+"3. Origins, 1860–1997","3.4 Insurgency, settlement and massacres",CLM-HR-009,claim,HR,allegation,unverified,low
 "3. Origins, 1860–1997","3.4 Insurgency, settlement and massacres",CLM-HIST-048,claim,HIST,official_statement,reported,medium
 "3. Origins, 1860–1997","3.4 Insurgency, settlement and massacres",CLM-HIST-052,claim,HIST,fact,corroborated,medium
 "3. Origins, 1860–1997","3.4 Insurgency, settlement and massacres",CLM-HIST-049,claim,HIST,fact,corroborated,high
@@ -113,13 +115,13 @@ paper_section,subsection,cited_id,id_kind,evidence_prefix,claim_type,verificatio
 4. The Accord and its contested implementation,4.2 The headline figures,CLM-COMM-041,claim,COMM,official_statement,contested,high
 4. The Accord and its contested implementation,4.2 The headline figures,SRC-STATE-037,source,STATE,,,
 4. The Accord and its contested implementation,4.2 The headline figures,SRC-STATE-038,source,STATE,,,
-4. The Accord and its contested implementation,4.2 The headline figures,CLM-STATE-058,claim,STATE,allegation,reported,medium
+4. The Accord and its contested implementation,4.2 The headline figures,CLM-STATE-058,claim,STATE,official_statement,reported,medium
 4. The Accord and its contested implementation,4.2 The headline figures,CLM-BASE-014,claim,BASE,official_statement,reported,medium
 4. The Accord and its contested implementation,4.2 The headline figures,SRC-BASE-006,source,BASE,,,
 4. The Accord and its contested implementation,4.2 The headline figures,SRC-ORG-002,source,ORG,,,
-4. The Accord and its contested implementation,4.2 The headline figures,CLM-BASE-015,claim,BASE,interpretation,reported,medium
+4. The Accord and its contested implementation,4.2 The headline figures,CLM-BASE-015,claim,BASE,interpretation,contested,low
 4. The Accord and its contested implementation,4.2 The headline figures,CLM-ORG-012,claim,ORG,official_statement,verified,high
-4. The Accord and its contested implementation,4.2 The headline figures,CLM-BASE-005,claim,BASE,official_statement,reported,low
+4. The Accord and its contested implementation,4.2 The headline figures,CLM-BASE-005,claim,BASE,official_statement,verified,high
 4. The Accord and its contested implementation,4.3 The quantitative comparison,CLM-BASE-006,claim,BASE,official_statement,reported,low
 4. The Accord and its contested implementation,4.3 The quantitative comparison,CLM-STATE-054,claim,STATE,official_statement,reported,medium
 4. The Accord and its contested implementation,4.3 The quantitative comparison,CLM-STATE-055,claim,STATE,fact,verified,high
@@ -166,7 +168,7 @@ paper_section,subsection,cited_id,id_kind,evidence_prefix,claim_type,verificatio
 5. State and security institutions,5.4 Civil institutions,CLM-STATE-030,claim,STATE,fact,verified,high
 5. State and security institutions,5.4 Civil institutions,CLM-STATE-031,claim,STATE,fact,verified,high
 5. State and security institutions,5.4 Civil institutions,CLM-STATE-034,claim,STATE,fact,verified,high
-5. State and security institutions,5.4 Civil institutions,CLM-STATE-035,claim,STATE,fact,corroborated,medium
+5. State and security institutions,5.4 Civil institutions,CLM-STATE-035,claim,STATE,fact,reported,medium
 5. State and security institutions,5.4 Civil institutions,CLM-STATE-036,claim,STATE,fact,contested,medium
 5. State and security institutions,5.4 Civil institutions,CLM-STATE-037,claim,STATE,fact,corroborated,high
 5. State and security institutions,5.4 Civil institutions,CLM-STATE-038,claim,STATE,fact,corroborated,medium
@@ -217,7 +219,7 @@ paper_section,subsection,cited_id,id_kind,evidence_prefix,claim_type,verificatio
 "6. Communities, representation and fragmentation",6.3 Customary and elected institutions,CLM-COMM-033,claim,COMM,fact,verified,high
 "6. Communities, representation and fragmentation",6.3 Customary and elected institutions,CLM-COMM-035,claim,COMM,fact,corroborated,high
 "6. Communities, representation and fragmentation",6.3 Customary and elected institutions,CLM-COMM-036,claim,COMM,fact,corroborated,medium
-"6. Communities, representation and fragmentation",6.3 Customary and elected institutions,CLM-COMM-037,claim,COMM,fact,corroborated,high
+"6. Communities, representation and fragmentation",6.3 Customary and elected institutions,CLM-COMM-037,claim,COMM,fact,reported,high
 "6. Communities, representation and fragmentation",6.3 Customary and elected institutions,CLM-COMM-039,claim,COMM,interpretation,verified,high
 "6. Communities, representation and fragmentation",6.3 Customary and elected institutions,CLM-COMM-042,claim,COMM,interpretation,reported,low
 "6. Communities, representation and fragmentation",6.4 Bengali residents' organisations,CLM-COMM-045,claim,COMM,official_statement,corroborated,high
@@ -228,13 +230,13 @@ paper_section,subsection,cited_id,id_kind,evidence_prefix,claim_type,verificatio
 "6. Communities, representation and fragmentation",6.4 Bengali residents' organisations,CLM-HIST-081,claim,HIST,interpretation,reported,medium
 "6. Communities, representation and fragmentation",6.4 Bengali residents' organisations,CLM-ORG-082,claim,ORG,allegation,unverified,low
 "6. Communities, representation and fragmentation",6.4 Bengali residents' organisations,CLM-BASE-025,claim,BASE,fact,reported,low
-"6. Communities, representation and fragmentation",6.4 Bengali residents' organisations,CLM-COMM-060,claim,COMM,fact,corroborated,medium
+"6. Communities, representation and fragmentation",6.4 Bengali residents' organisations,CLM-COMM-060,claim,COMM,fact,reported,medium
 "6. Communities, representation and fragmentation",6.4 Bengali residents' organisations,CLM-HIST-076,claim,HIST,fact,reported,medium
 "6. Communities, representation and fragmentation",6.4 Bengali residents' organisations,CLM-COMM-061,claim,COMM,allegation,unverified,low
 "6. Communities, representation and fragmentation",6.4 Bengali residents' organisations,CLM-STATE-068,claim,STATE,fact,reported,medium
 "6. Communities, representation and fragmentation",6.5 Smaller communities and intra-hill tensions,CLM-COMM-034,claim,COMM,fact,verified,high
 "6. Communities, representation and fragmentation",6.5 Smaller communities and intra-hill tensions,CLM-COMM-057,claim,COMM,official_statement,reported,medium
-"6. Communities, representation and fragmentation",6.5 Smaller communities and intra-hill tensions,CLM-COMM-056,claim,COMM,fact,corroborated,medium
+"6. Communities, representation and fragmentation",6.5 Smaller communities and intra-hill tensions,CLM-COMM-056,claim,COMM,fact,reported,medium
 "6. Communities, representation and fragmentation",6.5 Smaller communities and intra-hill tensions,CLM-COMM-059,claim,COMM,allegation,contested,medium
 "6. Communities, representation and fragmentation",6.5 Smaller communities and intra-hill tensions,CLM-BASE-066,claim,BASE,allegation,disputed_attribution,low
 "6. Communities, representation and fragmentation",6.5 Smaller communities and intra-hill tensions,CLM-COMM-004,claim,COMM,fact,verified,high
@@ -243,7 +245,7 @@ paper_section,subsection,cited_id,id_kind,evidence_prefix,claim_type,verificatio
 "6. Communities, representation and fragmentation","6.6 The Bawm community, 2022–2026",SRC-COMM-031,source,COMM,,,
 "6. Communities, representation and fragmentation","6.6 The Bawm community, 2022–2026",CLM-COMM-050,claim,COMM,fact,reported,medium
 "6. Communities, representation and fragmentation","6.6 The Bawm community, 2022–2026",SRC-COMM-032,source,COMM,,,
-"6. Communities, representation and fragmentation","6.6 The Bawm community, 2022–2026",CLM-COMM-051,claim,COMM,fact,corroborated,medium
+"6. Communities, representation and fragmentation","6.6 The Bawm community, 2022–2026",CLM-COMM-051,claim,COMM,fact,reported,medium
 "6. Communities, representation and fragmentation","6.6 The Bawm community, 2022–2026",CLM-COMM-052,claim,COMM,allegation,contested,low
 "6. Communities, representation and fragmentation","6.6 The Bawm community, 2022–2026",CLM-COMM-053,claim,COMM,estimate,contested,low
 "6. Communities, representation and fragmentation","6.6 The Bawm community, 2022–2026",CLM-BASE-053,claim,BASE,fact,reported,medium
@@ -261,7 +263,7 @@ paper_section,subsection,cited_id,id_kind,evidence_prefix,claim_type,verificatio
 7. Armed and political organisations: documented conduct versus allegation,7.1 The organisations,CLM-ORG-054,claim,ORG,official_statement,reported,medium
 7. Armed and political organisations: documented conduct versus allegation,7.1 The organisations,CLM-ORG-055,claim,ORG,estimate,contested,low
 7. Armed and political organisations: documented conduct versus allegation,7.1 The organisations,CLM-ORG-060,claim,ORG,fact,contested,low
-7. Armed and political organisations: documented conduct versus allegation,7.2 Documented conduct and events,CLM-ORG-039,claim,ORG,fact,corroborated,high
+7. Armed and political organisations: documented conduct versus allegation,7.2 Documented conduct and events,CLM-ORG-039,claim,ORG,fact,reported,high
 7. Armed and political organisations: documented conduct versus allegation,7.2 Documented conduct and events,CLM-ORG-040,claim,ORG,fact,disputed_attribution,medium
 7. Armed and political organisations: documented conduct versus allegation,7.2 Documented conduct and events,CLM-ORG-041,claim,ORG,fact,disputed_attribution,medium
 7. Armed and political organisations: documented conduct versus allegation,7.2 Documented conduct and events,CLM-ORG-049,claim,ORG,fact,disputed_attribution,low
@@ -374,8 +376,8 @@ paper_section,subsection,cited_id,id_kind,evidence_prefix,claim_type,verificatio
 9. December 2026: the implementation dispute and Hatichhara,"9.2 The Hatichhara incident, 3 December 2026",CLM-BASE-045,claim,BASE,allegation,unverified,insufficient_evidence
 9. December 2026: the implementation dispute and Hatichhara,"9.2 The Hatichhara incident, 3 December 2026",CLM-ORG-073,claim,ORG,allegation,unverified,insufficient_evidence
 9. December 2026: the implementation dispute and Hatichhara,"9.2 The Hatichhara incident, 3 December 2026",CLM-ORG-072,claim,ORG,official_statement,verified,high
-9. December 2026: the implementation dispute and Hatichhara,"9.2 The Hatichhara incident, 3 December 2026",CLM-MMR-070,claim,MMR,official_statement,reported,medium
-9. December 2026: the implementation dispute and Hatichhara,"9.2 The Hatichhara incident, 3 December 2026",CLM-COMM-058,claim,COMM,official_statement,unverified,low
+9. December 2026: the implementation dispute and Hatichhara,"9.2 The Hatichhara incident, 3 December 2026",CLM-MMR-070,claim,MMR,official_statement,verified,medium
+9. December 2026: the implementation dispute and Hatichhara,"9.2 The Hatichhara incident, 3 December 2026",CLM-COMM-058,claim,COMM,official_statement,verified,medium
 9. December 2026: the implementation dispute and Hatichhara,"9.2 The Hatichhara incident, 3 December 2026",CLM-BASE-049,claim,BASE,allegation,unverified,low
 9. December 2026: the implementation dispute and Hatichhara,"9.2 The Hatichhara incident, 3 December 2026",CLM-BASE-037,claim,BASE,official_statement,corroborated,high
 9. December 2026: the implementation dispute and Hatichhara,"9.2 The Hatichhara incident, 3 December 2026",CLM-BASE-047,claim,BASE,official_statement,corroborated,high
@@ -388,86 +390,167 @@ paper_section,subsection,cited_id,id_kind,evidence_prefix,claim_type,verificatio
 9. December 2026: the implementation dispute and Hatichhara,"9.2 The Hatichhara incident, 3 December 2026",SRC-BASE-044,source,BASE,,,
 9. December 2026: the implementation dispute and Hatichhara,"9.2 The Hatichhara incident, 3 December 2026",CLM-ORG-056,claim,ORG,official_statement,verified,high
 9. December 2026: the implementation dispute and Hatichhara,"9.2 The Hatichhara incident, 3 December 2026",CLM-BASE-063,claim,BASE,estimate,reported,medium
-10. Competing interpretations of why conflict has continued,,SRC-BASE-001,source,BASE,,,
-10. Competing interpretations of why conflict has continued,,CLM-COMM-039,claim,COMM,interpretation,verified,high
-10. Competing interpretations of why conflict has continued,,CLM-STATE-034,claim,STATE,fact,verified,high
-10. Competing interpretations of why conflict has continued,,CLM-STATE-047,claim,STATE,fact,corroborated,medium
-10. Competing interpretations of why conflict has continued,,CLM-STATE-048,claim,STATE,fact,corroborated,medium
-10. Competing interpretations of why conflict has continued,,CLM-STATE-014,claim,STATE,fact,reported,medium
-10. Competing interpretations of why conflict has continued,,CLM-STATE-004,claim,STATE,official_statement,verified,high
-10. Competing interpretations of why conflict has continued,,CLM-STATE-035,claim,STATE,fact,corroborated,medium
-10. Competing interpretations of why conflict has continued,,CLM-STATE-056,claim,STATE,official_statement,verified,high
-10. Competing interpretations of why conflict has continued,,CLM-STATE-020,claim,STATE,official_statement,verified,medium
-10. Competing interpretations of why conflict has continued,,CLM-BASE-027,claim,BASE,fact,corroborated,high
-10. Competing interpretations of why conflict has continued,,CLM-BASE-028,claim,BASE,fact,corroborated,high
-10. Competing interpretations of why conflict has continued,,CLM-ORG-064,claim,ORG,fact,corroborated,high
-10. Competing interpretations of why conflict has continued,,CLM-ORG-039,claim,ORG,fact,corroborated,high
-10. Competing interpretations of why conflict has continued,,CLM-STATE-074,claim,STATE,official_statement,verified,medium
-10. Competing interpretations of why conflict has continued,,CLM-ORG-046,claim,ORG,allegation,unverified,low
-10. Competing interpretations of why conflict has continued,,CLM-ORG-048,claim,ORG,estimate,unverified,low
-10. Competing interpretations of why conflict has continued,,CLM-STATE-061,claim,STATE,interpretation,corroborated,medium
-10. Competing interpretations of why conflict has continued,,CLM-STATE-062,claim,STATE,fact,reported,medium
-10. Competing interpretations of why conflict has continued,,CLM-COMM-045,claim,COMM,official_statement,corroborated,high
-10. Competing interpretations of why conflict has continued,,CLM-COMM-047,claim,COMM,official_statement,reported,medium
-10. Competing interpretations of why conflict has continued,,CLM-HIST-078,claim,HIST,interpretation,reported,low
-10. Competing interpretations of why conflict has continued,,CLM-HIST-072,claim,HIST,fact,corroborated,medium
-10. Competing interpretations of why conflict has continued,,CLM-HIST-074,claim,HIST,fact,verified,high
-10. Competing interpretations of why conflict has continued,,CLM-COMM-043,claim,COMM,fact,reported,medium
-10. Competing interpretations of why conflict has continued,,CLM-STATE-049,claim,STATE,fact,corroborated,medium
-10. Competing interpretations of why conflict has continued,,CLM-HIST-045,claim,HIST,interpretation,reported,medium
-10. Competing interpretations of why conflict has continued,,CLM-HIST-030,claim,HIST,interpretation,reported,medium
-10. Competing interpretations of why conflict has continued,,SRC-HIST-021,source,HIST,,,
-10. Competing interpretations of why conflict has continued,,CLM-HIST-025,claim,HIST,estimate,corroborated,high
-10. Competing interpretations of why conflict has continued,,CLM-HIST-040,claim,HIST,estimate,corroborated,medium
-10. Competing interpretations of why conflict has continued,,CLM-HIST-080,claim,HIST,interpretation,reported,medium
-10. Competing interpretations of why conflict has continued,,CLM-HIST-039,claim,HIST,interpretation,reported,medium
-10. Competing interpretations of why conflict has continued,,CLM-HIST-037,claim,HIST,fact,corroborated,high
-10. Competing interpretations of why conflict has continued,,CLM-COMM-017,claim,COMM,fact,verified,high
-10. Competing interpretations of why conflict has continued,,CLM-COMM-022,claim,COMM,official_statement,verified,high
-10. Competing interpretations of why conflict has continued,,CLM-ORG-047,claim,ORG,allegation,reported,low
-10. Competing interpretations of why conflict has continued,,CLM-ORG-040,claim,ORG,fact,disputed_attribution,medium
-10. Competing interpretations of why conflict has continued,,CLM-ORG-043,claim,ORG,estimate,reported,medium
-10. Competing interpretations of why conflict has continued,,CLM-ORG-014,claim,ORG,allegation,unverified,low
-10. Competing interpretations of why conflict has continued,,CLM-ORG-015,claim,ORG,allegation,unverified,low
-10. Competing interpretations of why conflict has continued,,CLM-ORG-016,claim,ORG,allegation,unverified,insufficient_evidence
-10. Competing interpretations of why conflict has continued,,CLM-COMM-057,claim,COMM,official_statement,reported,medium
-10. Competing interpretations of why conflict has continued,,CLM-COMM-034,claim,COMM,fact,verified,high
-10. Competing interpretations of why conflict has continued,,CLM-COMM-056,claim,COMM,fact,corroborated,medium
-10. Competing interpretations of why conflict has continued,,SRC-MMR-033,source,MMR,,,
-10. Competing interpretations of why conflict has continued,,CLM-BASE-044,claim,BASE,official_statement,verified,high
-10. Competing interpretations of why conflict has continued,,CLM-STATE-068,claim,STATE,fact,reported,medium
-10. Competing interpretations of why conflict has continued,,SRC-HIST-034,source,HIST,,,
-10. Competing interpretations of why conflict has continued,,CLM-HIST-079,claim,HIST,allegation,unverified,low
-10. Competing interpretations of why conflict has continued,,CLM-BASE-045,claim,BASE,allegation,unverified,insufficient_evidence
-10. Competing interpretations of why conflict has continued,,CLM-ORG-073,claim,ORG,allegation,unverified,insufficient_evidence
-10. Competing interpretations of why conflict has continued,,CLM-MMR-011,claim,MMR,fact,verified,high
-10. Competing interpretations of why conflict has continued,,CLM-MMR-056,claim,MMR,fact,reported,medium
-10. Competing interpretations of why conflict has continued,,CLM-MMR-075,claim,MMR,interpretation,reported,medium
-10. Competing interpretations of why conflict has continued,,CLM-MMR-036,claim,MMR,fact,corroborated,medium
-10. Competing interpretations of why conflict has continued,,CLM-MMR-037,claim,MMR,fact,reported,medium
-10. Competing interpretations of why conflict has continued,,CLM-MMR-035,claim,MMR,fact,disputed_attribution,medium
-10. Competing interpretations of why conflict has continued,,CLM-MMR-072,claim,MMR,interpretation,reported,medium
-11. What remains unknown,,CLM-BASE-006,claim,BASE,official_statement,reported,low
-11. What remains unknown,,CLM-STATE-014,claim,STATE,fact,reported,medium
-11. What remains unknown,,CLM-STATE-003,claim,STATE,interpretation,verified,high
-11. What remains unknown,,CLM-STATE-047,claim,STATE,fact,corroborated,medium
-11. What remains unknown,,CLM-STATE-032,claim,STATE,fact,corroborated,high
-11. What remains unknown,,CLM-COMM-028,claim,COMM,fact,corroborated,medium
-11. What remains unknown,,CLM-BASE-030,claim,BASE,fact,contested,high
-11. What remains unknown,,CLM-BASE-033,claim,BASE,official_statement,contested,low
-11. What remains unknown,,CLM-BASE-041,claim,BASE,fact,reported,low
-11. What remains unknown,,CLM-BASE-059,claim,BASE,fact,reported,medium
-11. What remains unknown,,CLM-BASE-045,claim,BASE,allegation,unverified,insufficient_evidence
-11. What remains unknown,,CLM-MMR-069,claim,MMR,allegation,unverified,insufficient_evidence
-11. What remains unknown,,CLM-HIST-056,claim,HIST,fact,reported,medium
-11. What remains unknown,,CLM-HIST-060,claim,HIST,fact,reported,medium
-11. What remains unknown,,CLM-HIST-046,claim,HIST,allegation,contested,medium
-11. What remains unknown,,CLM-HIST-035,claim,HIST,fact,contested,medium
-11. What remains unknown,,CLM-ORG-002,claim,ORG,fact,contested,medium
-11. What remains unknown,,CLM-ORG-034,claim,ORG,fact,contested,medium
-11. What remains unknown,,CLM-ORG-052,claim,ORG,fact,contested,medium
-11. What remains unknown,,CLM-COMM-006,claim,COMM,fact,contested,medium
-11. What remains unknown,,CLM-COMM-053,claim,COMM,estimate,contested,low
-11. What remains unknown,,CLM-MMR-016,claim,MMR,fact,reported,low
-11. What remains unknown,,CLM-MMR-038,claim,MMR,official_statement,reported,high
-11. What remains unknown,,CLM-HIST-048,claim,HIST,official_statement,reported,medium
+"10. Land, displacement and demography",10.1 The legal design and its operation,CLM-LAND-001,claim,LAND,fact,verified,high
+"10. Land, displacement and demography",10.1 The legal design and its operation,CLM-LAND-002,claim,LAND,official_statement,verified,high
+"10. Land, displacement and demography",10.1 The legal design and its operation,CLM-LAND-022,claim,LAND,interpretation,reported,medium
+"10. Land, displacement and demography",10.2 A Land Commission that has decided nothing,CLM-LAND-003,claim,LAND,fact,corroborated,high
+"10. Land, displacement and demography",10.2 A Land Commission that has decided nothing,CLM-LAND-004,claim,LAND,estimate,reported,medium
+"10. Land, displacement and demography",10.2 A Land Commission that has decided nothing,CLM-LAND-005,claim,LAND,fact,corroborated,high
+"10. Land, displacement and demography",10.2 A Land Commission that has decided nothing,CLM-LAND-006,claim,LAND,fact,corroborated,medium
+"10. Land, displacement and demography",10.2 A Land Commission that has decided nothing,CLM-LAND-007,claim,LAND,allegation,reported,medium
+"10. Land, displacement and demography",10.2 A Land Commission that has decided nothing,CLM-LAND-024,claim,LAND,fact,corroborated,medium
+"10. Land, displacement and demography",10.3 Displacement and settlement,CLM-LAND-014,claim,LAND,estimate,corroborated,medium
+"10. Land, displacement and demography",10.3 Displacement and settlement,CLM-LAND-013,claim,LAND,fact,reported,medium
+"10. Land, displacement and demography",10.3 Displacement and settlement,CLM-LAND-015,claim,LAND,estimate,contested,low
+"10. Land, displacement and demography",10.3 Displacement and settlement,CLM-LAND-016,claim,LAND,fact,reported,medium
+"10. Land, displacement and demography",10.3 Displacement and settlement,CLM-LAND-017,claim,LAND,official_statement,verified,high
+"10. Land, displacement and demography",10.3 Displacement and settlement,CLM-LAND-019,claim,LAND,interpretation,reported,medium
+"10. Land, displacement and demography",10.3 Displacement and settlement,CLM-LAND-018,claim,LAND,interpretation,reported,medium
+"10. Land, displacement and demography",10.4 New pressures on land,CLM-LAND-008,claim,LAND,estimate,contested,medium
+"10. Land, displacement and demography",10.4 New pressures on land,CLM-LAND-009,claim,LAND,official_statement,contested,medium
+"10. Land, displacement and demography",10.4 New pressures on land,CLM-LAND-023,claim,LAND,official_statement,verified,high
+"10. Land, displacement and demography",10.4 New pressures on land,CLM-LAND-011,claim,LAND,allegation,reported,medium
+"10. Land, displacement and demography",10.4 New pressures on land,CLM-LAND-012,claim,LAND,allegation,reported,low
+"10. Land, displacement and demography",10.4 New pressures on land,CLM-LAND-021,claim,LAND,fact,reported,medium
+11. Human rights and accountability,11.1 Impunity across communities,CLM-HR-016,claim,HR,interpretation,reported,medium
+11. Human rights and accountability,11.1 Impunity across communities,CLM-HR-001,claim,HR,fact,corroborated,high
+11. Human rights and accountability,11.1 Impunity across communities,CLM-HR-002,claim,HR,interpretation,corroborated,medium
+11. Human rights and accountability,11.1 Impunity across communities,CLM-HR-003,claim,HR,fact,corroborated,high
+11. Human rights and accountability,11.1 Impunity across communities,CLM-HR-008,claim,HR,fact,reported,medium
+11. Human rights and accountability,11.1 Impunity across communities,CLM-HR-009,claim,HR,allegation,unverified,low
+11. Human rights and accountability,11.2 The pattern since 2017,CLM-HR-007,claim,HR,fact,contested,medium
+11. Human rights and accountability,11.2 The pattern since 2017,CLM-HR-003,claim,HR,fact,corroborated,high
+11. Human rights and accountability,11.2 The pattern since 2017,CLM-HR-004,claim,HR,fact,disputed_attribution,medium
+11. Human rights and accountability,11.2 The pattern since 2017,CLM-HR-005,claim,HR,fact,contested,medium
+11. Human rights and accountability,11.2 The pattern since 2017,CLM-CHR-001,claim,CHR,allegation,reported,medium
+11. Human rights and accountability,11.2 The pattern since 2017,CLM-CHR-004,claim,CHR,fact,reported,medium
+11. Human rights and accountability,11.2 The pattern since 2017,CLM-CHR-006,claim,CHR,fact,corroborated,medium
+11. Human rights and accountability,11.2 The pattern since 2017,CLM-HR-010,claim,HR,fact,reported,medium
+11. Human rights and accountability,11.2 The pattern since 2017,CLM-HR-011,claim,HR,fact,reported,medium
+11. Human rights and accountability,11.2 The pattern since 2017,CLM-HR-012,claim,HR,estimate,reported,medium
+11. Human rights and accountability,11.2 The pattern since 2017,CLM-HR-013,claim,HR,fact,reported,medium
+11. Human rights and accountability,11.3 No neutral count,CLM-HR-015,claim,HR,interpretation,reported,medium
+11. Human rights and accountability,11.3 No neutral count,CLM-HR-014,claim,HR,allegation,unverified,low
+12. Political economy,,CLM-PE-001,claim,PE,estimate,unverified,low
+12. Political economy,,CLM-PE-003,claim,PE,official_statement,verified,high
+12. Political economy,,CLM-PE-002,claim,PE,allegation,reported,low
+12. Political economy,,CLM-PE-004,claim,PE,fact,verified,high
+12. Political economy,,CLM-PE-005,claim,PE,fact,corroborated,medium
+12. Political economy,,CLM-PE-006,claim,PE,interpretation,unverified,low
+12. Political economy,,CLM-PE-007,claim,PE,fact,reported,medium
+12. Political economy,,CLM-PE-009,claim,PE,interpretation,reported,low
+12. Political economy,,CLM-PE-010,claim,PE,allegation,contested,low
+12. Political economy,,CLM-PE-012,claim,PE,interpretation,reported,medium
+12. Political economy,,CLM-PE-008,claim,PE,fact,reported,medium
+12. Political economy,,CLM-PE-011,claim,PE,estimate,reported,low
+13. International dimensions,,CLM-GEO-015,claim,GEO,fact,reported,medium
+13. International dimensions,,CLM-GEO-004,claim,GEO,fact,corroborated,medium
+13. International dimensions,,CLM-GEO-005,claim,GEO,fact,reported,high
+13. International dimensions,,CLM-GEO-006,claim,GEO,fact,reported,medium
+13. International dimensions,,CLM-GEO-008,claim,GEO,interpretation,reported,medium
+13. International dimensions,,CLM-GEO-009,claim,GEO,official_statement,verified,high
+13. International dimensions,,CLM-GEO-010,claim,GEO,fact,corroborated,high
+13. International dimensions,,CLM-GEO-011,claim,GEO,official_statement,verified,medium
+13. International dimensions,,CLM-GEO-014,claim,GEO,fact,reported,medium
+13. International dimensions,,CLM-GEO-002,claim,GEO,interpretation,corroborated,high
+13. International dimensions,,CLM-GEO-001,claim,GEO,official_statement,verified,high
+13. International dimensions,,CLM-GEO-018,claim,GEO,interpretation,unverified,insufficient_evidence
+13. International dimensions,,CLM-GEO-016,claim,GEO,fact,reported,medium
+13. International dimensions,,CLM-GEO-013,claim,GEO,official_statement,verified,high
+13. International dimensions,,CLM-GEO-012,claim,GEO,official_statement,verified,high
+13. International dimensions,,CLM-GEO-017,claim,GEO,fact,corroborated,high
+13. International dimensions,,CLM-GEO-007,claim,GEO,interpretation,reported,medium
+14. Competing interpretations of why conflict has continued,,SRC-BASE-001,source,BASE,,,
+14. Competing interpretations of why conflict has continued,,CLM-COMM-039,claim,COMM,interpretation,verified,high
+14. Competing interpretations of why conflict has continued,,CLM-STATE-034,claim,STATE,fact,verified,high
+14. Competing interpretations of why conflict has continued,,CLM-STATE-047,claim,STATE,fact,corroborated,medium
+14. Competing interpretations of why conflict has continued,,CLM-STATE-048,claim,STATE,fact,corroborated,medium
+14. Competing interpretations of why conflict has continued,,CLM-STATE-014,claim,STATE,fact,reported,medium
+14. Competing interpretations of why conflict has continued,,CLM-STATE-004,claim,STATE,official_statement,verified,high
+14. Competing interpretations of why conflict has continued,,CLM-STATE-035,claim,STATE,fact,reported,medium
+14. Competing interpretations of why conflict has continued,,CLM-STATE-056,claim,STATE,official_statement,verified,high
+14. Competing interpretations of why conflict has continued,,CLM-STATE-020,claim,STATE,official_statement,verified,medium
+14. Competing interpretations of why conflict has continued,,CLM-BASE-027,claim,BASE,fact,corroborated,high
+14. Competing interpretations of why conflict has continued,,CLM-BASE-028,claim,BASE,fact,corroborated,high
+14. Competing interpretations of why conflict has continued,,CLM-ORG-064,claim,ORG,fact,corroborated,high
+14. Competing interpretations of why conflict has continued,,CLM-ORG-039,claim,ORG,fact,reported,high
+14. Competing interpretations of why conflict has continued,,CLM-STATE-074,claim,STATE,official_statement,verified,medium
+14. Competing interpretations of why conflict has continued,,CLM-ORG-046,claim,ORG,allegation,unverified,low
+14. Competing interpretations of why conflict has continued,,CLM-ORG-048,claim,ORG,estimate,unverified,low
+14. Competing interpretations of why conflict has continued,,CLM-STATE-061,claim,STATE,interpretation,corroborated,medium
+14. Competing interpretations of why conflict has continued,,CLM-STATE-062,claim,STATE,fact,reported,medium
+14. Competing interpretations of why conflict has continued,,CLM-COMM-045,claim,COMM,official_statement,corroborated,high
+14. Competing interpretations of why conflict has continued,,CLM-COMM-047,claim,COMM,official_statement,reported,medium
+14. Competing interpretations of why conflict has continued,,CLM-HIST-078,claim,HIST,interpretation,reported,low
+14. Competing interpretations of why conflict has continued,,CLM-HIST-072,claim,HIST,fact,corroborated,medium
+14. Competing interpretations of why conflict has continued,,CLM-HIST-074,claim,HIST,fact,verified,high
+14. Competing interpretations of why conflict has continued,,CLM-COMM-043,claim,COMM,fact,reported,medium
+14. Competing interpretations of why conflict has continued,,CLM-STATE-049,claim,STATE,fact,corroborated,medium
+14. Competing interpretations of why conflict has continued,,CLM-HIST-045,claim,HIST,interpretation,reported,medium
+14. Competing interpretations of why conflict has continued,,CLM-HIST-030,claim,HIST,interpretation,reported,medium
+14. Competing interpretations of why conflict has continued,,SRC-HIST-021,source,HIST,,,
+14. Competing interpretations of why conflict has continued,,CLM-HIST-025,claim,HIST,estimate,corroborated,high
+14. Competing interpretations of why conflict has continued,,CLM-HIST-040,claim,HIST,estimate,corroborated,medium
+14. Competing interpretations of why conflict has continued,,CLM-LAND-003,claim,LAND,fact,corroborated,high
+14. Competing interpretations of why conflict has continued,,CLM-LAND-014,claim,LAND,estimate,corroborated,medium
+14. Competing interpretations of why conflict has continued,,CLM-LAND-020,claim,LAND,allegation,reported,medium
+14. Competing interpretations of why conflict has continued,,CLM-HIST-080,claim,HIST,interpretation,reported,medium
+14. Competing interpretations of why conflict has continued,,CLM-HIST-039,claim,HIST,interpretation,reported,medium
+14. Competing interpretations of why conflict has continued,,CLM-HIST-037,claim,HIST,fact,corroborated,high
+14. Competing interpretations of why conflict has continued,,CLM-COMM-017,claim,COMM,fact,verified,high
+14. Competing interpretations of why conflict has continued,,CLM-COMM-022,claim,COMM,official_statement,verified,high
+14. Competing interpretations of why conflict has continued,,CLM-ORG-047,claim,ORG,allegation,reported,low
+14. Competing interpretations of why conflict has continued,,CLM-ORG-040,claim,ORG,fact,disputed_attribution,medium
+14. Competing interpretations of why conflict has continued,,CLM-ORG-043,claim,ORG,estimate,reported,medium
+14. Competing interpretations of why conflict has continued,,CLM-ORG-014,claim,ORG,allegation,unverified,low
+14. Competing interpretations of why conflict has continued,,CLM-ORG-015,claim,ORG,allegation,unverified,low
+14. Competing interpretations of why conflict has continued,,CLM-ORG-016,claim,ORG,allegation,unverified,insufficient_evidence
+14. Competing interpretations of why conflict has continued,,CLM-COMM-057,claim,COMM,official_statement,reported,medium
+14. Competing interpretations of why conflict has continued,,CLM-COMM-034,claim,COMM,fact,verified,high
+14. Competing interpretations of why conflict has continued,,CLM-COMM-056,claim,COMM,fact,reported,medium
+14. Competing interpretations of why conflict has continued,,SRC-MMR-033,source,MMR,,,
+14. Competing interpretations of why conflict has continued,,CLM-BASE-044,claim,BASE,official_statement,verified,high
+14. Competing interpretations of why conflict has continued,,CLM-STATE-068,claim,STATE,fact,reported,medium
+14. Competing interpretations of why conflict has continued,,SRC-HIST-034,source,HIST,,,
+14. Competing interpretations of why conflict has continued,,CLM-HIST-079,claim,HIST,allegation,unverified,low
+14. Competing interpretations of why conflict has continued,,CLM-BASE-045,claim,BASE,allegation,unverified,insufficient_evidence
+14. Competing interpretations of why conflict has continued,,CLM-ORG-073,claim,ORG,allegation,unverified,insufficient_evidence
+14. Competing interpretations of why conflict has continued,,CLM-GEO-018,claim,GEO,interpretation,unverified,insufficient_evidence
+14. Competing interpretations of why conflict has continued,,CLM-GEO-001,claim,GEO,official_statement,verified,high
+14. Competing interpretations of why conflict has continued,,CLM-MMR-011,claim,MMR,fact,verified,high
+14. Competing interpretations of why conflict has continued,,CLM-MMR-056,claim,MMR,fact,reported,medium
+14. Competing interpretations of why conflict has continued,,CLM-MMR-075,claim,MMR,interpretation,reported,medium
+14. Competing interpretations of why conflict has continued,,CLM-MMR-036,claim,MMR,fact,corroborated,medium
+14. Competing interpretations of why conflict has continued,,CLM-MMR-037,claim,MMR,fact,reported,medium
+14. Competing interpretations of why conflict has continued,,CLM-MMR-035,claim,MMR,fact,disputed_attribution,medium
+14. Competing interpretations of why conflict has continued,,CLM-MMR-072,claim,MMR,interpretation,reported,medium
+15. What remains unknown,,CLM-BASE-006,claim,BASE,official_statement,reported,low
+15. What remains unknown,,CLM-STATE-014,claim,STATE,fact,reported,medium
+15. What remains unknown,,CLM-STATE-003,claim,STATE,interpretation,verified,high
+15. What remains unknown,,CLM-STATE-047,claim,STATE,fact,corroborated,medium
+15. What remains unknown,,CLM-STATE-032,claim,STATE,fact,corroborated,high
+15. What remains unknown,,CLM-COMM-028,claim,COMM,fact,corroborated,medium
+15. What remains unknown,,CLM-BASE-030,claim,BASE,fact,contested,high
+15. What remains unknown,,CLM-BASE-033,claim,BASE,official_statement,contested,low
+15. What remains unknown,,CLM-BASE-041,claim,BASE,fact,reported,low
+15. What remains unknown,,CLM-BASE-059,claim,BASE,fact,reported,medium
+15. What remains unknown,,CLM-BASE-045,claim,BASE,allegation,unverified,insufficient_evidence
+15. What remains unknown,,CLM-MMR-069,claim,MMR,allegation,unverified,insufficient_evidence
+15. What remains unknown,,CLM-HIST-056,claim,HIST,fact,reported,medium
+15. What remains unknown,,CLM-HIST-060,claim,HIST,fact,reported,medium
+15. What remains unknown,,CLM-HIST-046,claim,HIST,allegation,contested,medium
+15. What remains unknown,,CLM-HIST-035,claim,HIST,fact,contested,medium
+15. What remains unknown,,CLM-ORG-002,claim,ORG,fact,contested,medium
+15. What remains unknown,,CLM-ORG-034,claim,ORG,fact,contested,medium
+15. What remains unknown,,CLM-ORG-052,claim,ORG,fact,contested,medium
+15. What remains unknown,,CLM-COMM-006,claim,COMM,fact,contested,medium
+15. What remains unknown,,CLM-COMM-053,claim,COMM,estimate,contested,low
+15. What remains unknown,,CLM-MMR-016,claim,MMR,fact,reported,low
+15. What remains unknown,,CLM-MMR-038,claim,MMR,official_statement,reported,high
+15. What remains unknown,,CLM-HR-009,claim,HR,allegation,unverified,low
+15. What remains unknown,,CLM-HIST-048,claim,HIST,official_statement,reported,medium
+15. What remains unknown,,CLM-LAND-003,claim,LAND,fact,corroborated,high
+15. What remains unknown,,CLM-LAND-015,claim,LAND,estimate,contested,low
+15. What remains unknown,,CLM-HR-002,claim,HR,interpretation,corroborated,medium
+15. What remains unknown,,CLM-PE-001,claim,PE,estimate,unverified,low
+15. What remains unknown,,CLM-PE-011,claim,PE,estimate,reported,low

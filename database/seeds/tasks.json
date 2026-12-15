@@ -14,7 +14,7 @@
     "agent_id": "A01",
     "work_package": "WP-01",
     "title": "Geographic and historical foundations",
-    "status": "researching",
+    "status": "integrated",
     "priority": null,
     "output_reference": null,
     "depends_on": [
@@ -26,7 +26,7 @@
     "agent_id": "A05",
     "work_package": "WP-02",
     "title": "Land and demographic history",
-    "status": "pending",
+    "status": "integrated",
     "priority": null,
     "output_reference": null,
     "depends_on": [
@@ -38,7 +38,7 @@
     "agent_id": "A03",
     "work_package": "WP-03",
     "title": "Political and armed organisations",
-    "status": "researching",
+    "status": "integrated",
     "priority": null,
     "output_reference": null,
     "depends_on": [
@@ -50,7 +50,7 @@
     "agent_id": "A04",
     "work_package": "WP-04",
     "title": "State and military institutions",
-    "status": "researching",
+    "status": "integrated",
     "priority": null,
     "output_reference": null,
     "depends_on": [
@@ -63,7 +63,7 @@
     "agent_id": "A06",
     "work_package": "WP-05",
     "title": "Myanmar and regional actors",
-    "status": "researching",
+    "status": "integrated",
     "priority": null,
     "output_reference": null,
     "depends_on": [
@@ -76,7 +76,7 @@
     "agent_id": "A07",
     "work_package": "WP-06",
     "title": "International geopolitics",
-    "status": "pending",
+    "status": "integrated",
     "priority": null,
     "output_reference": null,
     "depends_on": [
@@ -88,7 +88,7 @@
     "agent_id": "A08",
     "work_package": "WP-07",
     "title": "Human rights and civilian impact",
-    "status": "pending",
+    "status": "integrated",
     "priority": null,
     "output_reference": null,
     "depends_on": [
@@ -105,7 +105,7 @@
     "agent_id": "A09",
     "work_package": "WP-08",
     "title": "Political economy",
-    "status": "pending",
+    "status": "integrated",
     "priority": null,
     "output_reference": null,
     "depends_on": [
@@ -121,7 +121,7 @@
     "agent_id": "A10",
     "work_package": "WP-09",
     "title": "Conflict chronology",
-    "status": "pending",
+    "status": "integrated",
     "priority": null,
     "output_reference": null,
     "depends_on": [
@@ -140,9 +140,9 @@
     "agent_id": "A11",
     "work_package": "WP-10",
     "title": "Evidence audit",
-    "status": "pending",
+    "status": "integrated",
     "priority": null,
-    "output_reference": null,
+    "output_reference": "quality-control/source-audits/M2_Audit.md",
     "depends_on": [
       "T-WP-01",
       "T-WP-02",
@@ -160,7 +160,7 @@
     "agent_id": "A12",
     "work_package": "WP-11",
     "title": "Contradiction analysis",
-    "status": "pending",
+    "status": "integrated",
     "priority": null,
     "output_reference": null,
     "depends_on": [
@@ -172,7 +172,7 @@
     "agent_id": "A13",
     "work_package": "WP-12",
     "title": "Historical and geopolitical synthesis",
-    "status": "pending",
+    "status": "integrated",
     "priority": null,
     "output_reference": null,
     "depends_on": [
@@ -184,9 +184,9 @@
     "agent_id": "A13",
     "work_package": "WP-13",
     "title": "Publication",
-    "status": "pending",
+    "status": "verification",
     "priority": null,
-    "output_reference": null,
+    "output_reference": "publications/final-edition/Baseline_Paper.md",
     "depends_on": [
       "T-WP-12"
     ]
@@ -196,7 +196,7 @@
     "agent_id": "A01",
     "work_package": "WP-01",
     "title": "CHT_Historical_Foundation.md",
-    "status": "researching",
+    "status": "integrated",
     "priority": "P0",
     "output_reference": "research/historical/CHT_Historical_Foundation.md",
     "depends_on": []
@@ -206,7 +206,7 @@
     "agent_id": "A02",
     "work_package": "WP-01",
     "title": "Indigenous_Communities_and_Governance.md",
-    "status": "researching",
+    "status": "integrated",
     "priority": "P0",
     "output_reference": "research/ethnic-communities/Indigenous_Communities_and_Governance.md",
     "depends_on": []
@@ -216,7 +216,7 @@
     "agent_id": "A04",
     "work_package": "WP-04",
     "title": "Bangladesh_State_and_Military_Institutional_History.md",
-    "status": "researching",
+    "status": "integrated",
     "priority": "P0",
     "output_reference": "research/military-and-government/Bangladesh_State_and_Military_Institutional_History.md",
     "depends_on": []
@@ -226,7 +226,7 @@
     "agent_id": "A03",
     "work_package": "WP-03",
     "title": "Political_Organisations_and_Armed_Movements.md",
-    "status": "researching",
+    "status": "integrated",
     "priority": "P0",
     "output_reference": "research/political-organisations/Political_Organisations_and_Armed_Movements.md",
     "depends_on": []
@@ -236,7 +236,7 @@
     "agent_id": "A06",
     "work_package": "WP-05",
     "title": "Myanmar_Arakan_and_Eastern_Borderlands.md",
-    "status": "researching",
+    "status": "integrated",
     "priority": "P1",
     "output_reference": "research/myanmar-and-arakan/Myanmar_Arakan_and_Eastern_Borderlands.md",
     "depends_on": []
@@ -246,7 +246,7 @@
     "agent_id": "A10",
     "work_package": "WP-09",
     "title": "December 2026 baseline case files",
-    "status": "researching",
+    "status": "integrated",
     "priority": "P0",
     "output_reference": "research/case-studies/December_2026_Baseline.md",
     "depends_on": []
@@ -256,7 +256,7 @@
     "agent_id": "A11",
     "work_package": "WP-10",
     "title": "Milestone 1 source and claim audit",
-    "status": "pending",
+    "status": "integrated",
     "priority": "P2",
     "output_reference": "quality-control/source-audits/",
     "depends_on": []
@@ -266,7 +266,7 @@
     "agent_id": "A12",
     "work_package": "WP-11",
     "title": "Milestone 1 contradiction report",
-    "status": "pending",
+    "status": "integrated",
     "priority": "P2",
     "output_reference": "quality-control/contradiction-reports/",
     "depends_on": []
@@ -276,7 +276,7 @@
     "agent_id": "A04",
     "work_package": "WP-04",
     "title": "1997 Accord provision-by-provision tracker",
-    "status": "drafting",
+    "status": "verification",
     "priority": "P0",
     "output_reference": "research/military-and-government/accord_provisions.json",
     "depends_on": []
@@ -286,9 +286,9 @@
     "agent_id": "A05",
     "work_package": "WP-02",
     "title": "Land, demography and displacement report",
-    "status": "pending",
+    "status": "integrated",
     "priority": "P1",
-    "output_reference": null,
+    "output_reference": "research/land-and-demography/Land_Demography_and_Displacement.md",
     "depends_on": []
   },
   {
@@ -296,9 +296,9 @@
     "agent_id": "A08",
     "work_package": "WP-07",
     "title": "Human rights and civilian impact report",
-    "status": "pending",
+    "status": "integrated",
     "priority": "P1",
-    "output_reference": null,
+    "output_reference": "research/human-rights/Human_Rights_and_Civilian_Impact.md",
     "depends_on": []
   },
   {
@@ -306,9 +306,9 @@
     "agent_id": "A07",
     "work_package": "WP-06",
     "title": "India, China and border relations report",
-    "status": "pending",
+    "status": "integrated",
     "priority": "P1",
-    "output_reference": null,
+    "output_reference": "research/international/International_Geopolitics.md",
     "depends_on": []
   },
   {
@@ -316,9 +316,9 @@
     "agent_id": "A09",
     "work_package": "WP-08",
     "title": "Political economy report",
-    "status": "pending",
+    "status": "integrated",
     "priority": "P2",
-    "output_reference": null,
+    "output_reference": "research/political-economy/Political_Economy_and_Development.md",
     "depends_on": []
   },
   {
@@ -326,7 +326,7 @@
     "agent_id": "A10",
     "work_package": "WP-09",
     "title": "Master chronology integration",
-    "status": "pending",
+    "status": "integrated",
     "priority": "P2",
     "output_reference": "chronology/master-timeline.csv",
     "depends_on": []

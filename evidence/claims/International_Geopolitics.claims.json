@@ -353,9 +353,9 @@
     "subject": "United States: Bay of Bengal",
     "claim_type": "fact",
     "event_date": "2003-2025",
-    "verification_status": "corroborated",
+    "verification_status": "reported",
     "confidence": "medium",
-    "confidence_rationale": "Denials reported by several outlets (search summaries); the rumour itself is unverified.",
+    "confidence_rationale": "Denials reported by several outlets (search summaries); the rumour itself is unverified. [2026-12-15 regrade: was corroborated/medium. Milestone 2 audit: graded corroborated on two sources seen only through search summaries. Regraded to reported.]",
     "contradictory_evidence": null,
     "assessed_by": "A07",
     "evidence": [

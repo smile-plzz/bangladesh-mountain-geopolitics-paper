@@ -1,6 +1,6 @@
 # Political Economy and Development in the Chittagong Hill Tracts
 
-**Agent:** A09 (political economy and development). **Work package:** WP-08 / T-PE. **Version:** 0.1, 2026-12-15. **Research cut-off:** 15 December 2026. **Status:** verification.
+**Agent:** A09 (political economy and development). **Work package:** WP-08 / T-PE. **Version:** 0.1, 2026-12-15. **Research cut-off:** 15 December 2026. **Status:** integrated (Milestone 2 audit, 2026-12-15).
 **Evidence files:** `evidence/sources/Political_Economy_and_Development.sources.json` (SRC-PE-001 to -011), `evidence/claims/Political_Economy_and_Development.claims.json` (CLM-PE-001 to -012), `evidence/events/Political_Economy_and_Development.events.json`.
 **Safety rule applied:** structures and documented allegations only. No method of extortion, smuggling or illicit finance is described beyond what is needed to state the allegation.
 

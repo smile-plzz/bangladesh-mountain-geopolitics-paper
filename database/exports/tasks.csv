@@ -1,29 +1,29 @@
 task_id,agent_id,work_package,title,status,priority,output_reference
 T-WP-00,A00,WP-00,Research infrastructure,integrated,,
-T-WP-01,A01,WP-01,Geographic and historical foundations,researching,,
-T-WP-02,A05,WP-02,Land and demographic history,pending,,
-T-WP-03,A03,WP-03,Political and armed organisations,researching,,
-T-WP-04,A04,WP-04,State and military institutions,researching,,
-T-WP-05,A06,WP-05,Myanmar and regional actors,researching,,
-T-WP-06,A07,WP-06,International geopolitics,pending,,
-T-WP-07,A08,WP-07,Human rights and civilian impact,pending,,
-T-WP-08,A09,WP-08,Political economy,pending,,
-T-WP-09,A10,WP-09,Conflict chronology,pending,,
-T-WP-10,A11,WP-10,Evidence audit,pending,,
-T-WP-11,A12,WP-11,Contradiction analysis,pending,,
-T-WP-12,A13,WP-12,Historical and geopolitical synthesis,pending,,
-T-WP-13,A13,WP-13,Publication,pending,,
-T-M1-HIST,A01,WP-01,CHT_Historical_Foundation.md,researching,P0,research/historical/CHT_Historical_Foundation.md
-T-M1-COMM,A02,WP-01,Indigenous_Communities_and_Governance.md,researching,P0,research/ethnic-communities/Indigenous_Communities_and_Governance.md
-T-M1-STATE,A04,WP-04,Bangladesh_State_and_Military_Institutional_History.md,researching,P0,research/military-and-government/Bangladesh_State_and_Military_Institutional_History.md
-T-M1-ORG,A03,WP-03,Political_Organisations_and_Armed_Movements.md,researching,P0,research/political-organisations/Political_Organisations_and_Armed_Movements.md
-T-M1-MMR,A06,WP-05,Myanmar_Arakan_and_Eastern_Borderlands.md,researching,P1,research/myanmar-and-arakan/Myanmar_Arakan_and_Eastern_Borderlands.md
-T-BASE-2026-12,A10,WP-09,December 2026 baseline case files,researching,P0,research/case-studies/December_2026_Baseline.md
-T-M1-AUDIT,A11,WP-10,Milestone 1 source and claim audit,pending,P2,quality-control/source-audits/
-T-M1-CONTRA,A12,WP-11,Milestone 1 contradiction report,pending,P2,quality-control/contradiction-reports/
-T-ACCORD,A04,WP-04,1997 Accord provision-by-provision tracker,drafting,P0,research/military-and-government/accord_provisions.json
-T-LAND,A05,WP-02,"Land, demography and displacement report",pending,P1,
-T-HR,A08,WP-07,Human rights and civilian impact report,pending,P1,
-T-GEO,A07,WP-06,"India, China and border relations report",pending,P1,
-T-PE,A09,WP-08,Political economy report,pending,P2,
-T-CHRONO,A10,WP-09,Master chronology integration,pending,P2,chronology/master-timeline.csv
+T-WP-01,A01,WP-01,Geographic and historical foundations,integrated,,
+T-WP-02,A05,WP-02,Land and demographic history,integrated,,
+T-WP-03,A03,WP-03,Political and armed organisations,integrated,,
+T-WP-04,A04,WP-04,State and military institutions,integrated,,
+T-WP-05,A06,WP-05,Myanmar and regional actors,integrated,,
+T-WP-06,A07,WP-06,International geopolitics,integrated,,
+T-WP-07,A08,WP-07,Human rights and civilian impact,integrated,,
+T-WP-08,A09,WP-08,Political economy,integrated,,
+T-WP-09,A10,WP-09,Conflict chronology,integrated,,
+T-WP-10,A11,WP-10,Evidence audit,integrated,,quality-control/source-audits/M2_Audit.md
+T-WP-11,A12,WP-11,Contradiction analysis,integrated,,
+T-WP-12,A13,WP-12,Historical and geopolitical synthesis,integrated,,
+T-WP-13,A13,WP-13,Publication,verification,,publications/final-edition/Baseline_Paper.md
+T-M1-HIST,A01,WP-01,CHT_Historical_Foundation.md,integrated,P0,research/historical/CHT_Historical_Foundation.md
+T-M1-COMM,A02,WP-01,Indigenous_Communities_and_Governance.md,integrated,P0,research/ethnic-communities/Indigenous_Communities_and_Governance.md
+T-M1-STATE,A04,WP-04,Bangladesh_State_and_Military_Institutional_History.md,integrated,P0,research/military-and-government/Bangladesh_State_and_Military_Institutional_History.md
+T-M1-ORG,A03,WP-03,Political_Organisations_and_Armed_Movements.md,integrated,P0,research/political-organisations/Political_Organisations_and_Armed_Movements.md
+T-M1-MMR,A06,WP-05,Myanmar_Arakan_and_Eastern_Borderlands.md,integrated,P1,research/myanmar-and-arakan/Myanmar_Arakan_and_Eastern_Borderlands.md
+T-BASE-2026-12,A10,WP-09,December 2026 baseline case files,integrated,P0,research/case-studies/December_2026_Baseline.md
+T-M1-AUDIT,A11,WP-10,Milestone 1 source and claim audit,integrated,P2,quality-control/source-audits/
+T-M1-CONTRA,A12,WP-11,Milestone 1 contradiction report,integrated,P2,quality-control/contradiction-reports/
+T-ACCORD,A04,WP-04,1997 Accord provision-by-provision tracker,verification,P0,research/military-and-government/accord_provisions.json
+T-LAND,A05,WP-02,"Land, demography and displacement report",integrated,P1,research/land-and-demography/Land_Demography_and_Displacement.md
+T-HR,A08,WP-07,Human rights and civilian impact report,integrated,P1,research/human-rights/Human_Rights_and_Civilian_Impact.md
+T-GEO,A07,WP-06,"India, China and border relations report",integrated,P1,research/international/International_Geopolitics.md
+T-PE,A09,WP-08,Political economy report,integrated,P2,research/political-economy/Political_Economy_and_Development.md
+T-CHRONO,A10,WP-09,Master chronology integration,integrated,P2,chronology/master-timeline.csv

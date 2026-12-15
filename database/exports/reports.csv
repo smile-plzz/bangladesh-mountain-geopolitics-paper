@@ -1,76 +1,76 @@
 report_id,agent_id,title,version,status,repository_path,created_at
-ACT-24DIV,,ACT-24DIV,0.1,verification,research/actor-dossiers/ACT-24DIV.md,2026-12-15 15:25:16
-ACT-AA,,ACT-AA,0.1,verification,research/actor-dossiers/ACT-AA.md,2026-12-15 15:25:16
-ACT-AFD,,ACT-AFD,0.1,verification,research/actor-dossiers/ACT-AFD.md,2026-12-15 15:25:16
-ACT-AICSU,,ACT-AICSU,0.1,verification,research/actor-dossiers/ACT-AICSU.md,2026-12-15 15:25:16
-ACT-AIMC,,ACT-AIMC,0.1,verification,research/actor-dossiers/ACT-AIMC.md,2026-12-15 15:25:16
-ACT-ANSAR-VDP,,ACT-ANSAR-VDP,0.1,verification,research/actor-dossiers/ACT-ANSAR-VDP.md,2026-12-15 15:25:16
-ACT-ARA,,ACT-ARA,0.1,verification,research/actor-dossiers/ACT-ARA.md,2026-12-15 15:25:16
-ACT-ARMY,,ACT-ARMY,0.1,verification,research/actor-dossiers/ACT-ARMY.md,2026-12-15 15:25:16
-ACT-ARSA,,ACT-ARSA,0.1,verification,research/actor-dossiers/ACT-ARSA.md,2026-12-15 15:25:16
-ACT-BAWM-SC,,ACT-BAWM-SC,0.1,verification,research/actor-dossiers/ACT-BAWM-SC.md,2026-12-15 15:25:16
-ACT-BD-GOV,,ACT-BD-GOV,0.1,verification,research/actor-dossiers/ACT-BD-GOV.md,2026-12-15 15:25:16
-ACT-BGB,,ACT-BGB,0.1,verification,research/actor-dossiers/ACT-BGB.md,2026-12-15 15:25:16
-ACT-BSF,,ACT-BSF,0.1,verification,research/actor-dossiers/ACT-BSF.md,2026-12-15 15:25:16
-ACT-CHIN-BROTHERHOOD,,ACT-CHIN-BROTHERHOOD,0.1,verification,research/actor-dossiers/ACT-CHIN-BROTHERHOOD.md,2026-12-15 15:25:16
-ACT-CHINA,,ACT-CHINA,0.1,verification,research/actor-dossiers/ACT-CHINA.md,2026-12-15 15:25:16
-ACT-CHINLAND-COUNCIL,,ACT-CHINLAND-COUNCIL,0.1,verification,research/actor-dossiers/ACT-CHINLAND-COUNCIL.md,2026-12-15 15:25:16
-ACT-CHTDB,,ACT-CHTDB,0.1,verification,research/actor-dossiers/ACT-CHTDB.md,2026-12-15 15:25:16
-ACT-CHTRC,,ACT-CHTRC,0.1,verification,research/actor-dossiers/ACT-CHTRC.md,2026-12-15 15:25:16
-ACT-CNF,,ACT-CNF,0.1,verification,research/actor-dossiers/ACT-CNF.md,2026-12-15 15:25:16
-ACT-CYLA,,ACT-CYLA,0.1,verification,research/actor-dossiers/ACT-CYLA.md,2026-12-15 15:25:16
-ACT-EXFORCES,,ACT-EXFORCES,0.1,verification,research/actor-dossiers/ACT-EXFORCES.md,2026-12-15 15:25:16
-ACT-GJF,,ACT-GJF,0.1,verification,research/actor-dossiers/ACT-GJF.md,2026-12-15 15:25:16
-ACT-HDC-BAN,,ACT-HDC-BAN,0.1,verification,research/actor-dossiers/ACT-HDC-BAN.md,2026-12-15 15:25:16
-ACT-HDC-KHA,,ACT-HDC-KHA,0.1,verification,research/actor-dossiers/ACT-HDC-KHA.md,2026-12-15 15:25:16
-ACT-HDC-RAN,,ACT-HDC-RAN,0.1,verification,research/actor-dossiers/ACT-HDC-RAN.md,2026-12-15 15:25:16
-ACT-HEADMEN,,ACT-HEADMEN,0.1,verification,research/actor-dossiers/ACT-HEADMEN.md,2026-12-15 15:25:16
-ACT-HWF,,ACT-HWF,0.1,verification,research/actor-dossiers/ACT-HWF.md,2026-12-15 15:25:16
-ACT-INDIA,,ACT-INDIA,0.1,verification,research/actor-dossiers/ACT-INDIA.md,2026-12-15 15:25:16
-ACT-JAFHS,,ACT-JAFHS,0.1,verification,research/actor-dossiers/ACT-JAFHS.md,2026-12-15 15:25:16
-ACT-JAPAN,,ACT-JAPAN,0.1,verification,research/actor-dossiers/ACT-JAPAN.md,2026-12-15 15:25:16
-ACT-KAPAEENG,,ACT-KAPAEENG,0.1,verification,research/actor-dossiers/ACT-KAPAEENG.md,2026-12-15 15:25:16
-ACT-KNA,,ACT-KNA,0.1,verification,research/actor-dossiers/ACT-KNA.md,2026-12-15 15:25:16
-ACT-KNF,,ACT-KNF,0.1,verification,research/actor-dossiers/ACT-KNF.md,2026-12-15 15:25:16
-ACT-LANDCOM,,ACT-LANDCOM,0.1,verification,research/actor-dossiers/ACT-LANDCOM.md,2026-12-15 15:25:16
-ACT-MIZORAM-GOV,,ACT-MIZORAM-GOV,0.1,verification,research/actor-dossiers/ACT-MIZORAM-GOV.md,2026-12-15 15:25:16
-ACT-MOCHTA,,ACT-MOCHTA,0.1,verification,research/actor-dossiers/ACT-MOCHTA.md,2026-12-15 15:25:16
-ACT-NCCHT,,ACT-NCCHT,0.1,verification,research/actor-dossiers/ACT-NCCHT.md,2026-12-15 15:25:16
-ACT-NHRC,,ACT-NHRC,0.1,verification,research/actor-dossiers/ACT-NHRC.md,2026-12-15 15:25:16
-ACT-PBCP,,ACT-PBCP,0.1,verification,research/actor-dossiers/ACT-PBCP.md,2026-12-15 15:25:16
-ACT-PCCP,,ACT-PCCP,0.1,verification,research/actor-dossiers/ACT-PCCP.md,2026-12-15 15:25:16
-ACT-PCJSS-MNL,,ACT-PCJSS-MNL,0.1,verification,research/actor-dossiers/ACT-PCJSS-MNL.md,2026-12-15 15:25:16
-ACT-PCJSS-PRITI,,ACT-PCJSS-PRITI,0.1,verification,research/actor-dossiers/ACT-PCJSS-PRITI.md,2026-12-15 15:25:16
-ACT-PCJSS,,ACT-PCJSS,0.1,verification,research/actor-dossiers/ACT-PCJSS.md,2026-12-15 15:25:16
-ACT-PCNP,,ACT-PCNP,0.1,verification,research/actor-dossiers/ACT-PCNP.md,2026-12-15 15:25:16
-ACT-PCP,,ACT-PCP,0.1,verification,research/actor-dossiers/ACT-PCP.md,2026-12-15 15:25:16
-ACT-PCSOA,,ACT-PCSOA,0.1,verification,research/actor-dossiers/ACT-PCSOA.md,2026-12-15 15:25:16
-ACT-PEC-KNF,,ACT-PEC-KNF,0.1,verification,research/actor-dossiers/ACT-PEC-KNF.md,2026-12-15 15:25:16
-ACT-PGP,,ACT-PGP,0.1,verification,research/actor-dossiers/ACT-PGP.md,2026-12-15 15:25:16
-ACT-POLICE,,ACT-POLICE,0.1,verification,research/actor-dossiers/ACT-POLICE.md,2026-12-15 15:25:16
-ACT-RAJA-BOHMONG,,ACT-RAJA-BOHMONG,0.1,verification,research/actor-dossiers/ACT-RAJA-BOHMONG.md,2026-12-15 15:25:16
-ACT-RAJA-CHAKMA,,ACT-RAJA-CHAKMA,0.1,verification,research/actor-dossiers/ACT-RAJA-CHAKMA.md,2026-12-15 15:25:16
-ACT-RAJA-MONG,,ACT-RAJA-MONG,0.1,verification,research/actor-dossiers/ACT-RAJA-MONG.md,2026-12-15 15:25:16
-ACT-RIM,,ACT-RIM,0.1,verification,research/actor-dossiers/ACT-RIM.md,2026-12-15 15:25:16
-ACT-RSO,,ACT-RSO,0.1,verification,research/actor-dossiers/ACT-RSO.md,2026-12-15 15:25:16
-ACT-SENA-KALYAN,,ACT-SENA-KALYAN,0.1,verification,research/actor-dossiers/ACT-SENA-KALYAN.md,2026-12-15 15:25:16
-ACT-SHANTI-BAHINI,,ACT-SHANTI-BAHINI,0.1,verification,research/actor-dossiers/ACT-SHANTI-BAHINI.md,2026-12-15 15:25:16
-ACT-TASKFORCE,,ACT-TASKFORCE,0.1,verification,research/actor-dossiers/ACT-TASKFORCE.md,2026-12-15 15:25:16
-ACT-TATMADAW,,ACT-TATMADAW,0.1,verification,research/actor-dossiers/ACT-TATMADAW.md,2026-12-15 15:25:16
-ACT-ULA,,ACT-ULA,0.1,verification,research/actor-dossiers/ACT-ULA.md,2026-12-15 15:25:16
-ACT-UNPFII,,ACT-UNPFII,0.1,verification,research/actor-dossiers/ACT-UNPFII.md,2026-12-15 15:25:16
-ACT-UPDF-D,,ACT-UPDF-D,0.1,verification,research/actor-dossiers/ACT-UPDF-D.md,2026-12-15 15:25:16
-ACT-UPDF,,ACT-UPDF,0.1,verification,research/actor-dossiers/ACT-UPDF.md,2026-12-15 15:25:16
-ACT-USA,,ACT-USA,0.1,verification,research/actor-dossiers/ACT-USA.md,2026-12-15 15:25:16
-ACT-WFP,,ACT-WFP,0.1,verification,research/actor-dossiers/ACT-WFP.md,2026-12-15 15:25:16
-README,,README,0.1,verification,research/actor-dossiers/README.md,2026-12-15 15:25:16
-December_2026_Baseline,,December 2026 Baseline,0.1,verification,research/case-studies/December_2026_Baseline.md,2026-12-15 15:25:16
-Indigenous_Communities_and_Governance,,Indigenous Communities and Governance,0.1,verification,research/ethnic-communities/Indigenous_Communities_and_Governance.md,2026-12-15 15:25:16
-CHT_Historical_Foundation,,CHT Historical Foundation,0.1,verification,research/historical/CHT_Historical_Foundation.md,2026-12-15 15:25:16
-Human_Rights_and_Civilian_Impact,,Human Rights and Civilian Impact,0.1,verification,research/human-rights/Human_Rights_and_Civilian_Impact.md,2026-12-15 15:25:16
-International_Geopolitics,,International Geopolitics,0.1,verification,research/international/International_Geopolitics.md,2026-12-15 15:25:16
-Land_Demography_and_Displacement,,Land Demography and Displacement,0.1,verification,research/land-and-demography/Land_Demography_and_Displacement.md,2026-12-15 15:25:16
-Bangladesh_State_and_Military_Institutional_History,,Bangladesh State and Military Institutional History,0.1,verification,research/military-and-government/Bangladesh_State_and_Military_Institutional_History.md,2026-12-15 15:25:16
-Myanmar_Arakan_and_Eastern_Borderlands,,Myanmar Arakan and Eastern Borderlands,0.1,verification,research/myanmar-and-arakan/Myanmar_Arakan_and_Eastern_Borderlands.md,2026-12-15 15:25:16
-Political_Economy_and_Development,,Political Economy and Development,0.1,verification,research/political-economy/Political_Economy_and_Development.md,2026-12-15 15:25:16
-Political_Organisations_and_Armed_Movements,,Political Organisations and Armed Movements,0.1,verification,research/political-organisations/Political_Organisations_and_Armed_Movements.md,2026-12-15 15:25:16
+ACT-24DIV,,ACT-24DIV,0.1,verification,research/actor-dossiers/ACT-24DIV.md,2026-12-15 15:31:38
+ACT-AA,,ACT-AA,0.1,verification,research/actor-dossiers/ACT-AA.md,2026-12-15 15:31:38
+ACT-AFD,,ACT-AFD,0.1,verification,research/actor-dossiers/ACT-AFD.md,2026-12-15 15:31:38
+ACT-AICSU,,ACT-AICSU,0.1,verification,research/actor-dossiers/ACT-AICSU.md,2026-12-15 15:31:38
+ACT-AIMC,,ACT-AIMC,0.1,verification,research/actor-dossiers/ACT-AIMC.md,2026-12-15 15:31:38
+ACT-ANSAR-VDP,,ACT-ANSAR-VDP,0.1,verification,research/actor-dossiers/ACT-ANSAR-VDP.md,2026-12-15 15:31:38
+ACT-ARA,,ACT-ARA,0.1,verification,research/actor-dossiers/ACT-ARA.md,2026-12-15 15:31:38
+ACT-ARMY,,ACT-ARMY,0.1,verification,research/actor-dossiers/ACT-ARMY.md,2026-12-15 15:31:38
+ACT-ARSA,,ACT-ARSA,0.1,verification,research/actor-dossiers/ACT-ARSA.md,2026-12-15 15:31:38
+ACT-BAWM-SC,,ACT-BAWM-SC,0.1,verification,research/actor-dossiers/ACT-BAWM-SC.md,2026-12-15 15:31:38
+ACT-BD-GOV,,ACT-BD-GOV,0.1,verification,research/actor-dossiers/ACT-BD-GOV.md,2026-12-15 15:31:38
+ACT-BGB,,ACT-BGB,0.1,verification,research/actor-dossiers/ACT-BGB.md,2026-12-15 15:31:38
+ACT-BSF,,ACT-BSF,0.1,verification,research/actor-dossiers/ACT-BSF.md,2026-12-15 15:31:38
+ACT-CHIN-BROTHERHOOD,,ACT-CHIN-BROTHERHOOD,0.1,verification,research/actor-dossiers/ACT-CHIN-BROTHERHOOD.md,2026-12-15 15:31:38
+ACT-CHINA,,ACT-CHINA,0.1,verification,research/actor-dossiers/ACT-CHINA.md,2026-12-15 15:31:38
+ACT-CHINLAND-COUNCIL,,ACT-CHINLAND-COUNCIL,0.1,verification,research/actor-dossiers/ACT-CHINLAND-COUNCIL.md,2026-12-15 15:31:38
+ACT-CHTDB,,ACT-CHTDB,0.1,verification,research/actor-dossiers/ACT-CHTDB.md,2026-12-15 15:31:38
+ACT-CHTRC,,ACT-CHTRC,0.1,verification,research/actor-dossiers/ACT-CHTRC.md,2026-12-15 15:31:38
+ACT-CNF,,ACT-CNF,0.1,verification,research/actor-dossiers/ACT-CNF.md,2026-12-15 15:31:38
+ACT-CYLA,,ACT-CYLA,0.1,verification,research/actor-dossiers/ACT-CYLA.md,2026-12-15 15:31:38
+ACT-EXFORCES,,ACT-EXFORCES,0.1,verification,research/actor-dossiers/ACT-EXFORCES.md,2026-12-15 15:31:38
+ACT-GJF,,ACT-GJF,0.1,verification,research/actor-dossiers/ACT-GJF.md,2026-12-15 15:31:38
+ACT-HDC-BAN,,ACT-HDC-BAN,0.1,verification,research/actor-dossiers/ACT-HDC-BAN.md,2026-12-15 15:31:38
+ACT-HDC-KHA,,ACT-HDC-KHA,0.1,verification,research/actor-dossiers/ACT-HDC-KHA.md,2026-12-15 15:31:38
+ACT-HDC-RAN,,ACT-HDC-RAN,0.1,verification,research/actor-dossiers/ACT-HDC-RAN.md,2026-12-15 15:31:38
+ACT-HEADMEN,,ACT-HEADMEN,0.1,verification,research/actor-dossiers/ACT-HEADMEN.md,2026-12-15 15:31:38
+ACT-HWF,,ACT-HWF,0.1,verification,research/actor-dossiers/ACT-HWF.md,2026-12-15 15:31:38
+ACT-INDIA,,ACT-INDIA,0.1,verification,research/actor-dossiers/ACT-INDIA.md,2026-12-15 15:31:38
+ACT-JAFHS,,ACT-JAFHS,0.1,verification,research/actor-dossiers/ACT-JAFHS.md,2026-12-15 15:31:38
+ACT-JAPAN,,ACT-JAPAN,0.1,verification,research/actor-dossiers/ACT-JAPAN.md,2026-12-15 15:31:38
+ACT-KAPAEENG,,ACT-KAPAEENG,0.1,verification,research/actor-dossiers/ACT-KAPAEENG.md,2026-12-15 15:31:38
+ACT-KNA,,ACT-KNA,0.1,verification,research/actor-dossiers/ACT-KNA.md,2026-12-15 15:31:38
+ACT-KNF,,ACT-KNF,0.1,verification,research/actor-dossiers/ACT-KNF.md,2026-12-15 15:31:38
+ACT-LANDCOM,,ACT-LANDCOM,0.1,verification,research/actor-dossiers/ACT-LANDCOM.md,2026-12-15 15:31:38
+ACT-MIZORAM-GOV,,ACT-MIZORAM-GOV,0.1,verification,research/actor-dossiers/ACT-MIZORAM-GOV.md,2026-12-15 15:31:38
+ACT-MOCHTA,,ACT-MOCHTA,0.1,verification,research/actor-dossiers/ACT-MOCHTA.md,2026-12-15 15:31:38
+ACT-NCCHT,,ACT-NCCHT,0.1,verification,research/actor-dossiers/ACT-NCCHT.md,2026-12-15 15:31:38
+ACT-NHRC,,ACT-NHRC,0.1,verification,research/actor-dossiers/ACT-NHRC.md,2026-12-15 15:31:38
+ACT-PBCP,,ACT-PBCP,0.1,verification,research/actor-dossiers/ACT-PBCP.md,2026-12-15 15:31:38
+ACT-PCCP,,ACT-PCCP,0.1,verification,research/actor-dossiers/ACT-PCCP.md,2026-12-15 15:31:38
+ACT-PCJSS-MNL,,ACT-PCJSS-MNL,0.1,verification,research/actor-dossiers/ACT-PCJSS-MNL.md,2026-12-15 15:31:38
+ACT-PCJSS-PRITI,,ACT-PCJSS-PRITI,0.1,verification,research/actor-dossiers/ACT-PCJSS-PRITI.md,2026-12-15 15:31:38
+ACT-PCJSS,,ACT-PCJSS,0.1,verification,research/actor-dossiers/ACT-PCJSS.md,2026-12-15 15:31:38
+ACT-PCNP,,ACT-PCNP,0.1,verification,research/actor-dossiers/ACT-PCNP.md,2026-12-15 15:31:38
+ACT-PCP,,ACT-PCP,0.1,verification,research/actor-dossiers/ACT-PCP.md,2026-12-15 15:31:38
+ACT-PCSOA,,ACT-PCSOA,0.1,verification,research/actor-dossiers/ACT-PCSOA.md,2026-12-15 15:31:38
+ACT-PEC-KNF,,ACT-PEC-KNF,0.1,verification,research/actor-dossiers/ACT-PEC-KNF.md,2026-12-15 15:31:38
+ACT-PGP,,ACT-PGP,0.1,verification,research/actor-dossiers/ACT-PGP.md,2026-12-15 15:31:38
+ACT-POLICE,,ACT-POLICE,0.1,verification,research/actor-dossiers/ACT-POLICE.md,2026-12-15 15:31:38
+ACT-RAJA-BOHMONG,,ACT-RAJA-BOHMONG,0.1,verification,research/actor-dossiers/ACT-RAJA-BOHMONG.md,2026-12-15 15:31:38
+ACT-RAJA-CHAKMA,,ACT-RAJA-CHAKMA,0.1,verification,research/actor-dossiers/ACT-RAJA-CHAKMA.md,2026-12-15 15:31:38
+ACT-RAJA-MONG,,ACT-RAJA-MONG,0.1,verification,research/actor-dossiers/ACT-RAJA-MONG.md,2026-12-15 15:31:38
+ACT-RIM,,ACT-RIM,0.1,verification,research/actor-dossiers/ACT-RIM.md,2026-12-15 15:31:38
+ACT-RSO,,ACT-RSO,0.1,verification,research/actor-dossiers/ACT-RSO.md,2026-12-15 15:31:38
+ACT-SENA-KALYAN,,ACT-SENA-KALYAN,0.1,verification,research/actor-dossiers/ACT-SENA-KALYAN.md,2026-12-15 15:31:38
+ACT-SHANTI-BAHINI,,ACT-SHANTI-BAHINI,0.1,verification,research/actor-dossiers/ACT-SHANTI-BAHINI.md,2026-12-15 15:31:38
+ACT-TASKFORCE,,ACT-TASKFORCE,0.1,verification,research/actor-dossiers/ACT-TASKFORCE.md,2026-12-15 15:31:38
+ACT-TATMADAW,,ACT-TATMADAW,0.1,verification,research/actor-dossiers/ACT-TATMADAW.md,2026-12-15 15:31:38
+ACT-ULA,,ACT-ULA,0.1,verification,research/actor-dossiers/ACT-ULA.md,2026-12-15 15:31:38
+ACT-UNPFII,,ACT-UNPFII,0.1,verification,research/actor-dossiers/ACT-UNPFII.md,2026-12-15 15:31:38
+ACT-UPDF-D,,ACT-UPDF-D,0.1,verification,research/actor-dossiers/ACT-UPDF-D.md,2026-12-15 15:31:38
+ACT-UPDF,,ACT-UPDF,0.1,verification,research/actor-dossiers/ACT-UPDF.md,2026-12-15 15:31:38
+ACT-USA,,ACT-USA,0.1,verification,research/actor-dossiers/ACT-USA.md,2026-12-15 15:31:38
+ACT-WFP,,ACT-WFP,0.1,verification,research/actor-dossiers/ACT-WFP.md,2026-12-15 15:31:38
+README,,README,0.1,verification,research/actor-dossiers/README.md,2026-12-15 15:31:38
+December_2026_Baseline,,December 2026 Baseline,0.1,verification,research/case-studies/December_2026_Baseline.md,2026-12-15 15:31:38
+Indigenous_Communities_and_Governance,,Indigenous Communities and Governance,0.1,verification,research/ethnic-communities/Indigenous_Communities_and_Governance.md,2026-12-15 15:31:38
+CHT_Historical_Foundation,,CHT Historical Foundation,0.1,verification,research/historical/CHT_Historical_Foundation.md,2026-12-15 15:31:38
+Human_Rights_and_Civilian_Impact,,Human Rights and Civilian Impact,0.1,verification,research/human-rights/Human_Rights_and_Civilian_Impact.md,2026-12-15 15:31:38
+International_Geopolitics,,International Geopolitics,0.1,verification,research/international/International_Geopolitics.md,2026-12-15 15:31:38
+Land_Demography_and_Displacement,,Land Demography and Displacement,0.1,verification,research/land-and-demography/Land_Demography_and_Displacement.md,2026-12-15 15:31:38
+Bangladesh_State_and_Military_Institutional_History,,Bangladesh State and Military Institutional History,0.1,verification,research/military-and-government/Bangladesh_State_and_Military_Institutional_History.md,2026-12-15 15:31:38
+Myanmar_Arakan_and_Eastern_Borderlands,,Myanmar Arakan and Eastern Borderlands,0.1,verification,research/myanmar-and-arakan/Myanmar_Arakan_and_Eastern_Borderlands.md,2026-12-15 15:31:38
+Political_Economy_and_Development,,Political Economy and Development,0.1,verification,research/political-economy/Political_Economy_and_Development.md,2026-12-15 15:31:38
+Political_Organisations_and_Armed_Movements,,Political Organisations and Armed Movements,0.1,verification,research/political-organisations/Political_Organisations_and_Armed_Movements.md,2026-12-15 15:31:38

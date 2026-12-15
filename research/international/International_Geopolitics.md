@@ -1,6 +1,6 @@
 # International Geopolitics of the CHT and the Eastern Borderlands
 
-**Agent:** A07 (international geopolitics). **Work package:** WP-06 / T-GEO. **Version:** 0.1, 2026-12-15. **Research cut-off:** 15 December 2026. **Status:** verification.
+**Agent:** A07 (international geopolitics). **Work package:** WP-06 / T-GEO. **Version:** 0.1, 2026-12-15. **Research cut-off:** 15 December 2026. **Status:** integrated (Milestone 2 audit, 2026-12-15).
 **Evidence files:** `evidence/sources/International_Geopolitics.sources.json` (SRC-GEO-001 to -020), `evidence/claims/International_Geopolitics.claims.json` (CLM-GEO-001 to -018), `evidence/events/International_Geopolitics.events.json`, actors in `evidence/actors/International_and_Milestone2.actors.json`.
 
 ## 1. Executive summary
@@ -125,7 +125,7 @@ There are 20 sources, of which 11 were opened directly. Indian and Bangladeshi s
 | CLM-GEO-013 | At UNPFII's 25th session (April 2026) the CHT Affairs secretary told the forum that 65 of 72 Accord clauses were fully implemented, three partially and four under implementation, and cited land surveys and dispute-resolution initiatives. | official_statement | verified | high | SRC-GEO-008 |
 | CLM-GEO-014 | The June 2026 BGB-BSF Director General talks dealt with fencing near the zero line, 'push-ins' and border killings; Bangladesh objected to construction within 150 yards of the border without its approval. No item specific to the CHT-Mizoram-Tripura frontier was found. | fact | reported | medium | SRC-GEO-012 |
 | CLM-GEO-015 | Mizoram has repeatedly received people fleeing the CHT (e.g. 28 including 16 children reaching Lawngtlai in early 2025) alongside Myanmar refugees; Indian Chakma organisations lobby New Delhi over CHT violence. | fact | reported | medium | SRC-GEO-017, SRC-GEO-018 |
-| CLM-GEO-016 | Rumours of a US military base on St Martin's Island recur in Bangladeshi politics; the US has repeatedly denied any such plan (2003, 2023) and Bangladeshi interim-government officials dismissed it in 2024-25. No evidence of a base or plan was found. | fact | corroborated | medium | SRC-GEO-015, SRC-GEO-016 |
+| CLM-GEO-016 | Rumours of a US military base on St Martin's Island recur in Bangladeshi politics; the US has repeatedly denied any such plan (2003, 2023) and Bangladeshi interim-government officials dismissed it in 2024-25. No evidence of a base or plan was found. | fact | reported | medium | SRC-GEO-015, SRC-GEO-016 |
 | CLM-GEO-017 | The BNP won the February 2026 election and Tarique Rahman became Prime Minister; Indian commentary framed this as a chance to reset relations strained under the interim government. | fact | corroborated | high | SRC-GEO-006, SRC-GEO-019 |
 | CLM-GEO-018 | No documentary evidence was found that India, China, Myanmar's military or any other state currently arms or funds a CHT armed group; every such claim in the project files remains unverified (historic R&AW support for the Shanti Bahini rests on one interview-based book). | interpretation | unverified | insufficient_evidence | SRC-GEO-001, SRC-HIST-037 |
 

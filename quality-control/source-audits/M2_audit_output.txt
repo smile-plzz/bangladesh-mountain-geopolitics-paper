@@ -1,0 +1,701 @@
+==============================================================================
+(a) IDENTIFIER EXISTENCE
+distinct IDs cited: 435 (claims 396, sources 39); missing: none
+SRC in body not in reference table: none
+SRC in reference table not cited in body: none
+==============================================================================
+(b) STATUS WORDING vs CLAIMS JSON
+[3.2 Pakistan: loss of status and Kaptai] CLM-HIST-017 status=corroborated conf=medium type=fact
+   -> paper label ['reported'] != JSON status
+   "At partition in August 1947 the CHT, reported to be more than 97% non-Muslim, was awarded to Pakistan [CLM-HIST-017]."
+[3.4 Insurgency, settlement and massacres] CLM-COMM-010 status=reported conf=medium type=estimate
+   -> paper label ['contested'] != JSON status
+   "In one series the Bengali share rose from under 10% in 1959 to about 49% in 1991 [CLM-COMM-010]; other series differ in detail (contested) [CLM-HIST-044]."
+[3.4 Insurgency, settlement and massacres] CLM-HIST-058 status=disputed_attribution conf=medium type=allegation
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "Tolls run from 13 to about 30, and inquiry findings are not known [CLM-HIST-058;"
+[3.4 Insurgency, settlement and massacres] CLM-HIST-049 status=corroborated conf=high type=fact
+   -> paper label ['contested'] != JSON status
+   "Larma was killed on 10 November 1983 in an intra-party conflict, and the movement split; the date of the split is itself contested [CLM-HIST-049;"
+[4.5 Independent assessments] CLM-BASE-009 status=unverified conf=medium type=fact
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-BASE-009]."
+[5.2 Camp withdrawal: the sharpest numerical dispute] CLM-STATE-014 status=reported conf=medium type=fact
+   -> paper label ['contested'] != JSON status
+   "With no published list of dismantled camps [CLM-STATE-014], the dispute cannot be settled (contested)."
+[6.1 Who lives in the CHT, and how they are counted] CLM-COMM-002 status=reported conf=medium type=estimate
+   -> paper label ['contested'] != JSON status
+   "CLM-COMM-002], community leaders allege undercounting, which the census authority rejects (contested) [CLM-COMM-003], and the preliminary and adjusted 2022 tables differ substantially for small groups [CLM-COMM-006]."
+[7.1 The organisations] CLM-ORG-024 status=reported conf=medium type=official_statement
+   -> paper label ['contested'] != JSON status
+   "It says it has contested elections since 2001 [CLM-ORG-024]."
+[7.2 Documented conduct and events] CLM-ORG-039 status=reported conf=high type=fact
+   -> paper label ['disputed_attribution'] != JSON status
+   "Larma) leader and then five people, including UPDF (Democratic)'s leader, were shot dead in Naniarchar; responsibility is disputed (disputed_attribution) [CLM-ORG-039;"
+[7.3 Allegations] CLM-ORG-015 status=unverified conf=low type=allegation
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-ORG-015]."
+[7.3 Allegations] CLM-ORG-048 status=unverified conf=low type=estimate
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-ORG-048]."
+[8.2 What changed for Bangladesh] CLM-MMR-038 status=reported conf=high type=official_statement
+   -> 'established/documented' wording on weaker claim
+   "On 8 November 2026 the BNP government's State Minister for Foreign Affairs said a committee was "establishing contact and holding discussions with the Arakan Army" [CLM-MMR-038]."
+[8.4 The Rohingya and Rohingya armed groups] CLM-MMR-048 status=disputed_attribution conf=medium type=allegation
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-MMR-048]."
+[9.1 The anniversary dispute] CLM-BASE-024 status=unverified conf=insufficient_evidence type=fact
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-BASE-024;"
+[9.2 The Hatichhara incident, 3 December 2026] CLM-COMM-055 status=verified conf=high type=official_statement
+   -> paper label ['contested'] != JSON status
+   "- The communities report gave Bilaichhari as fact; the Stage 2.5 audit corrected it to record the upazila as contested [CLM-COMM-055]."
+[9.2 The Hatichhara incident, 3 December 2026] CLM-ORG-075 status=unverified conf=insufficient_evidence type=allegation
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-ORG-075]."
+[9.2 The Hatichhara incident, 3 December 2026] CLM-BASE-035 status=unverified conf=insufficient_evidence type=fact
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "No UPDF response, and no AA comment on this incident, was located [CLM-BASE-035;"
+[9.2 The Hatichhara incident, 3 December 2026] CLM-ORG-073 status=unverified conf=insufficient_evidence type=allegation
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-ORG-073]."
+[14. Competing interpretations of why conflict has continued] CLM-ORG-048 status=unverified conf=low type=estimate
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-ORG-048]."
+[14. Competing interpretations of why conflict has continued] CLM-LAND-003 status=corroborated conf=high type=fact
+   -> paper label ['reported'] != JSON status
+   "Milestone 2 adds that the Commission has never had rules of business, that 9,780 returnee families have not recovered land by the PCJSS's count, and that villagers in Sajek reported a land dispute with settlers weeks bef"
+[14. Competing interpretations of why conflict has continued] CLM-LAND-020 status=reported conf=medium type=allegation
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-LAND-020]."
+[14. Competing interpretations of why conflict has continued] CLM-HIST-039 status=reported conf=medium type=interpretation
+   -> 'established/documented' wording on weaker claim
+   "*Causal claim:* the sequence from the 1972 constitution to armed insurgency is documented in time, but that the first caused the second is an interpretation [CLM-HIST-039]."
+[14. Competing interpretations of why conflict has continued] CLM-ORG-047 status=reported conf=low type=allegation
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "Bengali organisations.* Much post-Accord violence is fighting between hill factions over territory and extortion income [CLM-ORG-047]."
+[14. Competing interpretations of why conflict has continued] CLM-ORG-039 status=reported conf=high type=fact
+   -> 'established/documented' wording on weaker claim
+   "*Documented premises:* individual factional killings are documented, with responsibility usually disputed [CLM-ORG-039;"
+[14. Competing interpretations of why conflict has continued] CLM-ORG-048 status=unverified conf=low type=estimate
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-ORG-048]."
+[14. Competing interpretations of why conflict has continued] CLM-ORG-015 status=unverified conf=low type=allegation
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-ORG-015]."
+[14. Competing interpretations of why conflict has continued] CLM-HIST-079 status=unverified conf=low type=allegation
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-HIST-079]."
+[14. Competing interpretations of why conflict has continued] CLM-BASE-045 status=unverified conf=insufficient_evidence type=allegation
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-BASE-045;"
+[14. Competing interpretations of why conflict has continued] CLM-ORG-073 status=unverified conf=insufficient_evidence type=allegation
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-ORG-073]."
+[15. What remains unknown] CLM-STATE-014 status=reported conf=medium type=fact
+   -> 'established/documented' wording on weaker claim
+   "**The camp list**: camps existing in 1997, withdrawn and re-established [CLM-STATE-014].
+4."
+[15. What remains unknown] CLM-MMR-069 status=unverified conf=insufficient_evidence type=allegation
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-MMR-069].
+9."
+[15. What remains unknown] CLM-HIST-046 status=contested conf=medium type=allegation
+   -> allegation/unverified claim in sentence without attribution or hedge
+   "CLM-HIST-046].
+10."
+flags: 32 (heuristic; each adjudicated by hand)
+------------------------------------------------------------------------------
+Status/confidence of every cited claim, by section (for manual review)
+CLM-HIST-064	verified	high	fact	1. Introduction and question	The Accord was signed on 2 December 1997 between the National Committee and PCJSS, signed by Abul Hasnat Abdullah and J.B. (Santu) Larma.
+CLM-HIST-065	verified	high	fact	1. Introduction and question	The Accord recognised the CHT as a 'tribe-inhabited region' and provided for a Regional Council, strengthened Hill District Councils and a Land Commis
+CLM-BASE-001	verified	high	official_statement	1. Introduction and question	PCJSS's report dated 2 December 2026 states that two-thirds of the Accord's terms, including fundamental aspects, remain unimplemented.
+CLM-BASE-007	corroborated	high	official_statement	1. Introduction and question	On 10 September 2026 the Minister for CHT Affairs, Sa Ching Prue, told Parliament that 65 of the Accord's 72 clauses had been fully implemented at dif
+CLM-BASE-028	corroborated	high	fact	1. Introduction and question	Four security personnel were killed: one Army corporal (reported 3 Dec) and three BGB members (bodies recovered on the morning of 4 Dec).
+CLM-STATE-073	verified	high	official_statement	1. Introduction and question	On 5 December 2026 the PM's Defence Adviser called the Accord a 'betrayal of the nation' and said the government was reconsidering how to take it forw
+CLM-COMM-008	reported	medium	fact	1. Introduction and question	2022 census district populations: Bandarban 481,106, Rangamati 647,586, Khagrachhari 714,119, a CHT total of about 1,842,811.
+CLM-COMM-009	reported	medium	fact	1. Introduction and question	In 2022 the non-Bengali population was about 41% in Bandarban (197,983), 57.6% in Rangamati (372,875) and 48.9% in Khagrachhari (349,390): roughly 920
+CLM-COMM-019	corroborated	medium	fact	1. Introduction and question	A March 2019 gazette replaced the schedule of the Small Ethnic Groups Cultural Institutions Act 2010, listing 50 groups (11 in the CHT, 39 in the plai
+CLM-HIST-048	reported	medium	official_statement	1. Introduction and question	Official figures cited by Amnesty put insurgency deaths at more than 8,500 including about 2,500 civilians.
+CLM-ORG-043	reported	medium	estimate	1. Introduction and question	ICM updated count: 627 to 28 Aug 2022.
+CLM-STATE-074	verified	medium	official_statement	1. Introduction and question	The Home Minister reported 372 armed-group attacks, 316 deaths (308 civilians, 8 security personnel) in the CHT over five years.
+CLM-BASE-065	verified	medium	fact	2.2 Source layers and the in	The ISPR, BGB and police original releases on the incident were not located; all official accounts in this file are as reported by media.
+CLM-BASE-006	reported	low	official_statement	2.3 What was not accessible	The government position on each clause, as quoted in the PCJSS report, is (A10 count of 44 discussed clauses): 29 implemented, 7 under implementation,
+CLM-STATE-003	verified	high	interpretation	2.3 What was not accessible	The UN Permanent Forum's 2011 study described Operation Uttoron as an executive order conferring rights on the military to intervene in civil matters.
+CLM-COMM-004	verified	high	fact	2.3 What was not accessible	Preliminary 2022 national counts: Chakma 483,299 (29.29% of ethnic population), Marma 224,261 (13.59%), Tripura 156,578 (9.49%).
+CLM-HIST-003	corroborated	high	fact	3.1 The colonial regime of s	The Chittagong area, including the hills, was ceded to the East India Company in 1760.
+CLM-HIST-001	corroborated	medium	fact	3.1 The colonial regime of s	In the Mughal period Chakma chiefs paid tribute in cotton and were otherwise left largely to their own affairs; the East India Company initially conti
+CLM-HIST-006	corroborated	high	fact	3.1 The colonial regime of s	In 1860, following a major Kuki raid, the hill region was separated from Chittagong district as the Chittagong Hill Tracts under a Superintendent; the
+CLM-HIST-008	contested	medium	fact	3.1 The colonial regime of s	The division into three chiefs' circles (Chakma, Bohmong, Mong) is variously dated: boundary gazetted 1880 and effective 1884 (Chowdhury), or 1881 in 
+CLM-HIST-010	verified	high	fact	3.1 The colonial regime of s	The Chittagong Hill-tracts Regulation 1900 (Regulation I of 1900) is dated 17 January 1900 and empowers rules on dividing the Tracts into circles and 
+CLM-HIST-012	reported	medium	fact	3.1 The colonial regime of s	The Rules under the Regulation required the Deputy Commissioner's permission for outsiders to enter or reside, and rule 51 allowed expulsion of 'undes
+CLM-HIST-014	corroborated	high	fact	3.1 The colonial regime of s	The Government of India Act 1935 placed the CHT in the 'excluded area' category ('totally excluded area' per Chowdhury), outside the franchise.
+CLM-HIST-016	contested	medium	interpretation	3.1 The colonial regime of s	Historians dispute whether colonial rule protected the hills: Harun-or-Rashid presents the Regulation as meant to prevent outside influx, while Amnest
+CLM-HIST-015	reported	medium	interpretation	3.1 The colonial regime of s	Chowdhury argues exclusion isolated hill peoples from anti-colonial politics, leaving them without elected representatives at partition.
+CLM-HIST-017	corroborated	medium	fact	3.2 Pakistan: loss of status	At partition in August 1947 the CHT, with a reported non-Muslim population above 97%, was awarded to Pakistan; local leaders raised the Indian flag at
+CLM-HIST-020	verified	high	fact	3.2 Pakistan: loss of status	Pakistan's 1956 constitution kept the excluded status and the 1962 constitution designated a 'tribal area'; the Constitution (First Amendment) removed
+CLM-HIST-021	verified	high	fact	3.2 Pakistan: loss of status	The Appellate Division found that despite the 1964 deletion the CHT continued to be administered under Regulation 1 of 1900 until 26 March 1971.
+CLM-HIST-022	reported	medium	fact	3.2 Pakistan: loss of status	Rule 34 amendments of 1971 and 1979 lifted most restrictions on land settlements and leases to outsiders.
+CLM-HIST-024	contested	medium	fact	3.2 Pakistan: loss of status	Kaptai dam dates vary across sources: construction began 1957 (1956 per Bertocci); completion is given as 1960, 1961, 1962 (power plant operation) or 
+CLM-HIST-025	corroborated	high	estimate	3.2 Pakistan: loss of status	The Kaptai reservoir displaced about 100,000 people, mostly Chakma (Bertocci notes a preliminary estimate of 80,000).
+CLM-HIST-026	corroborated	medium	estimate	3.2 Pakistan: loss of status	The reservoir inundated about 54,000 acres, around 40% of cultivable land (of the CHT per most sources; of Rangamati district per Amnesty 2013).
+CLM-HIST-027	contested	low	estimate	3.2 Pakistan: loss of status	Figures for the total area submerged by Kaptai conflict widely: 254-256 square miles, 'over 400 square miles', 655 or 1,306 sq km, or 1,036 sq km.
+CLM-HIST-028	corroborated	medium	estimate	3.2 Pakistan: loss of status	Around 40,000 displaced Chakma went to India, many in 1964, later resettled in Arunachal Pradesh.
+CLM-HIST-029	corroborated	medium	fact	3.2 Pakistan: loss of status	Compensation for Kaptai was inadequate; resettlement land (20,000-22,000 acres) was under 40% of what was flooded.
+CLM-HIST-030	reported	medium	interpretation	3.2 Pakistan: loss of status	Several authors treat Kaptai as an origin of the conflict: Amnesty says the origin of the problems 'is believed to be' the dam; Harun-or-Rashid calls 
+CLM-HIST-033	corroborated	high	fact	3.3 The constitutional momen	In February 1972 a hill delegation led by M.N. Larma asked Sheikh Mujibur Rahman for autonomy with a legislature, retention of the 1900 Regulation, co
+CLM-HIST-034	reported	low	allegation	3.3 The constitutional momen	Mohsin, citing a delegation member, reports Mujib advised hill people to adopt Bengali identity; this is a second-hand oral account.
+CLM-HIST-036	corroborated	medium	fact	3.3 The constitutional momen	On 31 October 1972 the Constituent Assembly adopted an Article 6 amendment that citizens be known as Bengalis; Larma objected that his people had neve
+CLM-HIST-037	corroborated	high	fact	3.3 The constitutional momen	The Constitution adopted on 4 November 1972 made no special provision for the CHT.
+CLM-HIST-035	contested	medium	fact	3.3 The constitutional momen	PCJSS's founding date is contested: 15 February 1972 or 7 March 1972.
+CLM-ORG-001	verified	high	official_statement	3.3 The constitutional momen	PCJSS's own history page states the party was formed on 15 February 1972 under M.N. Larma.
+CLM-ORG-002	contested	medium	fact	3.3 The constitutional momen	PCJSS's founding date is contested: 15 Feb 1972 (PCJSS), 15 Feb 1973 (Banglapedia), 1972 with first conference 24 June 1972 (Wikipedia).
+CLM-HIST-038	corroborated	medium	fact	3.4 Insurgency, settlement a	Shanti Bahini, PCJSS's armed wing, was formed in 1972-73 (7 January 1973 per Banglapedia) and became militarily active in the mid-1970s, from early 19
+CLM-ORG-003	corroborated	medium	fact	3.4 Insurgency, settlement a	Banglapedia dates the Shanti Bahini's formation to 1973 (declared 7 January 1973), with operations from 1976.
+CLM-STATE-001	corroborated	medium	fact	3.4 Insurgency, settlement a	The Bangladesh Army's counter-insurgency campaign in the CHT is commonly called 'Operation Dabanol' (Dabanal, 'wildfire') and is dated from 1977; no r
+CLM-HIST-040	corroborated	medium	estimate	3.4 Insurgency, settlement a	About 400,000 Bengali settlers were brought into the CHT through a state-organised transmigration programme in 1979-85 as part of counter-insurgency.
+CLM-COMM-011	corroborated	medium	fact	3.4 Insurgency, settlement a	The sharpest demographic change followed a government-sponsored Bengali settlement programme of about 1979-1984.
+CLM-HIST-042	corroborated	medium	fact	3.4 Insurgency, settlement a	The settlement programme was not made public and hill people were not consulted; Adnan described it as executed with the secrecy of a covert military 
+CLM-HIST-043	reported	low	estimate	3.4 Insurgency, settlement a	An estimated 30-50% of transmigrated settlers left within a few years, replaced by self-propelled migrants.
+CLM-COMM-010	reported	medium	estimate	3.4 Insurgency, settlement a	The Bengali share of the CHT population rose from about 1.7% (1872) and 9.6% (1959) to about 40.8% (1981) and 48.7% (1991).
+CLM-HIST-044	contested	medium	estimate	3.4 Insurgency, settlement a	Bengali share of CHT population rose from about 3% (1941) to 6% (1951), 12% (1961), 41% (1981) and 49% (1991) per a PCJSS-compiled census table; Amnes
+CLM-HIST-046	contested	medium	allegation	3.4 Insurgency, settlement a	On or about 25 March 1980 at Kaukhali (Kalampati), Rangamati, the army reportedly fired on lined-up unarmed villagers after an ambush reportedly kille
+CLM-HIST-047	contested	low	estimate	3.4 Insurgency, settlement a	Kaukhali death toll estimates from tribal sources range from 50 to over 200; no official figure located.
+CLM-HIST-053	disputed_attribution	medium	allegation	3.4 Insurgency, settlement a	In May 1989 at Langadu VDP members reportedly killed hill villagers in reprisal; the government called it a spontaneous outburst and said 39 were char
+CLM-HIST-054	disputed_attribution	medium	allegation	3.4 Insurgency, settlement a	On 10 April 1992 at Logang cluster village, Panchari, Khagrachhari, villagers were killed and houses burned; Amnesty reported settlers with VDP and An
+CLM-HIST-055	contested	low	estimate	3.4 Insurgency, settlement a	Logang death toll claims range from 12-13 (official/defence) through 138 bodies seen by the district council chairman, 'more than 200' (visitors' join
+CLM-HIST-056	reported	medium	fact	3.4 Insurgency, settlement a	No Logang inquiry report has been published.
+CLM-HIST-058	disputed_attribution	medium	allegation	3.4 Insurgency, settlement a	On 17 November 1993 at Naniarchar, Rangamati, Hill Students' Council demonstrators were killed; Amnesty reported army firing and settler attacks, whil
+CLM-HIST-059	contested	low	estimate	3.4 Insurgency, settlement a	Naniarchar death toll: government 13 then 20; media ~23; local rights groups ~30; Amnesty list of 29 hill dead.
+CLM-HIST-060	reported	medium	fact	3.4 Insurgency, settlement a	A one-person inquiry under retired judge Habibur Rahman was announced for Naniarchar; its findings were not known by February 1994.
+CLM-HR-008	reported	medium	fact	3.4 Insurgency, settlement a	Bengali residents were also victims of insurgent-era massacres. Human Rights Watch reported Shanti Bahini militants killed about thirty Bengali settle
+CLM-HR-009	unverified	low	allegation	3.4 Insurgency, settlement a	Bengali community sources and a local government officer say about 400 Bengalis were killed by the Shanti Bahini at Bhushanchhara, Barkal, on 31 May 1
+CLM-HIST-052	corroborated	medium	fact	3.4 Insurgency, settlement a	Amnesty reported massacres in 1986 and tens of thousands of hill people sought refuge in India, especially 1980-early 1990s.
+CLM-HIST-049	corroborated	high	fact	3.4 Insurgency, settlement a	M.N. Larma was killed on 10 November 1983 in intra-party conflict; the movement split into Larma and Priti factions.
+CLM-ORG-004	contested	medium	fact	3.4 Insurgency, settlement a	PCJSS/Shanti Bahini split into Larma and Priti (Preeti) groups, the latter led by Priti Kumar Chakma; dated 24 Oct 1982 (Banglapedia PCJSS entry) or a
+CLM-HIST-050	corroborated	medium	fact	3.4 Insurgency, settlement a	The Priti faction surrendered on 29 April 1985; about 300 fighters accepted a rehabilitation package.
+CLM-HIST-051	corroborated	medium	fact	3.5 Negotiation and the Acco	Talks with the Ershad government (six rounds per PCJSS) were followed by the 1989 creation of three elected district councils with two-thirds hill maj
+CLM-HIST-057	corroborated	high	fact	3.5 Negotiation and the Acco	PCJSS declared a unilateral ceasefire in August 1992 (10 Aug per PCJSS) which held until the Accord; the Khaleda Zia government formed a committee in 
+CLM-HIST-063	corroborated	high	fact	3.5 Negotiation and the Acco	The Hasina government formed a National Committee chaired by the Chief Whip (Abul Hasnat Abdullah) in October 1996; talks began December 1996 (seven r
+CLM-HIST-062	reported	medium	fact	3.5 Negotiation and the Acco	Refugee repatriation from Tripura began under a 1994 agreement; after a 9 March 1997 agreement all some 64,000 refugees returned.
+CLM-HIST-061	disputed_attribution	medium	allegation	3.5 Negotiation and the Acco	Kalpana Chakma, Hill Women's Federation organizer, was abducted on 12 June 1996 by men believed to be security personnel; the inquiry report was not m
+CLM-HIST-066	corroborated	medium	fact	3.5 Negotiation and the Acco	Arms surrender began 10 February 1998 at Khagrachhari (planned for 9 Feb); about 2,000 fighters had surrendered by 5 March 1998, versus ~2,500 'regula
+CLM-ORG-010	unverified	insufficient_evidence	fact	3.5 Negotiation and the Acco	Retrieved sources do not establish the first ceremony date (9 or 10 Feb 1998) or totals surrendered.
+CLM-HIST-067	reported	medium	fact	3.5 Negotiation and the Acco	The BNP opposition rejected the Accord and staged protests; Hill Students' Council, Hill People's Council and Hill Women's Federation challenged PCJSS
+CLM-HIST-069	reported	medium	fact	3.5 Negotiation and the Acco	UPDF was formed in 1998 by opponents of the Accord seeking full autonomy (26 December 1998 per secondary sources).
+CLM-ORG-018	corroborated	high	official_statement	3.5 Negotiation and the Acco	UPDF was announced after a Dhaka conference on 25-26 Dec 1998 by members of PCP, PGP and HWF.
+CLM-BASE-003	verified	high	fact	4.1 Structure and design wea	Of the 72 Accord clauses, the PCJSS report discusses 44 individually and does not separately assess 28 (A10 count from accord_provisions.json).
+CLM-STATE-064	verified	high	interpretation	4.1 Structure and design wea	The Accord set no overall implementation timetable and no independent monitoring body, and lacks constitutional protection (UN 2011).
+CLM-STATE-065	verified	high	fact	4.1 Structure and design wea	The Accord Implementation Committee lapsed under the 2001-06 BNP government, was reconstituted in 2009, and on 12 January 2025 was reconstituted by th
+CLM-STATE-066	reported	low	fact	4.1 Structure and design wea	No reconstitution of the Implementation Committee by the post-February-2026 government was found; PCJSS on 2 December 2026 demanded formation of a mon
+CLM-HIST-068	reported	medium	fact	4.1 Structure and design wea	The CHT Regional Council Act (Act 12 of 1998) was enacted in May 1998.
+CLM-HIST-072	corroborated	medium	fact	4.1 Structure and design wea	On 13 April 2010 the High Court declared the Regional Council Act 1998 unconstitutional as violating the unitary state, while holding the Accord legal
+CLM-STATE-032	corroborated	high	fact	4.1 Structure and design wea	On 13 April 2010 the High Court declared the CHTRC Act 1998 unconstitutional; the Appellate Division stayed the judgment and appeals remain pending pe
+CLM-HIST-074	verified	high	fact	4.1 Structure and design wea	On 22 November 2016 the Appellate Division set aside the High Court's 'dead law' observation, holding the 1900 Regulation in force.
+CLM-COMM-025	verified	high	fact	4.1 Structure and design wea	On 22 November 2016 the Appellate Division (Government v Rangamati Food Products Ltd) set aside the High Court's 2003 observation that the CHT Regulat
+CLM-COMM-026	verified	high	fact	4.1 Structure and design wea	The Appellate Division held that the Regulation recognises customary law on land, forest and resources and that family and customary disputes remain t
+CLM-STATE-056	verified	high	official_statement	4.2 The headline figures	The government's headline claim is 65 of 72 clauses fully implemented, 3 partially and 4 under implementation (MoCHTA secretary at UNPFII, April 2026;
+CLM-BASE-008	reported	medium	official_statement	4.2 The headline figures	At the 25th session of the UN Permanent Forum on Indigenous Issues (April 2026), the Secretary of the Ministry of CHT Affairs stated that 65 clauses w
+CLM-STATE-057	reported	medium	official_statement	4.2 The headline figures	Earlier government figures were 48 implemented, 15 partially and 9 in progress (cited 2016-2020; still on MoCHTA's website per a December 2025 report)
+CLM-HIST-075	contested	medium	official_statement	4.2 The headline figures	Implementation counts conflict: government 48/72 (2016) and 65/72 (2026); PCJSS 26 (2016) and about two-thirds unimplemented (2026).
+CLM-BASE-002	verified	medium	fact	4.2 The headline figures	The PCJSS report does not give a numeric count of implemented, partially implemented and unimplemented clauses; its headline figure is the proportion 
+CLM-COMM-041	contested	high	official_statement	4.2 The headline figures	The government says 65 of 72 Accord clauses are fully implemented; PCJSS says 25 fully, 18 partly and 29 not implemented.
+CLM-STATE-058	reported	medium	official_statement	4.2 The headline figures	PCJSS's headline count is 25 implemented, 18 partially and 29 not implemented (2025-2026); earlier PCJSS figures were 26 (2016) and 25/13/34 (c.2018-1
+CLM-BASE-014	reported	medium	official_statement	4.2 The headline figures	PCJSS (MN Larma faction), at a Khagrachhari press conference on 30 November 2026, said 25 clauses were fully implemented, 18 partially and 29 awaiting
+CLM-BASE-015	contested	low	interpretation	4.2 The headline figures	The 25/18/29 breakdown circulating in coverage is the MN Larma faction's figure, not a figure in the Santu Larma-led PCJSS's 2 December 2026 report.
+CLM-ORG-012	verified	high	official_statement	4.2 The headline figures	PCJSS's 2 Dec 2026 statement says two-thirds of Accord provisions are unfulfilled (HDC: 16 of 35 implemented, 4 partly, 15 not).
+CLM-BASE-005	verified	high	official_statement	4.2 The headline figures	The Daily Star attributes to PCJSS part-level counts: of 35 Hill District Council provisions, 16 fully, 4 partially and 15 not implemented; of 14 Regi
+CLM-STATE-054	reported	medium	official_statement	4.3 The quantitative compari	PCJSS's 2 December 2026 report discusses 44 of the 72 clauses separately; on those, the government (as quoted by PCJSS) says 29 implemented, 6 partial
+CLM-STATE-055	verified	high	fact	4.3 The quantitative compari	On the same 44 clauses PCJSS says 4 implemented, 11 partially, 23 not implemented, 2 inadequately, 1 not fully, 2 mixed and 1 unclear; the parties agr
+CLM-BASE-004	reported	medium	interpretation	4.3 The quantitative compari	In PCJSS's own clause-level verdicts (A10 count from the tracker), of the 44 clauses discussed PCJSS rates 23 not implemented, 11 partially implemente
+CLM-BASE-010	reported	medium	interpretation	4.3 The quantitative compari	The government and PCJSS assessments differ on at least 39 of the 44 clauses PCJSS discusses; they agree on 4 (B.4(d), D.12, D.13, D.19), all rated im
+CLM-STATE-059	reported	medium	interpretation	4.3 The quantitative compari	The clause-level positions in the PCJSS 2026 report cannot be reconciled with either side's headline figures: the government's 'partially' (6) and 'un
+CLM-STATE-060	reported	medium	fact	4.3 The quantitative compari	Amnesty (2020), using PCJSS's 2019 report, gave part-level splits: Part A government 4/4 implemented vs PCJSS 0; Part B 24 vs 16 of 35; Part C 6 vs 4 
+CLM-STATE-061	corroborated	medium	interpretation	4.4 The definitional gap	The two sides use different definitions: the government counts a clause implemented once a law is passed or body formed and calls unfinished items 'un
+CLM-BASE-011	reported	medium	interpretation	4.4 The definitional gap	The two sets of figures are not interchangeable: the government counts 72 clauses as units with 'fully implemented' as the label, while PCJSS judges i
+CLM-STATE-062	reported	medium	fact	4.5 Independent assessments	No independent clause-by-clause assessment of all 72 clauses was found; the closest independent assessments are the Peace Accords Matrix (thematic, to
+CLM-BASE-009	unverified	medium	fact	4.5 Independent assessments	The government's claim that 65 of 72 clauses are fully implemented has not been independently verified; no independent clause-level audit was located.
+CLM-STATE-063	verified	high	fact	4.5 Independent assessments	PAM rated disarmament, demobilisation, reintegration and prisoner release fully implemented by 2007, but decentralisation, land, refugees, IDPs, troop
+CLM-STATE-009	verified	high	fact	5.1 The Army and Operation U	Accord clause D17(a) required phased withdrawal of all temporary Army, Ansar and VDP camps to permanent cantonments, except BDR and six named permanen
+CLM-STATE-010	corroborated	medium	fact	5.1 The Army and Operation U	No time-limit for camp withdrawal under D17 has ever been announced.
+CLM-STATE-002	corroborated	medium	fact	5.1 The Army and Operation U	'Operation Uttoron' (Uttaran, 'upliftment') replaced Operation Dabanol and is dated by PCJSS-aligned and UPR sources to 1 September 2001.
+CLM-STATE-004	verified	high	official_statement	5.1 The Army and Operation U	Operation Uttoron remained in force in November 2026: the Home Minister told parliament it was continuing to maintain peace and suppress armed activit
+CLM-STATE-005	corroborated	medium	fact	5.1 The Army and Operation U	The 24th Infantry Division, headquartered at Chattogram Cantonment, is the Army formation responsible for the CHT.
+CLM-STATE-007	reported	low	estimate	5.1 The Army and Operation U	The UN study reported military officials' statement that about one third of the Army was deployed in the CHT, about one tenth of national territory.
+CLM-STATE-011	verified	high	official_statement	5.2 Camp withdrawal: the sha	Government/Army figures for camps withdrawn: about 70 (2000), 172 (c.2006, as recorded by PCJSS), about 200 (1998-2008/2009, ISPR and GOC), plus 35 an
+CLM-STATE-012	reported	medium	allegation	5.2 Camp withdrawal: the sha	PCJSS and aligned sources give much lower withdrawal figures: 60 of 500 (1999), 31 of about 500 (c.2006), about 74 of 500+ (2011), and 101 of 545 (66 
+CLM-BASE-016	verified	high	official_statement	5.2 Camp withdrawal: the sha	The PCJSS report states that 101 of more than 500 temporary military camps have been withdrawn and calls 'Operation Uttoron' de facto military rule.
+CLM-ORG-013	verified	medium	official_statement	5.2 Camp withdrawal: the sha	PCJSS states only 101 of 545 temporary camps were withdrawn and 17 new camps set up since 2023-24, some for anti-KNF operations.
+CLM-STATE-013	reported	low	estimate	5.2 Camp withdrawal: the sha	Independent/academic estimates fall between: Panday and Jamil put withdrawals at 152 of 543 camps; PAM calculated 66-94% of camps not removed as of 20
+CLM-STATE-014	reported	medium	fact	5.2 Camp withdrawal: the sha	The government has never published a list of dismantled camps despite PCJSS requests.
+CLM-STATE-016	reported	low	allegation	5.2 Camp withdrawal: the sha	A 13 April 2022 APBn directive reportedly ordered police deployment at the sites of 240 camps withdrawn by the Army; PCJSS says this violates D17(a)-(
+CLM-STATE-015	unverified	low	allegation	5.2 Camp withdrawal: the sha	PCJSS-aligned sources allege some withdrawn camps were re-established (about 20 during COVID-19) and new camps created during operations against the K
+CLM-STATE-020	verified	medium	official_statement	5.2 Camp withdrawal: the sha	The Army presents its CHT role as stabilising: an ISPR statement (Sept 2025) blamed UPDF-linked groups for orchestrated unrest and said it acted with 
+CLM-STATE-019	verified	medium	interpretation	5.2 Camp withdrawal: the sha	The UN 2011 study stated the army continued to oppose substantive progress on Accord implementation.
+CLM-STATE-023	verified	high	fact	5.3 Border guards and police	The Accord exempts the border force (BDR, now BGB) from the camp-withdrawal provision of D17.
+CLM-STATE-024	corroborated	medium	fact	5.3 Border guards and police	Clauses B24-B25 (hill district police under HDC appointment) are, in the government's words as quoted by PCJSS, 'ongoing'; PCJSS says unimplemented; P
+CLM-COMM-062	verified	high	interpretation	5.3 Border guards and police	Raja Devasish Roy called for a mixed security force with proportional ethnic representation, noting security forces in hill towns are entirely Bengali
+CLM-STATE-026	corroborated	high	fact	5.4 Civil institutions	The Ministry of CHT Affairs began operating on 15 July 1998 under Accord clause D19, which requires a minister from among the tribal people.
+CLM-STATE-028	corroborated	high	fact	5.4 Civil institutions	CHT Affairs Minister Dipen Dewan resigned on 1 June 2026 citing health; local BNP figures disputed that reason. Sa Ching Prue (Bandarban MP) was sworn
+CLM-STATE-027	corroborated	medium	fact	5.4 Civil institutions	In 2026 the BNP government appointed a non-hill State Minister for CHT Affairs (Mir Mohammad Helal Uddin), given oversight of administration and law a
+CLM-STATE-029	verified	high	fact	5.4 Civil institutions	The CHT Regional Council Act 1998 provides a 22-member council (chair, 12 tribal, 6 non-tribal, 3 women's seats, plus three HDC chairs) indirectly ele
+CLM-STATE-030	verified	high	fact	5.4 Civil institutions	Section 53 of the CHTRC Act requires the government to consult the Council when making any law concerning the CHT.
+CLM-STATE-031	verified	high	fact	5.4 Civil institutions	Section 54 of the CHTRC Act provides for a government-nominated Interim Council until an elected council is formed; because HDC elections have not bee
+CLM-STATE-034	verified	high	fact	5.4 Civil institutions	HDC elections have been held only once, in 1989; the councils have since been run by government-nominated interim councils.
+CLM-STATE-035	reported	medium	fact	5.4 Civil institutions	The main obstacle to HDC elections is the voter list: the Accord limits voters to permanent residents, and PCJSS rejects lists including non-permanent
+CLM-STATE-036	contested	medium	fact	5.4 Civil institutions	Subjects transferred to HDCs: the UN study says 15 subjects before 1997 and only 5 more after; PCJSS (2020) says 17 of 33 functions transferred; the g
+CLM-STATE-037	corroborated	high	fact	5.4 Civil institutions	The interim government dissolved the three HDCs and reconstituted them with nominees by notification of 7 November 2024.
+CLM-STATE-038	corroborated	medium	fact	5.4 Civil institutions	On 20 August 2026 MoCHTA reconstituted all three HDCs (chair plus 14 members each) 'until further orders'; the Rangamati chair named is the district B
+CLM-STATE-040	verified	high	fact	5.4 Civil institutions	The CHT Development Board was created by Ordinance LXXVII of 21 October 1976 under martial-law proclamations, with a government-appointed chairman; it
+CLM-STATE-041	reported	medium	interpretation	5.4 Civil institutions	The CHTRC Act gives the Council overall supervision of the CHTDB, but Amnesty (2020) says the 2014 Act lets the Board bypass local government bodies.
+CLM-STATE-043	verified	high	fact	5.4 Civil institutions	The Land Dispute Settlement (Resolution) Commission Act 2001 (Act 53 of 2001) received assent on 17 July 2001; the commission comprises a retired Supr
+CLM-STATE-046	reported	medium	fact	5.4 Civil institutions	The Act was amended in 2016 to curb the chairman's discretionary power (cabinet approval 1 Aug 2016; parliament reportedly 6 Oct 2016); Bengali studen
+CLM-STATE-047	corroborated	medium	fact	5.4 Civil institutions	Rules under section 18 of the Act had still not been framed as of 2022, which the commission and observers say prevents hearings; no source found that
+CLM-STATE-048	corroborated	medium	fact	5.4 Civil institutions	The commission had received about 22,000 applications (22,090 per its secretary in 2019; 22,468 pending in 2022) and had decided none.
+CLM-BASE-019	reported	medium	official_statement	5.4 Civil institutions	PCJSS states the Land Dispute Resolution Commission has not resolved a single land dispute.
+CLM-STATE-049	corroborated	medium	fact	5.4 Civil institutions	Commission meetings have repeatedly been postponed after hartals by Bengali organisations, including an October 2025 Rangamati meeting.
+CLM-COMM-046	corroborated	high	fact	5.4 Civil institutions	PCNP and other Bengali groups called hartals against the 2016 amendment of the Land Commission Act and against Commission meetings, which were postpon
+CLM-STATE-051	corroborated	medium	fact	5.4 Civil institutions	A Home Ministry decision of 7 January 2015 (order dated 18 January) contained 11 decisions, including a month's advance application by foreigners to v
+CLM-STATE-053	reported	medium	fact	5.4 Civil institutions	On 23 March 2015 the State Minister withdrew the one-month advance-application rule for tourists, but retained notification for tourists and 20-day pr
+CLM-STATE-070	corroborated	high	fact	5.5 The security turn of 202	On 10 September 2026 the Cabinet Division created a National Committee (PM chair, DGFI DG as member-secretary, Armed Forces Division as secretariat), 
+CLM-BASE-018	reported	medium	official_statement	5.5 The security turn of 202	Home Minister Salahuddin Ahmed said the committees aim at a mutually acceptable solution and that reassessing the Accord was a BNP election pledge.
+CLM-HIST-077	reported	medium	official_statement	5.5 The security turn of 202	Three committees formed on 10 September 2026 to reassess the Accord; Home Minister says reassessment was a BNP pledge; PCJSS says they sideline the co
+CLM-BASE-017	verified	high	official_statement	5.5 The security turn of 202	The PCJSS report objects to three CHT committees formed on 10 September 2026 (national, executive, consultative), arguing that the executive committee
+CLM-STATE-071	corroborated	medium	interpretation	5.5 The security turn of 202	CHTC and IWGIA and 52 Bangladeshi civil society figures criticised the 2026 committees for placing military and intelligence agencies at the centre of
+CLM-STATE-072	reported	medium	interpretation	5.5 The security turn of 202	The 2026 committee structure resembles the 'strategic management forum' proposed by the Armed Forces Division in 2010, which the UN study criticised.
+CLM-BASE-022	reported	medium	official_statement	5.5 The security turn of 202	The Ministry of CHT Affairs marked the anniversary with a Dhaka seminar on 'Bangladeshi nationalism' at which the minister said the greatest achieveme
+CLM-COMM-013	corroborated	medium	fact	6.1 Who lives in the CHT, an	Chakma and Tanchangya are Indo-Aryan languages close to Chittagonian; Marma, Mro, Bawm, Pangkhua, Lushai, Khumi, Khyang, Chak and Kokborok/Usui (Tripu
+CLM-COMM-012	reported	medium	fact	6.1 Who lives in the CHT, an	Religious composition by district (2022): Bandarban 52.7% Muslim, 29.5% Buddhist, 9.8% Christian; Rangamati 57.3% Buddhist, 36.3% Muslim; Khagrachhari
+CLM-COMM-014	corroborated	high	fact	6.1 Who lives in the CHT, an	The Bawm are almost entirely Christian and live mainly in Ruma, Thanchi, Rowangchhari and Sadar upazilas of Bandarban.
+CLM-COMM-015	reported	medium	fact	6.1 Who lives in the CHT, an	The Mro live mainly in Bandarban, practise jhum cultivation, and follow animist traditions, Buddhism, Christianity or Krama, a religion founded within
+CLM-COMM-001	verified	high	fact	6.1 Who lives in the CHT, an	The 2022 census (preliminary) counted 1,650,159 people in ethnic minority categories nationally, about 64,000 more than the 1,586,141 counted in 2011,
+CLM-COMM-002	reported	medium	estimate	6.1 Who lives in the CHT, an	Indigenous organisations estimate the ethnic minority population at about 3 to 4 million in 54 or more communities, two to more than double the census
+CLM-COMM-003	contested	medium	allegation	6.1 Who lives in the CHT, an	Community leaders and researchers alleged that 2022 census enumerators skipped remote villages and in some cases did not use the ethnicity option; the
+CLM-COMM-006	contested	medium	fact	6.1 Who lives in the CHT, an	BBS adjusted (post-enumeration-check) 2022 figures for the CHT give lower counts for small groups than the preliminary national table: Bawm 12,311, Kh
+CLM-COMM-016	verified	high	fact	6.2 The terminology dispute	Article 6(2) of the Constitution states that the people of Bangladesh shall be known as Bangalees as a nation and citizens as Bangladeshis.
+CLM-COMM-017	verified	high	fact	6.2 The terminology dispute	Article 23A, added by the Fifteenth Amendment (2011), commits the state to protect the culture of 'tribes, minor races, ethnic sects and communities' 
+CLM-HIST-073	corroborated	high	fact	6.2 The terminology dispute	The 2011 Fifteenth Amendment recognised 'tribes, minor races, ethnic sects and communities' (Article 23A) rather than indigenous peoples.
+CLM-COMM-018	verified	high	official_statement	6.2 The terminology dispute	PCJSS president Santu Larma rejected the 2011 amendment proposals and demanded constitutional recognition of indigenous (Adivasi) peoples and of each 
+CLM-COMM-022	verified	high	official_statement	6.2 The terminology dispute	On 11 August 2026 Home Minister Salahuddin Ahmed said there is no indigenous group in Bangladesh, at a roundtable titled 'Indigenous Identity is irrel
+CLM-COMM-023	reported	low	official_statement	6.2 The terminology dispute	The CHT Commission and IWGIA publicly objected to ministers' denial of Indigenous identity and in February 2026 welcomed the appointment of an indigen
+CLM-COMM-029	verified	high	fact	6.3 Customary and elected in	The CHT is divided into three circles (Chakma, Bohmong, Mong) headed by hereditary chiefs (Rajas), with mauza headmen and village karbaris below; chie
+CLM-COMM-028	corroborated	medium	fact	6.3 Customary and elected in	The High Court 'dead law' rulings arose from writ petitions by two companies, Rangamati Food Products Ltd and Wagachara (Tea) Estate Ltd; review petit
+CLM-COMM-033	verified	high	fact	6.3 Customary and elected in	The Accord requires a circle chief's certificate (based on headman or local chair certification) to determine non-tribal status for council candidacy.
+CLM-COMM-035	corroborated	high	fact	6.3 Customary and elected in	Hill District Council elections were held only once, in 1989; since then councils have been run by government-nominated interim bodies.
+CLM-COMM-036	corroborated	medium	fact	6.3 Customary and elected in	Voter lists of permanent residents required by the Accord have not been prepared, and the Election Commission said it never received a request from th
+CLM-COMM-037	reported	high	fact	6.3 Customary and elected in	Santu Larma (PCJSS) has chaired the CHT Regional Council since its formation without an election.
+CLM-COMM-039	verified	high	interpretation	6.3 Customary and elected in	Raja Devasish Roy described the Accord's regional autonomy as negligible and said the Regional Council has not been allowed to exercise its responsibi
+CLM-COMM-042	reported	low	interpretation	6.3 Customary and elected in	Rights activist Nirupa Dewan noted the Accord envisaged one-third Bengali membership of district councils whereas nominated councils had roughly equal
+CLM-COMM-045	corroborated	high	official_statement	6.4 Bengali residents' organ	Parbatya Chattogram Nagorik Parishad (PCNP) demands include repeal of the CHT Regulation 1900, abolition of the Raja's certificate, plains-style land 
+CLM-ORG-079	reported	medium	fact	6.4 Bengali residents' organ	Parbatya Chattogram Nagorik Porishad called a 13 Oct 2025 Bandarban hartal on eight demands incl. repeal of the 1900 Regulation and restoring 246 camp
+CLM-COMM-044	reported	medium	official_statement	6.4 Bengali residents' organ	Parbatya Chattogram Sama Odhikar Andolon's coordinator argued Bengalis are the most disadvantaged group in the hills and sought merit-only recruitment
+CLM-COMM-043	reported	medium	fact	6.4 Bengali residents' organ	In late 2025 Bengali organisations padlocked the Rangamati HDC building over a teacher-recruitment notice and demanded the national merit/quota system
+CLM-COMM-047	reported	medium	official_statement	6.4 Bengali residents' organ	A 'CHT Citizens' Forum' demanded in December 2024 amendment of Accord provisions it called unconstitutional and discriminatory.
+CLM-HIST-081	reported	medium	interpretation	6.4 Bengali residents' organ	A Bengali-residents' forum (CHT Citizens' Forum) demanded amendment of Accord provisions it calls unconstitutional and discriminatory.
+CLM-ORG-082	unverified	low	allegation	6.4 Bengali residents' organ	PCJSS alleges settler organisations aim to cancel the Accord.
+CLM-BASE-025	reported	low	fact	6.4 Bengali residents' organ	No December 2026 statement by a Bengali residents' or settler organisation on the Accord was located; the latest directly read is a December 2024 CHT 
+CLM-COMM-060	reported	medium	fact	6.4 Bengali residents' organ	In September 2024 a mob killing in Khagrachhari Sadar triggered communal violence in Khagrachhari and Rangamati in which at least four indigenous peop
+CLM-HIST-076	reported	medium	fact	6.4 Bengali residents' organ	In September 2024 violence in Khagrachhari and Rangamati after a mob killing of a Bengali youth left four dead; Section 144 was imposed.
+CLM-COMM-061	unverified	low	allegation	6.4 Bengali residents' organ	IWGIA alleges security forces supported or tolerated attacks by Bengali settlers in September 2024; EUAA could not corroborate some elements.
+CLM-STATE-068	reported	medium	fact	6.4 Bengali residents' organ	After September 2024 violence in Khagrachhari and Rangamati (four reported deaths), the interim government sent advisers and announced a probe; one ad
+CLM-COMM-034	verified	high	fact	6.5 Smaller communities and 	The Accord fixes Regional Council seats by community: of 12 male tribal seats, 5 Chakma, 3 Marma, 2 Tripura, 1 Mro and Tanchangya, 1 shared by Lushai,
+CLM-COMM-057	reported	medium	official_statement	6.5 Smaller communities and 	The KNF's proposed territory excluded the Chakma, Marma and Tripura, reflecting grievances about the dominance of larger groups.
+CLM-COMM-056	reported	medium	fact	6.5 Smaller communities and 	The KNF claims to represent six communities (Bawm, Pangkhua, Lushai, Khumi, Mro, Khyang); leaders of other communities have publicly denied links, and
+CLM-COMM-059	contested	medium	allegation	6.5 Smaller communities and 	Mro and Tripura families in Lama (Bandarban) accused a rubber company of burning about 400 acres of their jhum land on 26 April 2022; the company deni
+CLM-BASE-066	disputed_attribution	low	allegation	6.5 Smaller communities and 	In June 2022 the KNF claimed on Facebook a killing of three people in Bilaichhari; victims' community organisation called them innocent Tripuras; poli
+CLM-COMM-031	reported	medium	fact	6.5 Smaller communities and 	U Chaw Prue Chowdhury was the 17th Bohmong chief as of 2019; the Bohmong Circle covers Bandarban and parts of Rajasthali and Kaptai.
+CLM-COMM-049	corroborated	high	fact	6.6 The Bawm community, 2022	From 7 April 2024 more than 100 Bawm were arrested in security operations following the 2-3 April 2024 KNF bank robberies in Ruma and Thanchi; Amnesty
+CLM-COMM-050	reported	medium	fact	6.6 The Bawm community, 2022	Amnesty reported in December 2025 that of 142 people arrested in April 2024, 59 remained detained without trial, 80 had been bailed and three had died
+CLM-COMM-051	reported	medium	fact	6.6 The Bawm community, 2022	Food and movement restrictions were imposed in Ruma and Thanchi in 2024, including limits of 5 kg (sometimes 1 kg) of rice per purchase and ID checks 
+CLM-COMM-052	contested	low	allegation	6.6 The Bawm community, 2022	Rights groups allege extrajudicial killings of Bawm civilians in 2024 (IWGIA at least 10; RRAG 13); EUAA could not corroborate all items and military 
+CLM-COMM-053	contested	low	estimate	6.6 The Bawm community, 2022	Estimates of displaced Bawm range from about 1,000-1,200 in Mizoram to 3,000 (community leader) and 4,000 (IWGIA, Oct 2022-Sep 2024).
+CLM-BASE-053	reported	medium	fact	6.6 The Bawm community, 2022	Police records reported by Prothom Alo show 30 cases filed against KNF over five years, with charge sheets in only four, and at least 199 people arres
+CLM-ORG-011	corroborated	high	fact	7.1 The organisations	After the Accord the Shanti Bahini disbanded and PCJSS became a mainstream party campaigning for implementation.
+CLM-ORG-019	verified	medium	official_statement	7.1 The organisations	UPDF's founding declaration called the JSS politically bankrupt for signing the Accord.
+CLM-ORG-020	reported	medium	official_statement	7.1 The organisations	UPDF seeks a 'fully autonomous' Hill Tracts by peaceful, democratic means.
+CLM-ORG-024	reported	medium	official_statement	7.1 The organisations	UPDF says it contested the 2001, 2008, 2014 and 2018 elections.
+CLM-ORG-034	contested	medium	fact	7.1 The organisations	PCJSS (MN Larma) founding is contested: 2007 reformist breakaway (BenarNews, Wikipedia) vs 2010 split (ICM), with ICM listing a separate 2007 'PCJSS-R
+CLM-ORG-038	corroborated	high	fact	7.1 The organisations	UPDF (Democratic) broke away in November 2017 under Tapan Jyoti Chakma (Barma).
+CLM-ORG-037	reported	medium	fact	7.1 The organisations	By 2018 PCJSS (MN Larma) and UPDF (Democratic) were described as allied.
+CLM-ORG-052	contested	medium	fact	7.1 The organisations	KNF origins conflict: KNDO NGO founded 2012 by Nathan Bawm, renamed KNF 2018, logo 2008 (UNB) vs KCNDO 2008, KNV 2016, KNF 2020 (Wikipedia).
+CLM-ORG-053	corroborated	high	fact	7.1 The organisations	KNF went public on Facebook in 2022, claiming six communities and demanding a separate state of nine upazilas of Rangamati and Bandarban.
+CLM-ORG-054	reported	medium	official_statement	7.1 The organisations	KNF proposed a Kuki-Chin Territorial Council and later sought autonomy for seven upazilas outside HDC/Regional Council jurisdiction.
+CLM-ORG-055	contested	low	estimate	7.1 The organisations	KNA, KNF's armed wing, active since 2022; KNF claims 3,000+, other estimates 50-60.
+CLM-ORG-060	contested	low	fact	7.1 The organisations	KNF's legal status is unclear: AFP says outlawed 2023; the Accord monitoring committee called it terrorist in Aug 2023; no gazette located.
+CLM-ORG-039	reported	high	fact	7.2 Documented conduct and e	On 3 May 2018 a PCJSS (MNL) vice-president/upazila chairman was shot dead; on 4 May five, including Tapan Jyoti Chakma, were shot dead en route to his
+CLM-ORG-040	disputed_attribution	medium	fact	7.2 Documented conduct and e	Responsibility for the May 2018 killings is disputed; no court finding located.
+CLM-ORG-041	disputed_attribution	medium	fact	7.2 Documented conduct and e	A UPDF (Democratic) coordinator was shot dead in Panchhari on 27 Mar 2026; UPDF-D blamed UPDF, which denied it.
+CLM-ORG-049	disputed_attribution	low	fact	7.2 Documented conduct and e	A UPDF youth-wing central vice-president was shot dead in Rangamati on 17 Apr 2026; UPDF blamed JSS, which denied it.
+CLM-ORG-042	reported	medium	estimate	7.2 Documented conduct and e	ICM partial data: 623 killed in factional clashes, Accord to 19 Dec 2021 (318 UPDF, 203 PCJSS, 86 PCJSS-MNL, 10 UPDF-D, 6 Reformation).
+CLM-ORG-045	verified	high	official_statement	7.2 Documented conduct and e	Home Minister told Parliament (11 Nov 2026) armed groups killed 308 civilians and 8 security personnel in five years; 471 extortion incidents.
+CLM-BASE-026	reported	medium	official_statement	7.2 Documented conduct and e	On 11 November 2026 the Home Minister told Parliament that over five years armed groups carried out 372 attacks in the CHT, killing 316 people (308 ci
+CLM-ORG-061	corroborated	medium	fact	7.2 Documented conduct and e	Talks with KNF began 29 May 2023; an 18-member Peace Establishment Committee under BHDC chairman Kyaw Shwe Hla Marma formed 9 June 2023 (29 May per Bo
+CLM-ORG-062	corroborated	high	fact	7.2 Documented conduct and e	KNF agreed to keep peace in a virtual meeting (July 2023); direct talks 5 Nov 2023 and 5 Mar 2024; two MoUs.
+CLM-ORG-063	verified	high	fact	7.2 Documented conduct and e	Talks were suspended on 4 April 2024 after the bank robberies.
+CLM-ORG-064	corroborated	high	fact	7.2 Documented conduct and e	On 2 Apr 2024 attackers in Ruma seized 14 police/Ansar weapons and abducted a bank manager (CID: vault not breached); on 3 Apr about Tk 17.5 lakh was 
+CLM-ORG-065	verified	high	official_statement	7.2 Documented conduct and e	The Home Minister and police attributed the robberies to KNF; no KNF claim found.
+CLM-ORG-032	verified	high	fact	7.2 Documented conduct and e	ISPR announced an operation against 'UPDF (main faction)' in Rangamati on 24 June 2025.
+CLM-ORG-028	verified	high	official_statement	7.2 Documented conduct and e	The Army blamed UPDF and affiliates for the Sept 2025 Khagrachhari unrest, calling it an orchestrated conspiracy.
+CLM-ORG-014	unverified	low	allegation	7.3 Allegations	PCJSS's 2025 report attributes 33 incidents incl. 3 killings to 'army-sponsored' groups, naming UPDF (Prasit).
+CLM-ORG-015	unverified	low	allegation	7.3 Allegations	PCJSS's Jan-Jun 2026 report attributes 12 of 57 incidents to 'army-created armed terrorist groups', including KNF.
+CLM-ORG-016	unverified	insufficient_evidence	allegation	7.3 Allegations	The allegation that the army created/sponsors UPDF (and KNF) is unsupported by documentary evidence found.
+CLM-ORG-027	reported	medium	official_statement	7.3 Allegations	UPDF denies armed activity, extortion and abduction.
+CLM-ORG-031	unverified	low	official_statement	7.3 Allegations	ISPR alleged UPDF fired on tourists and law enforcement in Sajek (Oct 2026); no UPDF response reported.
+CLM-ORG-046	unverified	low	allegation	7.3 Allegations	The Ex-Forces Association alleged 120 killed in UPDF-JSS infighting in a year and Tk 1,000-1,200 crore annual extortion.
+CLM-ORG-048	unverified	low	estimate	7.3 Allegations	Unnamed intelligence sources estimated BDT 3-4 billion collected yearly by factions.
+CLM-ORG-047	reported	low	allegation	7.3 Allegations	In 2018 security sources described extortion as the main driver of factional violence.
+CLM-COMM-048	unverified	low	allegation	7.3 Allegations	Speakers at a PCNP event in September 2026 denied the hills are under military rule and alleged JSS, UPDF and KNF extortion; no evidence was presented
+CLM-ORG-057	verified	high	official_statement	7.3 Allegations	RAB alleged (4 Nov 2022) JAFHS gave KNF Tk 17 lakh for weapons and trained with KNF support.
+CLM-ORG-058	unverified	low	allegation	7.3 Allegations	The alleged KNF-JAFHS payment-for-training arrangement rests on RAB statements only.
+CLM-MMR-001	corroborated	high	fact	8.1 The Arakan Army's expans	The Arakan Army was formed in April 2009 in Myanmar's northern borderlands, with early recruits drawn from Rakhine workers in Kachin State's jade mine
+CLM-MMR-002	reported	medium	fact	8.1 The Arakan Army's expans	The AA began moving forces into Rakhine State in early 2014.
+CLM-MMR-003	reported	medium	fact	8.1 The Arakan Army's expans	In August 2015 BGB personnel and armed men identified as AA members exchanged fire in Thanchi upazila, Bandarban; one BGB member was injured, and the 
+CLM-MMR-004	reported	medium	fact	8.1 The Arakan Army's expans	Fighting between the AA and the Myanmar military escalated from 2018, and a de facto ceasefire with Japanese mediation took effect in November 2020; i
+CLM-MMR-005	corroborated	high	fact	8.1 The Arakan Army's expans	After the February 2021 coup, while the informal ceasefire held, the AA and its political wing the ULA built judicial, taxation, dispute-resolution an
+CLM-MMR-007	corroborated	high	fact	8.1 The Arakan Army's expans	On 13 November 2023 the AA attacked Border Guard Police posts in Rathedaung and Minbya townships, ending the November 2022 truce and opening a western
+CLM-MMR-008	corroborated	high	fact	8.1 The Arakan Army's expans	The AA said it took full control of Paletwa township in southern Chin State in mid-January 2024 (14 January); Paletwa lies on the Kaladan river about 
+CLM-MMR-010	verified	high	official_statement	8.1 The Arakan Army's expans	The AA stated that on 8 December 2024 it seized the last military outpost in Maungdaw township, giving it control of the full (about 271 km) Banglades
+CLM-MMR-011	verified	high	fact	8.1 The Arakan Army's expans	Since December 2024 the AA has controlled the entire Myanmar side of the Bangladesh-Myanmar border, including all areas from which Rohingya fled in 20
+CLM-MMR-013	corroborated	high	fact	8.1 The Arakan Army's expans	By late 2025 the AA controlled 14 of Rakhine's 17 townships plus Paletwa; the military retained only Sittwe, Kyaukphyu and Manaung.
+CLM-MMR-015	reported	medium	fact	8.1 The Arakan Army's expans	The Myanmar military launched 'Operation 4926' on 4 September 2026 to retake territory from the AA; by 1 October 2026 it had not regained significant 
+CLM-MMR-016	reported	low	fact	8.1 The Arakan Army's expans	As of the research cut-off (8 December 2026), no source retrieved in this run reports the fall of Sittwe or Kyaukphyu to the AA; fighting for both con
+CLM-MMR-018	reported	medium	fact	8.1 The Arakan Army's expans	The ULA/AA civil administration, called the Arakkha (Arakan) People's Revolutionary Government, uses the 17 Rakhine townships plus Paletwa as units; i
+CLM-MMR-075	reported	medium	interpretation	8.1 The Arakan Army's expans	Crisis Group judges that the AA's proto-state depends to some extent on trade with Bangladesh and India because of the military's blockade, and recomm
+CLM-MMR-027	verified	high	official_statement	8.2 What changed for Banglad	On 22 December 2024, after an informal consultation in Bangkok, Foreign Affairs Adviser Touhid Hossain said the border was controlled by non-state act
+CLM-MMR-029	reported	medium	fact	8.2 What changed for Banglad	The interim government appointed Khalilur Rahman as High Representative on the Rohingya issue in November 2024, and he held talks with AA political-wi
+CLM-MMR-030	corroborated	high	fact	8.2 What changed for Banglad	In April-May 2025 the interim government first signalled agreement in principle to a UN-supervised humanitarian aid route into Rakhine (Foreign Affair
+CLM-MMR-031	corroborated	high	official_statement	8.2 What changed for Banglad	The Bangladesh Army stated that it would not compromise on the corridor, national security and sovereignty, and the BNP and Jamaat-e-Islami opposed a 
+CLM-MMR-032	reported	medium	interpretation	8.2 What changed for Banglad	Crisis Group assesses that a formal corridor needed the military regime's approval and was very unlikely, that criticism of it was tied to tensions ov
+CLM-MMR-039	reported	medium	interpretation	8.2 What changed for Banglad	The ANU brief (March 2026) judged that relations between Bangladesh and the ULA/AA had deteriorated sharply and become hostile, with Dhaka demanding a
+CLM-MMR-038	reported	high	official_statement	8.2 What changed for Banglad	On 8 November 2026 State Minister for Foreign Affairs Shama Obaed Islam said the BNP-led government had formed a committee on a national Rohingya stra
+CLM-MMR-036	corroborated	medium	fact	8.3 Daily friction	Since the AA took Maungdaw, it has repeatedly detained Bangladeshi fishermen in the Naf river and the Bay of Bengal, with BGB negotiating returns (for
+CLM-MMR-037	reported	medium	fact	8.3 Daily friction	Trade through Teknaf land port was halted from 12 April 2025, which port officials and traders attributed to AA demands for 'tax' on cross-border good
+CLM-MMR-009	reported	high	fact	8.3 Daily friction	Between 4 and 7 February 2024, 330 Myanmar nationals (302 Border Guard Police, plus army, immigration personnel, family members and civilians) crossed
+CLM-MMR-035	disputed_attribution	medium	fact	8.3 Daily friction	On 5 November 2025 shots were exchanged at the border in Ukhiya upazila (Cox's Bazar): the BGB says three armed AA members crossed the zero line and f
+CLM-MMR-042	verified	high	fact	8.4 The Rohingya and Rohingy	UNHCR recorded 1,206,528 registered Rohingya refugees in Bangladesh as of 30 September 2026, 97% in 33 camps in Ukhiya and Teknaf and 3% on Bhasan Cha
+CLM-MMR-043	verified	high	official_statement	8.4 The Rohingya and Rohingy	UNHCR said in July 2025 that about 150,000 Rohingya had arrived in roughly 18 months, the largest movement into Bangladesh since 2017, of whom nearly 
+CLM-MMR-046	verified	high	fact	8.4 The Rohingya and Rohingy	Funding for the response has fallen: UNHCR's Bangladesh operation was 46% funded at 30 September 2026, and a September 2026 survey found global acute 
+CLM-MMR-049	corroborated	medium	allegation	8.4 The Rohingya and Rohingy	Human Rights Watch and Fortify Rights report that on 2 May 2024 AA fighters killed scores of fleeing Rohingya villagers in a village of Buthidaung tow
+CLM-MMR-047	disputed_attribution	medium	allegation	8.4 The Rohingya and Rohingy	In April-May 2024 thousands of Rohingya homes were destroyed in Buthidaung township and satellite imagery shows more than 30 villages almost totally r
+CLM-MMR-048	disputed_attribution	medium	allegation	8.4 The Rohingya and Rohingy	On 5 August 2024 a drone and mortar attack on Rohingya gathered on the Myanmar bank of the Naf river in Maungdaw township killed many civilians (Forti
+CLM-MMR-056	reported	medium	fact	8.4 The Rohingya and Rohingy	On 8 November 2024 the four largest Rohingya armed groups (RSO, ARSA, Arakan Rohingya Army, Rohingya Islamic Mahaz) reached an informal camp truce ('m
+CLM-MMR-033	reported	medium	allegation	8.4 The Rohingya and Rohingy	Crisis Group reports that Bangladeshi security agencies have long kept ties with both Rohingya armed groups and the AA, that sources say DGFI 'orchest
+CLM-MMR-034	contested	low	allegation	8.4 The Rohingya and Rohingy	In September 2025 the ULA accused the BGB of backing ARSA and RSO; the BGB called the accusations misleading and said it had cracked down on both grou
+CLM-MMR-058	reported	medium	fact	8.4 The Rohingya and Rohingy	ACLED recorded more than 70 clashes between the AA and Rohingya armed groups from November 2023 to September 2025, against three in the preceding two 
+CLM-MMR-062	reported	high	fact	8.5 Cross-border connections	In November 2022 over 270 Kuki-Chin (mainly Bawm) people from the CHT crossed into Lawngtlai district, Mizoram, fleeing Bangladesh security operations
+CLM-MMR-064	reported	medium	fact	8.5 Cross-border connections	By July 2024 nearly 2,000 Zo (mostly Bawm) people from the CHT were sheltering in Mizoram; Chief Minister Lalduhoma told the Prime Minister the state 
+CLM-MMR-026	reported	medium	fact	8.5 Cross-border connections	In June 2024 a Lawngtlai (Mizoram) civil society body, the Central Young Lai Association, announced restrictions on goods, especially fuel, moving fro
+CLM-MMR-022	corroborated	high	fact	8.5 Cross-border connections	Chin resistance is split between the Chinland Council, led by the Chin National Front/Chin National Army, and the Chin Brotherhood alliance; the two c
+CLM-MMR-067	verified	high	official_statement	8.5 Cross-border connections	At an Army Headquarters briefing on 31 July 2025, Brig Gen Md Nazim-ud-Daula said a connection between the KNF and the Arakan Army was 'not surprising
+CLM-MMR-069	unverified	insufficient_evidence	allegation	8.5 Cross-border connections	That the Arakan Army supplies weapons to, trains, or coordinates operations with the KNF or other CHT armed groups.
+CLM-MMR-068	reported	medium	official_statement	8.5 Cross-border connections	The AA spokesperson rejected the Bangladesh Army's suggestion of KNF-AA links as unfounded and accused the Bangladesh Army of supporting Muslim armed 
+CLM-MMR-071	unverified	insufficient_evidence	allegation	8.5 Cross-border connections	A Daily Sun report (6 December 2026), citing unnamed intelligence sources, alleged that KNF and UPDF members trained together at a camp in Rakhine und
+CLM-MMR-063	unverified	insufficient_evidence	allegation	8.5 Cross-border connections	A KNF leader alleged in November 2022 that the Bangladesh army cooperated with the Arakan Army against the KNF's armed wing.
+CLM-MMR-072	reported	medium	interpretation	8.5 Cross-border connections	Within the independent institutional sources reviewed for this report, the documented AA links that bear on the CHT are: its alliance with the Chin Br
+CLM-BASE-013	reported	low	fact	9.1 The anniversary dispute	The Daily Star reports the PCJSS report was released on 29 November 2026, although the document is dated 2 December 2026.
+CLM-BASE-021	reported	medium	official_statement	9.1 The anniversary dispute	A Dhaka discussion on 2 December 2026 organised by PCJSS and the Bangladesh Adivasi Forum adopted four demands, including cancelling the three Septemb
+CLM-BASE-023	unverified	insufficient_evidence	fact	9.1 The anniversary dispute	No anniversary message from the President or Prime Minister for 2 December 2026 was located in this run.
+CLM-BASE-024	unverified	insufficient_evidence	fact	9.1 The anniversary dispute	No UPDF statement on the 2026 anniversary or the implementation dispute was located in this run.
+CLM-BASE-027	corroborated	high	fact	9.2 The Hatichhara incident,	On Thursday 3 December 2026, personnel of the Army and BGB escorting supplies for a border road construction project came under armed attack in the Ha
+CLM-ORG-070	corroborated	high	fact	9.2 The Hatichhara incident,	On 3 Dec 2026 one army corporal and three BGB members were killed at Hatichhara; one BGB member and two drivers missing, reportedly taken by KNF; upaz
+CLM-BASE-029	corroborated	high	fact	9.2 The Hatichhara incident,	Initial reports on 3 December gave one killed and six missing (four BGB members and two civilian drivers); after 4 December, three remained missing (o
+CLM-BASE-059	reported	medium	fact	9.2 The Hatichhara incident,	As of 8 December 2026 the BGB member and two civilian drivers remained in captivity; Bawm negotiators reported contact with the KNF on 8 December and 
+CLM-BASE-061	reported	low	fact	9.2 The Hatichhara incident,	No criminal case had been filed over the 3 December killings and abductions as of the bdnews24 report of 8 December; police said one was being prepare
+CLM-BASE-030	contested	high	fact	9.2 The Hatichhara incident,	The location is reported inconsistently: ISPR-derived reports place it in Ruma upazila, Bandarban, or at 'Dhupani Chhara' near the Bandarban-Rangamati
+CLM-COMM-055	verified	high	official_statement	9.2 The Hatichhara incident,	After the 3 December 2026 attack near Hatichhara Para (upazila contested; see CLM-BASE-030), the Bawm Social Council rejected responsibility for KNF a
+CLM-BASE-031	reported	medium	interpretation	9.2 The Hatichhara incident,	A BGB-derived report explains the discrepancy: Bilaichhari is administratively part of Rangamati, but parts of it fall under security commands based i
+CLM-BASE-032	reported	medium	official_statement	9.2 The Hatichhara incident,	ISPR attributed the exchange of fire to the Kuki-Chin National Front (KNF), as reported by derivative outlets.
+CLM-BASE-033	contested	low	official_statement	9.2 The Hatichhara incident,	bdnews24 reports that ISPR named both KNF and UPDF members; other ISPR-derived reports mention only KNF.
+CLM-BASE-041	reported	low	fact	9.2 The Hatichhara incident,	The KNF has not, in any source located, issued a statement explaining the 3 December attack itself; its communications concern the captives and condit
+CLM-BASE-039	corroborated	medium	fact	9.2 The Hatichhara incident,	On 4 December a video circulated on a Facebook page purportedly run by the KNF's armed wing showing the three missing persons alive and handcuffed; BG
+CLM-BASE-040	reported	medium	official_statement	9.2 The Hatichhara incident,	In a further video message (reported 5 December), the KNF set conditions for releasing the hostages, including release of detained Bawm community memb
+CLM-BASE-034	unverified	low	allegation	9.2 The Hatichhara incident,	Allegations that a joint KNF-UPDF group of about 25 carried out the attack, and that Arakan Army members were involved, come from unnamed intelligence
+CLM-ORG-075	unverified	insufficient_evidence	allegation	9.2 The Hatichhara incident,	Claims of a KNF-UPDF alliance and joint training under the AA rest on security sources; unverified.
+CLM-BASE-035	unverified	insufficient_evidence	fact	9.2 The Hatichhara incident,	No UPDF response to the allegation of involvement was located up to 8 December 2026.
+CLM-BASE-036	reported	low	official_statement	9.2 The Hatichhara incident,	The Arakan Army had earlier (reported August 2025) rejected Bangladeshi army allegations of KNF-AA links; no AA response specific to the December 2026
+CLM-BASE-044	verified	high	official_statement	9.2 The Hatichhara incident,	Home Minister Salahuddin Ahmed said on 5 December that authorities had identified several organisations and two countries supporting the KNF, without 
+CLM-BASE-046	reported	medium	official_statement	9.2 The Hatichhara incident,	The State Minister for Foreign Affairs said two countries were reportedly backing the KNF and that the government was reviewing evidence.
+CLM-BASE-045	unverified	insufficient_evidence	allegation	9.2 The Hatichhara incident,	The content of the Home Minister's 'two countries' allegation is unverified: no documentary or independent evidence has been published, and the countr
+CLM-ORG-073	unverified	insufficient_evidence	allegation	9.2 The Hatichhara incident,	The claim that foreign states back KNF is unverified.
+CLM-ORG-072	verified	high	official_statement	9.2 The Hatichhara incident,	The Home Minister alleged two unnamed countries back KNF; Prothom Alo notes no verifiable public evidence.
+CLM-MMR-070	verified	medium	official_statement	9.2 The Hatichhara incident,	In December 2026 Home Minister Salahuddin Ahmed said the KNF receives support, training and weapons across the border from 'two countries' and several
+CLM-COMM-058	verified	medium	official_statement	9.2 The Hatichhara incident,	The Home Minister alleged in December 2026 that the KNF receives support from two countries; no independently verifiable information has been publishe
+CLM-BASE-049	unverified	low	allegation	9.2 The Hatichhara incident,	NCP's student wing Jatiya Chhatra Shakti held a protest at Dhaka University on 5 December; its leaders alleged cross-border activity from Myanmar and 
+CLM-BASE-037	corroborated	high	official_statement	9.2 The Hatichhara incident,	The BGB Director General said the attack was pre-planned, that others may have assisted the KNF, and that BGB had informally contacted the Arakan Army
+CLM-BASE-047	corroborated	high	official_statement	9.2 The Hatichhara incident,	The Home Minister described the attack as premeditated and vowed 'proper revenge'.
+CLM-BASE-057	corroborated	high	official_statement	9.2 The Hatichhara incident,	The Home Minister said the government would not heed calls to withdraw the army from the CHT.
+CLM-BASE-055	corroborated	high	official_statement	9.2 The Hatichhara incident,	The government formed a team on 6 December to negotiate with the KNF for the hostages' release; BGB said talks were under way through several channels
+CLM-BASE-060	reported	medium	fact	9.2 The Hatichhara incident,	Military operations continued alongside talks; the Army Chief visited a Bandarban camp and told troops to stay on highest alert (reported 8 December).
+CLM-BASE-062	unverified	low	hypothesis	9.2 The Hatichhara incident,	Security personnel and local representatives quoted in reports suggest opposition to border road construction may be a motive; this is speculative.
+CLM-BASE-051	corroborated	high	official_statement	9.2 The Hatichhara incident,	The Bawm Social Council, at an emergency meeting in Bandarban on 7 December, decided the Bawm community would not take responsibility for KNF activiti
+CLM-ORG-056	verified	high	official_statement	9.2 The Hatichhara incident,	Bawm Social Council leaders deny community links to KNF and in Dec 2026 demanded the hostages' release.
+CLM-BASE-063	reported	medium	estimate	9.2 The Hatichhara incident,	Reports give the security-force death toll in CHT armed attacks over five years as 12 including the four of 3 December, nine of them in KNF attacks.
+CLM-LAND-001	verified	high	fact	10.1 The legal design and it	The Accord (Part B, clause 26) requires the consent of the Hill District Council before any land, hill or forest under its jurisdiction is acquired or
+CLM-LAND-002	verified	high	official_statement	10.1 The legal design and it	PCJSS says land administration has not been transferred to the Hill District Councils and that Deputy Commissioners still process mutation, leasing an
+CLM-LAND-022	reported	medium	interpretation	10.1 The legal design and it	International IDEA (September 2026) judges that the Accord's regional bodies have more formal promise than practical authority, citing incomplete tran
+CLM-LAND-003	corroborated	high	fact	10.2 A Land Commission that 	The Land Commission's rules of business have never been finalised: the Regional Council sent draft rules to the Ministry of Land on 1 January 2017, an
+CLM-LAND-004	reported	medium	estimate	10.2 A Land Commission that 	Applications to the Land Commission have been reported at 22,881 (Daily Star, c. 2016: 9,940 Rangamati, 8,373 Khagrachhari, 4,568 Bandarban) and later
+CLM-LAND-005	corroborated	high	fact	10.2 A Land Commission that 	A retired Appellate Division justice, Muhammad Abdul Hafiz, was appointed chairman of the Land Commission by Ministry of Land notification of 28 Augus
+CLM-LAND-006	corroborated	medium	fact	10.2 A Land Commission that 	Land Commission meetings have repeatedly been prevented by strikes or obstruction from Bengali residents' organisations (a Rangamati meeting on 7 Sept
+CLM-LAND-007	reported	medium	allegation	10.2 A Land Commission that 	PCJSS reports that the Land Commission's head office (Khagrachhari) and branch offices (Rangamati, Bandarban) lack staff, funds and logistics.
+CLM-LAND-024	corroborated	medium	fact	10.2 A Land Commission that 	The Land Commission Act 2001 and its 2016 amendment are opposed from both sides: hill organisations objected to the 2001 Act's departures from the Acc
+CLM-LAND-014	corroborated	medium	estimate	10.3 Displacement and settle	Counts of India-returnee refugees are broadly consistent (12,222 families / 64,609 people per PCJSS; 12,223 families at a 2009 Task Force meeting), bu
+CLM-LAND-013	reported	medium	fact	10.3 Displacement and settle	The Task Force on refugees and IDPs defined internally displaced persons (27 June 1998) as hill people forced from their village between 15 August 197
+CLM-LAND-015	contested	low	estimate	10.3 Displacement and settle	Counts of internally displaced families are contested and politically loaded: 89,280 'tribal' IDP families (2009 Task Force, reported), 81,777 (2016 l
+CLM-LAND-016	reported	medium	fact	10.3 Displacement and settle	Since 1988 the state has rationed about 26,220 Bengali families in 81 cluster villages in Khagrachhari and Rangamati (built near army camps in 1986), 
+CLM-LAND-017	verified	high	official_statement	10.3 Displacement and settle	On 5 November 2026 the parliamentary standing committee on CHT Affairs asked the ministry to stop irregularities in ration-card distribution to repatr
+CLM-LAND-019	reported	medium	interpretation	10.3 Displacement and settle	Bhumitra Chakma (2025) analyses state resettlement in the CHT as 'demographic engineering' aimed at territorial control, using the terms 'unpeopling' 
+CLM-LAND-018	reported	medium	interpretation	10.3 Displacement and settle	A 2026 anthropological study argues that Bengali settlers, especially in cluster villages, are economically, socially and politically disadvantaged an
+CLM-LAND-008	contested	medium	estimate	10.4 New pressures on land	Leaseholds for rubber and horticulture: PCJSS says about 46,750 acres in 1,877 plots in Bandarban Sadar, Lama, Alikadam and Naikhyongchhari were lease
+CLM-LAND-009	contested	medium	official_statement	10.4 New pressures on land	After a July 2009 parliamentary committee decision, leases on about 15,000 acres (593 plots) in Bandarban and 350 acres in Rangamati were cancelled, b
+CLM-LAND-023	verified	high	official_statement	10.4 New pressures on land	PCJSS says no landless or near-landless hill family has received the two acres promised by clause D.3 in 29 years, and that land vacated by withdrawn 
+CLM-LAND-011	reported	medium	allegation	10.4 New pressures on land	In 2020 Mro villagers at Chimbuk hill (Thanchi/Nilgiri area, Bandarban) petitioned the Prime Minister alleging that a welfare organisation and a busin
+CLM-LAND-012	reported	low	allegation	10.4 New pressures on land	PCJSS alleges that the Army and private businesses run resorts and tourist facilities on Jumma land in several places in Bandarban and in Sajek (Ranga
+CLM-LAND-021	reported	medium	fact	10.4 New pressures on land	A satellite-image study (University of Dhaka and others) found dense forest in the CHT fell by 6.23% and agricultural land by 4.80% between 1993 and 2
+CLM-HR-016	reported	medium	interpretation	11.1 Impunity across communi	Both hill and Bengali communities report victims who were never the subject of prosecution: hill organisations cite Logang, Naniarchar, Kalpana Chakma
+CLM-HR-001	corroborated	high	fact	11.1 Impunity across communi	On 23 April 2024 a Rangamati senior judicial magistrate accepted the police final report in the Kalpana Chakma abduction case (filed September 2016 by
+CLM-HR-002	corroborated	medium	interpretation	11.1 Impunity across communi	Official inquiries into major CHT incidents have rarely published findings: no report was found for Logang (1992), Naniarchar (1993), the September 20
+CLM-HR-003	corroborated	high	fact	11.1 Impunity across communi	In the September 2024 violence in Khagrachhari (Dighinala) and Rangamati, four people were killed and at least 80 injured; the NHRC called for legal a
+CLM-HR-007	contested	medium	fact	11.2 The pattern since 2017	On 2 June 2017 a procession with the body of a murdered Jubo League organiser led to arson in three hill villages in Longadu; indigenous accounts give
+CLM-HR-004	disputed_attribution	medium	fact	11.2 The pattern since 2017	On 28 September 2025, during a blockade protesting the alleged rape of a schoolgirl, three Marma residents were shot dead and at least 16 people injur
+CLM-HR-005	contested	medium	fact	11.2 The pattern since 2017	A three-member medical board reported no evidence of rape in the Khagrachhari case that triggered the September 2025 protests; the protest platform ca
+CLM-CHR-001	reported	medium	allegation	11.2 The pattern since 2017	On 26 August 2003 Bengali settlers attacked Jumma villages in Mahalchhari upazila, Khagrachhari, after the abduction of a Bengali businessman that was
+CLM-CHR-004	reported	medium	fact	11.2 The pattern since 2017	Clashes between indigenous residents and Bengali settlers in Ramgarh upazila, Khagrachhari, on 17 April 2011 killed at least three people, and Section
+CLM-CHR-006	corroborated	medium	fact	11.2 The pattern since 2017	On 3 August 2013, after a rumoured abduction of a Bengali motorcyclist blamed on indigenous people, villages near Taindong in Matiranga upazila, Khagr
+CLM-HR-010	reported	medium	fact	11.2 The pattern since 2017	Amnesty International reports that of 142 Bawm people arrested from April 2024, 59 (including three children) remained jailed without trial about 18 m
+CLM-HR-011	reported	medium	fact	11.2 The pattern since 2017	Nearly 300 displaced Bawm families had returned from Mizoram and forests by mid-2025 (Bawm Social Council), many to damaged homes and food shortages; 
+CLM-HR-012	reported	medium	estimate	11.2 The pattern since 2017	Kapaeeng Foundation recorded 24 cases of violence against indigenous women in January-July 2025, 21 of them in the CHT, and documented land grabbing, 
+CLM-HR-013	reported	medium	fact	11.2 The pattern since 2017	The Commission of Inquiry on Enforced Disappearances (final report released January 2026) received more than 1,900 complaints for 2009-2024 and called
+CLM-HR-015	reported	medium	interpretation	11.3 No neutral count	No independent, comparable time series of civilian casualties in the CHT exists: the available counts come from the government (2026), a single Indian
+CLM-HR-014	unverified	low	allegation	11.3 No neutral count	An indigenous rights group counted 154 people affected by human-rights violations in the CHT in the first half of 2026, attributing them to security f
+CLM-PE-001	unverified	low	estimate	12. Political economy	Estimates of extortion by CHT armed groups range from Tk 381 crore in one year and Tk 1,200 crore over three years (intelligence agencies via TBS, 202
+CLM-PE-003	verified	high	official_statement	12. Political economy	The government told Parliament in November 2026 that there had been 471 extortion incidents in five years; this is the only official count located and
+CLM-PE-002	reported	low	allegation	12. Political economy	Law-enforcement officials name JSS, JSS (Reformist), UPDF and UPDF (Democratic) as collecting levies, and locals told TBS levies reach up to 10% on bu
+CLM-PE-004	verified	high	fact	12. Political economy	The Ministry of CHT Affairs was allocated Tk 1,457 crore for FY2026-27, Tk 98 crore more than the revised FY2025-26 allocation; the FY2025-26 proposal
+CLM-PE-005	corroborated	medium	fact	12. Political economy	The 1,036 km CHT border road along the India and Myanmar frontiers, begun on 1 January 2018 and built by Army engineers, is justified officially by pa
+CLM-PE-006	unverified	low	interpretation	12. Political economy	The 3 December 2026 Hatichhara attack targeted a supply escort for border-road construction; a link between the road and armed-group opposition is sug
+CLM-PE-007	reported	medium	fact	12. Political economy	Tobacco has displaced jhum and food crops in parts of Bandarban: BBS data show tobacco area rising from 127 hectares (1995-96) to over 1,437 hectares 
+CLM-PE-009	reported	low	interpretation	12. Political economy	Tourism growth is contested over land and control: a 2025 study of Sajek reports exclusion of Tripura and Lusai residents from planning and some displ
+CLM-PE-010	contested	low	allegation	12. Political economy	The Army's own commercial and welfare bodies are reported as investors in CHT tourism (Sena Kalyan Trust in the Chimbuk hotel per PCJSS; the Daily Sta
+CLM-PE-012	reported	medium	interpretation	12. Political economy	Cross-border trade with Myanmar through Teknaf has been disrupted since the AA took control of the border (halted from April 2025 amid AA 'tax' demand
+CLM-PE-008	reported	medium	fact	12. Political economy	Methamphetamine (yaba) enters Bangladesh through the Bandarban-Myanmar border in large quantities: BGB reported seizing 2.1 million tablets nationally
+CLM-PE-011	reported	low	estimate	12. Political economy	Household poverty in the hill districts has been reported at around 39-41% of households (Bandarban 39%, Rangamati 40%, Khagrachhari 41%, survey year 
+CLM-GEO-015	reported	medium	fact	13. International dimensions	Mizoram has repeatedly received people fleeing the CHT (e.g. 28 including 16 children reaching Lawngtlai in early 2025) alongside Myanmar refugees; In
+CLM-GEO-004	corroborated	medium	fact	13. International dimensions	India's Kaladan project remains incomplete at its Myanmar road link: in October 2026 the Mizoram Governor urged faster work on the 109.2-km Paletwa-Zo
+CLM-GEO-005	reported	high	fact	13. International dimensions	During Prime Minister Tarique Rahman's June 2026 Beijing visit, Bangladesh signed an MoU with a Chinese state firm for an economic zone on 110 acres a
+CLM-GEO-006	reported	medium	fact	13. International dimensions	Before the June 2026 visit Bangladesh had nine projects worth US$4.34 billion awaiting Chinese government finance, including the Teesta river project,
+CLM-GEO-008	reported	medium	interpretation	13. International dimensions	No document located links China to any CHT armed group, and no Chinese official statement on the CHT was found; documented Chinese engagement in the r
+CLM-GEO-009	verified	high	official_statement	13. International dimensions	Japan's JICA-financed Matarbari deep-sea port (Cox's Bazar) moved into construction: a Notice to Proceed for civil works was issued on 31 August 2026,
+CLM-GEO-010	corroborated	high	fact	13. International dimensions	Rohingya assistance funding has fallen sharply: WFP halved vouchers from US$12.50 to $6 in March 2025 citing a funding gap across donors, and from 1 A
+CLM-GEO-011	verified	medium	official_statement	13. International dimensions	WFP denied that the 2025 cut was caused specifically by the US aid freeze, attributing it to shortfalls across donors; the US remained a donor.
+CLM-GEO-014	reported	medium	fact	13. International dimensions	The June 2026 BGB-BSF Director General talks dealt with fencing near the zero line, 'push-ins' and border killings; Bangladesh objected to constructio
+CLM-GEO-002	corroborated	high	interpretation	13. International dimensions	Bangladeshi officials have twice in two years publicly linked CHT violence to foreign states (October 2025: India named by the Home Affairs Adviser; D
+CLM-GEO-001	verified	high	official_statement	13. International dimensions	After the September 2025 Khagrachhari violence, Bangladesh's Home Affairs Adviser suggested India or 'fascist' elements were behind it; on 3 October 2
+CLM-GEO-018	unverified	insufficient_evidence	interpretation	13. International dimensions	No documentary evidence was found that India, China, Myanmar's military or any other state currently arms or funds a CHT armed group; every such claim
+CLM-GEO-016	reported	medium	fact	13. International dimensions	Rumours of a US military base on St Martin's Island recur in Bangladeshi politics; the US has repeatedly denied any such plan (2003, 2023) and Banglad
+CLM-GEO-013	verified	high	official_statement	13. International dimensions	At UNPFII's 25th session (April 2026) the CHT Affairs secretary told the forum that 65 of 72 Accord clauses were fully implemented, three partially an
+CLM-GEO-012	verified	high	official_statement	13. International dimensions	A UNPFII Chair and UN Special Rapporteur statement (after September 2024) expressed concern at violence against the CHT's Jumma peoples, called for an
+CLM-GEO-017	corroborated	high	fact	13. International dimensions	The BNP won the February 2026 election and Tarique Rahman became Prime Minister; Indian commentary framed this as a chance to reset relations strained
+CLM-GEO-007	reported	medium	interpretation	13. International dimensions	An Indian think-tank analysis notes Delhi's concern that the BNP government continues the Teesta project with China, and links Indian anxieties to the
+CLM-HIST-078	reported	low	interpretation	14. Competing interpretation	A state-security narrative (Maj Gen retd Akbar) holds that military pressure brought insurgents to negotiate and the Accord resembles 'one country, tw
+CLM-HIST-045	reported	medium	interpretation	14. Competing interpretation	Adnan & Dastidar argue land redistribution to settlers was critical in precipitating the conflict; Bhumitra Chakma (2025) frames it as 'right-peopling
+CLM-LAND-020	reported	medium	allegation	14. Competing interpretation	In January 2010 villagers in Sajek union (Baghaichhari) demanded the return of land they said Bengali settlers had taken and an end to resettlement; e
+CLM-HIST-080	reported	medium	interpretation	14. Competing interpretation	Van Schendel argues the 'Jumma' identity emerged through state formation; Bhumitra Chakma (2010) characterises state policy as ethnocide.
+CLM-HIST-039	reported	medium	interpretation	14. Competing interpretation	Harun-or-Rashid interprets the CHT issue as non-violent under Mujib and turning violent under Zia and Ershad's military regimes with planned settlemen
+CLM-HIST-079	unverified	low	allegation	14. Competing interpretation	Allegations that India's R&AW backed Shanti Bahini after 1975 rest on Bhaumik's interview-based book and are not officially confirmed.
+==============================================================================
+(c) SOURCE DUPLICATION AND INDIRECT ACCESS
+  DUP: SRC-BASE-002, SRC-HIST-032 | CHT peace accord: Two-thirds of provisions not fully implemented | cht peace accord twothirds of provisions not fully implement
+  DUP: SRC-BASE-003, SRC-STATE-012 | 65 of 72 CHT Peace Accord clauses fully implemented: Minister | 65 of 72 cht peace accord clauses fully implemented minister
+  DUP: SRC-BASE-004, SRC-GEO-008, SRC-HIST-031, SRC-STATE-011 | Bangladesh highlights CHT accord progress at UN | bangladesh highlights cht accord progress at un
+  DUP: SRC-BASE-005, SRC-COMM-026, SRC-HIST-033, SRC-STATE-013 | Peace remains elusive in the hills, 29 years after the Chittagong Hill Tracts Accord | peace remains elusive in the hills 29 years after the chitta
+  DUP: SRC-BASE-005, SRC-HIST-033, SRC-STATE-013 | Peace remains elusive in the hills, 29 years after the Chittagong Hill Tracts Accord | dhakatribune.com/bangladesh/426699/peace-remains-elusive-in-the-hills-29-years-a
+  DUP: SRC-BASE-010, SRC-COMM-025, SRC-HIST-036 | Amendment to CHT accord's provisions contradicting Constitution demanded | amendment to cht accords provisions contradicting constituti
+  DUP: SRC-BASE-029, SRC-ORG-039 | Deadly hill ambush puts KNF back in spotlight as security force death toll rises | deadly hill ambush puts knf back in spotlight as security fo
+  DUP: SRC-BASE-030, SRC-ORG-043 | Chittagong Hill Tracts: Armed attacks continue unabated | chittagong hill tracts armed attacks continue unabated
+  DUP: SRC-BASE-039, SRC-ORG-041 | Bangladesh opens talks with banned group KNF after ambush, abductions | bangladesh opens talks with banned group knf after ambush ab
+  DUP: SRC-BASE-041, SRC-BASE-042, SRC-COMM-027, SRC-ORG-044 | Bawm community rejects responsibility for KNF, demand hostages' release | bawm community rejects responsibility for knf demand hostage
+  DUP: SRC-BASE-042, SRC-COMM-027, SRC-ORG-044 | Bawm community rejects responsibility for KNF, demand hostages' release (Financial Express | thefinancialexpress.com.bd/national/bawm-community-rejects-responsibility-for-kn
+  DUP: SRC-BASE-046, SRC-COMM-028 | Two and a half years on, KNF's raids still haunt the Bawm as bank officials feel secure | two and a half years on knfs raids still haunt the bawm as b
+  DUP: SRC-BASE-048, SRC-STATE-049 | 372 armed attacks kill 316 in CHT over five years: Salahuddin | 372 armed attacks kill 316 in cht over five years salahuddin
+  DUP: SRC-BASE-050, SRC-MMR-035 | AA refutes Bangladesh army's allegation of KNF-AA links | aa refutes bangladesh armys allegation of knfaa links
+  DUP: SRC-BASE-052, SRC-COMM-047 | In Chattogram Hill Tracts, a new group of armed insurgents is making waves. Who are they? | in chattogram hill tracts a new group of armed insurgents is
+  DUP: SRC-COMM-003, SRC-ORG-028 | 6.3.1. Violence of Kuki-Chin National Army and the military, in COI Report - Bangladesh: C | 631 violence of kukichin national army and the military in c
+  DUP: SRC-COMM-010, SRC-HIST-021, SRC-LAND-009 | Demographic Engineering: Population Resettlement in the Ethnoterritory of the Chittagong H | demographic engineering population resettlement in the ethno
+  DUP: SRC-COMM-011, SRC-HIST-038, SRC-LAND-010 | Indigenous Land Rights and Democratic Inclusion in Bangladesh (Policy Brief) | indigenous land rights and democratic inclusion in banglades
+  DUP: SRC-COMM-013, SRC-HIST-002 | Government of Bangladesh v Rangamati Food Products Ltd and others, Civil Appeal No. 08 of  | government of bangladesh v rangamati food products ltd and o
+  DUP: SRC-COMM-014, SRC-HIST-027 | The Chittagong Hill Tracts Regulation and its constitutional status | the chittagong hill tracts regulation and its constitutional
+  DUP: SRC-COMM-017, SRC-HIST-001 | The Chittagong Hill-tracts Regulation, 1900 (Regulation I of 1900) | the chittagong hilltracts regulation 1900 regulation i of 19
+  DUP: SRC-COMM-018, SRC-ORG-052, SRC-STATE-029 | CHT Peace Accord implementation faces fresh complications | cht peace accord implementation faces fresh complications
+  DUP: SRC-COMM-018, SRC-STATE-029 | CHT Peace Accord implementation faces fresh complications | en.prothomalo.com/bangladesh/8fuc6p08lp
+  DUP: SRC-COMM-019, SRC-STATE-030 | Three hill district councils in Chattogram reconstituted | observerbd.com/news/589109
+  DUP: SRC-COMM-022, SRC-ORG-053 | CHT citizen platform's hartal in Bandarban postponed | cht citizen platforms hartal in bandarban postponed
+  DUP: SRC-COMM-029, SRC-HR-015, SRC-MMR-040 | Fled the war, but now they starve. Hundreds of Bawm families return to ruin from India's M | fled the war but now they starve hundreds of bawm families r
+  DUP: SRC-COMM-029, SRC-MMR-040 | Fled the war, but now they starve. Hundreds of Bawm families return to ruin from India's M | bdnews24.com/bangladesh/de1170d2fa5a
+  DUP: SRC-COMM-032, SRC-ORG-029 | Bangladesh: Further information: Indigenous detainees still jailed without trial: Bawm vil | bangladesh further information indigenous detainees still ja
+  DUP: SRC-COMM-048, SRC-MMR-033, SRC-ORG-042 | Kuki-Chin-Zo nationalism across Bangladesh, India and Myanmar: What are the KNF's links? | kukichinzo nationalism across bangladesh india and myanmar w
+  DUP: SRC-COMM-056, SRC-STATE-007 | Chittagong Hill Tracts Peace Accord (CHT) - implementation matrix | peaceaccords.nd.edu/accord/chittagong-hill-tracts-peace-accord-cht
+  DUP: SRC-HIST-006, SRC-ORG-007 | Shanti Bahini (Banglapedia entry) | en.banglapedia.org/index.php/shanti_bahini
+  DUP: SRC-HIST-026, SRC-ORG-001 | CHT History & Struggle | cht history  struggle
+  DUP: SRC-HIST-029, SRC-STATE-042 | CHT Peace Accord: Only 26 of 72 clauses implemented | cht peace accord only 26 of 72 clauses implemented
+  DUP: SRC-HIST-043, SRC-ORG-012 | Shantibahini begins arms surrender Feb 9 | shantibahini begins arms surrender feb 9
+  DUP: SRC-HR-009, SRC-PE-005 | May 31 is the Bhushanchhara Genocide Day (report) | observerbd.com/news.php
+  DUP: SRC-HR-018, SRC-ORG-046 | Army issues statement on communal violence in Khagrachhari | dhakatribune.com/amp/bangladesh/392750/army-issues-statement-on-communal-violenc
+  DUP: SRC-HR-018, SRC-ORG-046, SRC-STATE-052 | Army issues statement on communal violence in Khagrachhari | army issues statement on communal violence in khagrachhari
+  DUP: SRC-HR-019, SRC-ORG-016 | UPDF alleges widespread human rights violations in CHT (2025 annual report) | dhakatribune.com/bangladesh/nation/400555/updf-alleges-widespread-human-rights-v
+  DUP: SRC-MMR-036, SRC-ORG-045 | Report on KNF and UPDF training in Rakhine under the Arakan Army (exact headline not confi | daily-sun.com/bangladesh/913249
+  DUP (manual): SRC-BASE-001, SRC-STATE-002
+  DUP (manual): SRC-COMM-021, SRC-HIST-003, SRC-STATE-001
+duplicate groups: 41
+sources not accessed directly: 68 of 398
+  high-conf claim partly on indirect sources: CLM-STATE-032 indirect=['SRC-STATE-002'] direct=['SRC-STATE-006']
+  HIGH-CONF claim rests only on indirect sources: CLM-STATE-055 [verified] ['SRC-STATE-002'] :: On the same 44 clauses PCJSS says 4 implemented, 11 partially, 23 not implemented, 2 inadequately, 1 not fully
+  high-conf claim partly on indirect sources: CLM-HR-001 indirect=['SRC-HR-002', 'SRC-HR-003'] direct=['SRC-HR-001']
+  high-conf claim partly on indirect sources: CLM-HR-003 indirect=['SRC-HR-008'] direct=['SRC-HR-007']
+  high-conf claim partly on indirect sources: CLM-GEO-017 indirect=['SRC-GEO-019'] direct=['SRC-GEO-006']
+  high-conf claim partly on indirect sources: CLM-LAND-003 indirect=['SRC-LAND-011', 'SRC-LAND-012'] direct=['SRC-BASE-001']
+  high-conf claim partly on indirect sources: CLM-MMR-041 indirect=['SRC-MMR-051'] direct=['SRC-MMR-001']
+  high-conf claim partly on indirect sources: CLM-PE-004 indirect=['SRC-PE-004'] direct=['SRC-PE-003']
+source records 398; distinct works after de-duplication 348
+------------------------------------------------------------------------------
+Claims graded verified/corroborated that rest on ONE distinct work (after de-duplication)
+  CLM-STATE-044 lists the same source twice: ['SRC-STATE-004', 'SRC-STATE-004']
+  CLM-HIST-055 lists the same source twice: ['SRC-HIST-011', 'SRC-HIST-011', 'SRC-HIST-040']
+  CLM-HIST-058 lists the same source twice: ['SRC-HIST-012', 'SRC-HIST-012']
+  CLM-HIST-065 lists the same source twice: ['SRC-HIST-003', 'SRC-HIST-003']
+  CLM-HR-009 lists the same source twice: ['SRC-HR-009', 'SRC-HR-009']
+  CLM-COMM-003 lists the same source twice: ['SRC-COMM-001', 'SRC-COMM-001']
+  CLM-COMM-013 lists the same source twice: ['SRC-COMM-038', 'SRC-COMM-038', 'SRC-COMM-041']
+  CLM-COMM-026 lists the same source twice: ['SRC-COMM-013', 'SRC-COMM-013']
+  CLM-COMM-027 lists the same source twice: ['SRC-COMM-013', 'SRC-COMM-013']
+  CLM-COMM-056 lists the same source twice: ['SRC-COMM-047', 'SRC-COMM-047']
+  CLM-GEO-001 lists the same source twice: ['SRC-GEO-001', 'SRC-GEO-001']
+  CLM-GEO-005 lists the same source twice: ['SRC-GEO-004', 'SRC-GEO-004']
+  CLM-LAND-011 lists the same source twice: ['SRC-LAND-002', 'SRC-LAND-002', 'SRC-BASE-001']
+  CLM-LAND-016 lists the same source twice: ['SRC-LAND-005', 'SRC-LAND-005']
+  CLM-LAND-023 lists the same source twice: ['SRC-BASE-001', 'SRC-BASE-001']
+  CLM-CHR-004 lists the same source twice: ['SRC-CHR-003', 'SRC-CHR-003']
+  CLM-MMR-010 lists the same source twice: ['SRC-MMR-002', 'SRC-MMR-002']
+  CLM-MMR-015 lists the same source twice: ['SRC-MMR-025', 'SRC-MMR-025']
+  CLM-MMR-029 lists the same source twice: ['SRC-MMR-001', 'SRC-MMR-001']
+  CLM-MMR-033 lists the same source twice: ['SRC-MMR-001', 'SRC-MMR-001']
+  CLM-MMR-034 lists the same source twice: ['SRC-MMR-028', 'SRC-MMR-028']
+  CLM-MMR-040 lists the same source twice: ['SRC-MMR-049', 'SRC-MMR-049']
+  CLM-MMR-049 lists the same source twice: ['SRC-MMR-014', 'SRC-MMR-015', 'SRC-MMR-014']
+  CLM-PE-007 lists the same source twice: ['SRC-PE-007', 'SRC-PE-007']
+  CLM-ORG-017 lists the same source twice: ['SRC-ORG-056', 'SRC-ORG-056']
+  CLM-ORG-030 lists the same source twice: ['SRC-ORG-047', 'SRC-ORG-047']
+Claims graded verified/corroborated resting only on sources not accessed directly
+  CLM-STATE-055 verified/high ['SRC-STATE-002']
+  CLM-BASE-065 verified/medium ['SRC-BASE-016', 'SRC-BASE-020']
+==============================================================================
+(d) NUMBERS
+parts: {'A': 4, 'B': 35, 'C': 14, 'D': 19} total 72
+discussed 44, not assessed 28, both implemented ['B.4', 'D.12', 'D.13', 'D.19'], disputed 40, unclear []
+PCJSS verdicts: {'not_implemented': 24, 'partially_implemented': 11, 'inadequately/not_fully': 3, 'implemented': 4, 'mixed': 2} sum 44
+Government (as quoted): {'implemented': 29, 'partially_implemented': 6, 'under_implementation': 8, 'mixed': 1} sum 44
+gov implemented & PCJSS not implemented: 11
+PCJSS not-implemented-or-worse share of 72: 55.6
+  CLM-COMM-008 [reported/medium] NOT FOUND: ['1.84'] :: 2022 census district populations: Bandarban 481,106, Rangamati 647,586, Khagrachhari 714,119, a CHT total of about 1,842,811.
+  CLM-COMM-009 [reported/medium] OK :: In 2022 the non-Bengali population was about 41% in Bandarban (197,983), 57.6% in Rangamati (372,875) and 48.9% in Khagrachhari (349,390): r
+  CLM-COMM-002 [reported/medium] NOT FOUND: ['1.65'] :: Indigenous organisations estimate the ethnic minority population at about 3 to 4 million in 54 or more communities, two to more than double 
+  CLM-COMM-001 [verified/high] NOT FOUND: ['3', '4'] :: The 2022 census (preliminary) counted 1,650,159 people in ethnic minority categories nationally, about 64,000 more than the 1,586,141 counte
+  CLM-HIST-025 [corroborated/high] OK :: The Kaptai reservoir displaced about 100,000 people, mostly Chakma (Bertocci notes a preliminary estimate of 80,000).
+  CLM-HIST-026 [corroborated/medium] OK :: The reservoir inundated about 54,000 acres, around 40% of cultivable land (of the CHT per most sources; of Rangamati district per Amnesty 20
+  CLM-HIST-028 [corroborated/medium] OK :: Around 40,000 displaced Chakma went to India, many in 1964, later resettled in Arunachal Pradesh.
+  CLM-HIST-040 [corroborated/medium] OK :: About 400,000 Bengali settlers were brought into the CHT through a state-organised transmigration programme in 1979-85 as part of counter-in
+  CLM-HIST-043 [reported/low] OK :: An estimated 30-50% of transmigrated settlers left within a few years, replaced by self-propelled migrants.
+  CLM-COMM-010 [reported/medium] NOT FOUND: ['10', '49'] :: The Bengali share of the CHT population rose from about 1.7% (1872) and 9.6% (1959) to about 40.8% (1981) and 48.7% (1991).
+  CLM-HIST-046 [contested/medium] NOT FOUND: ['50', '200'] :: On or about 25 March 1980 at Kaukhali (Kalampati), Rangamati, the army reportedly fired on lined-up unarmed villagers after an ambush report
+  CLM-HIST-055 [contested/low] OK :: Logang death toll claims range from 12-13 (official/defence) through 138 bodies seen by the district council chairman, 'more than 200' (visi
+  CLM-HIST-059 [contested/low] OK :: Naniarchar death toll: government 13 then 20; media ~23; local rights groups ~30; Amnesty list of 29 hill dead.
+  CLM-HIST-048 [reported/medium] OK :: Official figures cited by Amnesty put insurgency deaths at more than 8,500 including about 2,500 civilians.
+  CLM-HIST-062 [reported/medium] OK :: Refugee repatriation from Tripura began under a 1994 agreement; after a 9 March 1997 agreement all some 64,000 refugees returned.
+  CLM-HIST-066 [corroborated/medium] OK :: Arms surrender began 10 February 1998 at Khagrachhari (planned for 9 Feb); about 2,000 fighters had surrendered by 5 March 1998, versus ~2,5
+  CLM-STATE-056 [verified/high] OK :: The government's headline claim is 65 of 72 clauses fully implemented, 3 partially and 4 under implementation (MoCHTA secretary at UNPFII, A
+  CLM-STATE-057 [reported/medium] OK :: Earlier government figures were 48 implemented, 15 partially and 9 in progress (cited 2016-2020; still on MoCHTA's website per a December 20
+  CLM-STATE-058 [reported/medium] OK :: PCJSS's headline count is 25 implemented, 18 partially and 29 not implemented (2025-2026); earlier PCJSS figures were 26 (2016) and 25/13/34
+  CLM-BASE-014 [reported/medium] OK :: PCJSS (MN Larma faction), at a Khagrachhari press conference on 30 November 2026, said 25 clauses were fully implemented, 18 partially and 2
+  CLM-ORG-012 [verified/high] OK :: PCJSS's 2 Dec 2026 statement says two-thirds of Accord provisions are unfulfilled (HDC: 16 of 35 implemented, 4 partly, 15 not).
+  CLM-BASE-005 [verified/high] OK :: The Daily Star attributes to PCJSS part-level counts: of 35 Hill District Council provisions, 16 fully, 4 partially and 15 not implemented; 
+  CLM-STATE-011 [verified/high] OK :: Government/Army figures for camps withdrawn: about 70 (2000), 172 (c.2006, as recorded by PCJSS), about 200 (1998-2008/2009, ISPR and GOC), 
+  CLM-STATE-012 [reported/medium] OK :: PCJSS and aligned sources give much lower withdrawal figures: 60 of 500 (1999), 31 of about 500 (c.2006), about 74 of 500+ (2011), and 101 o
+  CLM-BASE-016 [verified/high] NOT FOUND: ['17'] :: The PCJSS report states that 101 of more than 500 temporary military camps have been withdrawn and calls 'Operation Uttoron' de facto milita
+  CLM-STATE-013 [reported/low] OK :: Independent/academic estimates fall between: Panday and Jamil put withdrawals at 152 of 543 camps; PAM calculated 66-94% of camps not remove
+  CLM-STATE-016 [reported/low] OK :: A 13 April 2022 APBn directive reportedly ordered police deployment at the sites of 240 camps withdrawn by the Army; PCJSS says this violate
+  CLM-STATE-048 [corroborated/medium] OK :: The commission had received about 22,000 applications (22,090 per its secretary in 2019; 22,468 pending in 2022) and had decided none.
+  CLM-BASE-019 [reported/medium] NOT FOUND: ['22,000'] :: PCJSS states the Land Dispute Resolution Commission has not resolved a single land dispute.
+  CLM-STATE-029 [verified/high] OK :: The CHT Regional Council Act 1998 provides a 22-member council (chair, 12 tribal, 6 non-tribal, 3 women's seats, plus three HDC chairs) indi
+  CLM-COMM-060 [reported/medium] OK :: In September 2024 a mob killing in Khagrachhari Sadar triggered communal violence in Khagrachhari and Rangamati in which at least four indig
+  CLM-COMM-049 [corroborated/high] OK :: From 7 April 2024 more than 100 Bawm were arrested in security operations following the 2-3 April 2024 KNF bank robberies in Ruma and Thanch
+  CLM-COMM-050 [reported/medium] OK :: Amnesty reported in December 2025 that of 142 people arrested in April 2024, 59 remained detained without trial, 80 had been bailed and thre
+  CLM-COMM-053 [contested/low] OK :: Estimates of displaced Bawm range from about 1,000-1,200 in Mizoram to 3,000 (community leader) and 4,000 (IWGIA, Oct 2022-Sep 2024).
+  CLM-BASE-053 [reported/medium] OK :: Police records reported by Prothom Alo show 30 cases filed against KNF over five years, with charge sheets in only four, and at least 199 pe
+  CLM-ORG-043 [reported/medium] OK :: ICM updated count: 627 to 28 Aug 2022.
+  CLM-ORG-045 [verified/high] NOT FOUND: ['372', '316'] :: Home Minister told Parliament (11 Nov 2026) armed groups killed 308 civilians and 8 security personnel in five years; 471 extortion incident
+  CLM-STATE-074 [verified/medium] OK :: The Home Minister reported 372 armed-group attacks, 316 deaths (308 civilians, 8 security personnel) in the CHT over five years.
+  CLM-BASE-026 [reported/medium] OK :: On 11 November 2026 the Home Minister told Parliament that over five years armed groups carried out 372 attacks in the CHT, killing 316 peop
+  CLM-ORG-046 [unverified/low] NOT FOUND: ['3', '4'] :: The Ex-Forces Association alleged 120 killed in UPDF-JSS infighting in a year and Tk 1,000-1,200 crore annual extortion.
+  CLM-ORG-048 [unverified/low] NOT FOUND: ['1,000', '1,200'] :: Unnamed intelligence sources estimated BDT 3-4 billion collected yearly by factions.
+  CLM-MMR-013 [corroborated/high] OK :: By late 2025 the AA controlled 14 of Rakhine's 17 townships plus Paletwa; the military retained only Sittwe, Kyaukphyu and Manaung.
+  CLM-MMR-008 [corroborated/high] OK :: The AA said it took full control of Paletwa township in southern Chin State in mid-January 2024 (14 January); Paletwa lies on the Kaladan ri
+  CLM-MMR-036 [corroborated/medium] OK :: Since the AA took Maungdaw, it has repeatedly detained Bangladeshi fishermen in the Naf river and the Bay of Bengal, with BGB negotiating re
+  CLM-MMR-042 [verified/high] OK :: UNHCR recorded 1,206,528 registered Rohingya refugees in Bangladesh as of 30 September 2026, 97% in 33 camps in Ukhiya and Teknaf and 3% on 
+  CLM-MMR-043 [verified/high] OK :: UNHCR said in July 2025 that about 150,000 Rohingya had arrived in roughly 18 months, the largest movement into Bangladesh since 2017, of wh
+  CLM-MMR-058 [reported/medium] OK :: ACLED recorded more than 70 clashes between the AA and Rohingya armed groups from November 2023 to September 2025, against three in the prec
+  CLM-MMR-062 [reported/high] OK :: In November 2022 over 270 Kuki-Chin (mainly Bawm) people from the CHT crossed into Lawngtlai district, Mizoram, fleeing Bangladesh security 
+  CLM-MMR-064 [reported/medium] OK :: By July 2024 nearly 2,000 Zo (mostly Bawm) people from the CHT were sheltering in Mizoram; Chief Minister Lalduhoma told the Prime Minister 
+  CLM-BASE-063 [reported/medium] OK :: Reports give the security-force death toll in CHT armed attacks over five years as 12 including the four of 3 December, nine of them in KNF 
+  CLM-BASE-028 [corroborated/high] OK :: Four security personnel were killed: one Army corporal (reported 3 Dec) and three BGB members (bodies recovered on the morning of 4 Dec).
+  CLM-COMM-019 [corroborated/medium] NOT FOUND: ['eleven'] :: A March 2019 gazette replaced the schedule of the Small Ethnic Groups Cultural Institutions Act 2010, listing 50 groups (11 in the CHT, 39 i
+  CLM-HIST-017 [corroborated/medium] OK :: At partition in August 1947 the CHT, with a reported non-Muslim population above 97%, was awarded to Pakistan; local leaders raised the Indi
+  CLM-COMM-042 [reported/low] OK :: Rights activist Nirupa Dewan noted the Accord envisaged one-third Bengali membership of district councils whereas nominated councils had rou
+  CLM-STATE-007 [reported/low] OK :: The UN study reported military officials' statement that about one third of the Army was deployed in the CHT, about one tenth of national te
+  CLM-ORG-055 [contested/low] OK :: KNA, KNF's armed wing, active since 2022; KNF claims 3,000+, other estimates 50-60.
+==============================================================================
+(e) HATICHHARA FACTS ACROSS FILES
+  CLM-BASE-027 [corroborated/high/fact] On Thursday 3 December 2026, personnel of the Army and BGB escorting supplies for a border road construction project came under armed attack in the Hatichhara area near the Bangladesh-India-Myanmar tri-junction.
+  CLM-BASE-028 [corroborated/high/fact] Four security personnel were killed: one Army corporal (reported 3 Dec) and three BGB members (bodies recovered on the morning of 4 Dec).
+  CLM-BASE-029 [corroborated/high/fact] Initial reports on 3 December gave one killed and six missing (four BGB members and two civilian drivers); after 4 December, three remained missing (one BGB member and two civilian drivers).
+  CLM-BASE-030 [contested/high/fact] The location is reported inconsistently: ISPR-derived reports place it in Ruma upazila, Bandarban, or at 'Dhupani Chhara' near the Bandarban-Rangamati border; BGB-derived and later reports place it in Bilaichhari upazila, Rangamat
+  CLM-BASE-031 [reported/medium/interpretation] A BGB-derived report explains the discrepancy: Bilaichhari is administratively part of Rangamati, but parts of it fall under security commands based in Bandarban's Ruma.
+  CLM-BASE-032 [reported/medium/official_statement] ISPR attributed the exchange of fire to the Kuki-Chin National Front (KNF), as reported by derivative outlets.
+  CLM-BASE-033 [contested/low/official_statement] bdnews24 reports that ISPR named both KNF and UPDF members; other ISPR-derived reports mention only KNF.
+  CLM-BASE-034 [unverified/low/allegation] Allegations that a joint KNF-UPDF group of about 25 carried out the attack, and that Arakan Army members were involved, come from unnamed intelligence, security or local sources; they are unverified.
+  CLM-BASE-035 [unverified/insufficient_evidence/fact] No UPDF response to the allegation of involvement was located up to 8 December 2026.
+  CLM-BASE-036 [reported/low/official_statement] The Arakan Army had earlier (reported August 2025) rejected Bangladeshi army allegations of KNF-AA links; no AA response specific to the December 2026 incident was located.
+  CLM-BASE-037 [corroborated/high/official_statement] The BGB Director General said the attack was pre-planned, that others may have assisted the KNF, and that BGB had informally contacted the Arakan Army for information.
+  CLM-BASE-038 [corroborated/high/official_statement] The BGB Director General vowed that those responsible 'will have to pay' and that appropriate action would be taken against the KNF or whoever was involved.
+  CLM-BASE-039 [corroborated/medium/fact] On 4 December a video circulated on a Facebook page purportedly run by the KNF's armed wing showing the three missing persons alive and handcuffed; BGB said the footage came from an unverified source and was being verified.
+  CLM-BASE-040 [reported/medium/official_statement] In a further video message (reported 5 December), the KNF set conditions for releasing the hostages, including release of detained Bawm community members and bilateral talks, and said it would not accept money; reports variously c
+  CLM-BASE-041 [reported/low/fact] The KNF has not, in any source located, issued a statement explaining the 3 December attack itself; its communications concern the captives and conditions.
+  CLM-BASE-042 [contested/medium/fact] An early bdnews24 report of the BGB DG's briefing said one civilian driver had been shot and was unlikely to survive; later reports and the video indicate all three captives were alive.
+  CLM-BASE-043 [unverified/low/allegation] An anonymous member of the autopsy team told bdnews24 that the three BGB members' bodies showed sharp-weapon and gunshot injuries; no official medical statement was located.
+  CLM-BASE-044 [verified/high/official_statement] Home Minister Salahuddin Ahmed said on 5 December that authorities had identified several organisations and two countries supporting the KNF, without naming them or citing evidence.
+  CLM-BASE-045 [unverified/insufficient_evidence/allegation] The content of the Home Minister's 'two countries' allegation is unverified: no documentary or independent evidence has been published, and the countries are unnamed.
+  CLM-BASE-046 [reported/medium/official_statement] The State Minister for Foreign Affairs said two countries were reportedly backing the KNF and that the government was reviewing evidence.
+  CLM-BASE-047 [corroborated/high/official_statement] The Home Minister described the attack as premeditated and vowed 'proper revenge'.
+  CLM-BASE-048 [reported/medium/official_statement] Jamaat-e-Islami's Secretary General called the attack extremely alarming and a threat to sovereignty and demanded rescue of the missing; NCP expressed anger and demanded rescue and justice.
+  CLM-BASE-049 [unverified/low/allegation] NCP's student wing Jatiya Chhatra Shakti held a protest at Dhaka University on 5 December; its leaders alleged cross-border activity from Myanmar and India and an Awami League destabilisation plan.
+  CLM-BASE-050 [unverified/insufficient_evidence/fact] No BNP party statement (as distinct from government statements) on the attack was located; the BNP-led government's position was expressed through ministers.
+  CLM-BASE-051 [corroborated/high/official_statement] The Bawm Social Council, at an emergency meeting in Bandarban on 7 December, decided the Bawm community would not take responsibility for KNF activities, condemned the attack, demanded unconditional release of the three hostages a
+  CLM-BASE-052 [reported/medium/official_statement] Bawm leaders said ordinary Bawm people faced harassment and criminal cases after the 2023-2025 violence and should not be blamed for KNF actions.
+  CLM-BASE-053 [reported/medium/fact] Police records reported by Prothom Alo show 30 cases filed against KNF over five years, with charge sheets in only four, and at least 199 people arrested on suspicion of KNF links, about 76 in custody.
+  CLM-BASE-054 [reported/medium/official_statement] The Bandarban Hill District Council condemned the attack and called for the hostages' safe rescue.
+  CLM-BASE-055 [corroborated/high/official_statement] The government formed a team on 6 December to negotiate with the KNF for the hostages' release; BGB said talks were under way through several channels including local intermediaries.
+  CLM-BASE-056 [corroborated/high/official_statement] BGB warned that the KNF would bear full responsibility for any harm to the captives.
+  CLM-BASE-057 [corroborated/high/official_statement] The Home Minister said the government would not heed calls to withdraw the army from the CHT.
+  CLM-BASE-058 [unverified/low/allegation] A security source told the Daily Star the hostages had likely been taken into Myanmar; this has not been confirmed.
+  CLM-BASE-059 [reported/medium/fact] As of 8 December 2026 the BGB member and two civilian drivers remained in captivity; Bawm negotiators reported contact with the KNF on 8 December and said all three were alive.
+  CLM-BASE-060 [reported/medium/fact] Military operations continued alongside talks; the Army Chief visited a Bandarban camp and told troops to stay on highest alert (reported 8 December).
+  CLM-BASE-061 [reported/low/fact] No criminal case had been filed over the 3 December killings and abductions as of the bdnews24 report of 8 December; police said one was being prepared.
+  CLM-BASE-062 [unverified/low/hypothesis] Security personnel and local representatives quoted in reports suggest opposition to border road construction may be a motive; this is speculative.
+  CLM-BASE-063 [reported/medium/estimate] Reports give the security-force death toll in CHT armed attacks over five years as 12 including the four of 3 December, nine of them in KNF attacks.
+  CLM-BASE-064 [verified/medium/fact] International wire coverage (AFP, PTI) described all four dead as 'soldiers', conflating Army and BGB personnel.
+  CLM-BASE-065 [verified/medium/fact] The ISPR, BGB and police original releases on the incident were not located; all official accounts in this file are as reported by media.
+  CLM-BASE-066 [disputed_attribution/low/allegation] In June 2022 the KNF claimed on Facebook a killing of three people in Bilaichhari; victims' community organisation called them innocent Tripuras; police did not confirm responsibility.
+  CLM-COMM-055 [verified/high/official_statement] After the 3 December 2026 attack near Hatichhara Para (upazila contested; see CLM-BASE-030), the Bawm Social Council rejected responsibility for KNF actions, condemned attacks on security forces, demanded release of three hostages
+  CLM-PE-006 [unverified/low/interpretation] The 3 December 2026 Hatichhara attack targeted a supply escort for border-road construction; a link between the road and armed-group opposition is suggested by officials but unproven (CLM-BASE-062).
+  CLM-ORG-070 [corroborated/high/fact] On 3 Dec 2026 one army corporal and three BGB members were killed at Hatichhara; one BGB member and two drivers missing, reportedly taken by KNF; upazila reported as Ruma or Belaichhari.
+  CLM-ORG-071 [reported/medium/fact] KNF released a video of the captives handcuffed; no written KNF statement found.
+  CLM-ORG-077 [reported/low/fact] KNF opposed the Regional Council, PCJSS and UPDF; reported 2022 attack on PCJSS in Belaichhari and 2023 clash with UPDF-D in Rowangchhari.

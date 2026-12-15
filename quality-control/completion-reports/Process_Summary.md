@@ -100,11 +100,11 @@ The integrated paper cites 326 of the 450 claims and 39 sources directly.
 6. **Recency.** The December 2026 case was four days old at the cut-off. The hostage situation was unresolved, and early accounts conflict.
 7. **No measurement of trends.** The paper cannot say whether violence has risen or fallen, including after the Myanmar border changed hands.
 
-## 6. Completion gates (charter §6.3)
+## 6. Completion gates (charter §6.3) — Milestone 1 verdict, superseded by §8
 
 Gates 4, 5 and 6 are met at baseline level, with conditions. Gate 3 is partly met. **Gates 1 and 2 are not met.** Details are in `quality-control/source-audits/Stage4_5_Final_Audit.md` Part 3. The project is not complete; the Milestone 1 integrated baseline has passed its audit with conditions.
 
-## 7. Pending and out-of-scope packages
+## 7. Pending and out-of-scope packages — as of Milestone 1; all closed or carried forward in §8
 
 | Package / task | Agent | Status | Why it matters for the gates |
 |---|---|---|---|
@@ -123,3 +123,26 @@ Gates 4, 5 and 6 are met at baseline level, with conditions. Gate 3 is partly me
 - **A04:** sample-check the tracker; regrade CLM-STATE-035; correct the claim type of CLM-STATE-058; record the BGB-camp detail of the "17 new camps".
 - **A10:** regrade CLM-BASE-005 and -015.
 - **A00:** fix the batch access dates; update the task register; arrange human expert review before Stage 5 output is presented as more than a baseline.
+
+## 8. Milestone 2 (2026-12-15)
+
+**What was done.** The five packages left out of Milestone 1 and the open audit findings were completed in one run, on branch `milestone-2`.
+
+| Package / task | Output | Evidence added |
+|---|---|---|
+| WP-02 / T-LAND (A05) | `research/land-and-demography/Land_Demography_and_Displacement.md` | 16 sources, 24 claims, 6 events |
+| WP-06 / T-GEO (A07) | `research/international/International_Geopolitics.md` | 20 sources, 18 claims, 7 events, 15 actors |
+| WP-07 / T-HR (A08) | `research/human-rights/Human_Rights_and_Civilian_Impact.md` | 19 sources, 16 claims, 6 events |
+| WP-08 / T-PE (A09) | `research/political-economy/Political_Economy_and_Development.md` | 11 sources, 12 claims, 2 events |
+| WP-09 / T-CHRONO (A10) | `chronology/Master_Chronology.md` (`scripts/build_master_chronology.py`) | 7 sources, 9 claims, 5 post-1997 gap events |
+| Gate 2 actor dossiers | `research/actor-dossiers/` (64 dossiers; `scripts/build_actor_dossiers.py`) | 48 new relationships (72 in all) |
+| F-1 to F-4, A-15, A-19 | regrades and notes in the evidence files; `scripts/check_accord_tracker.py` | 20 rows in `evidence/verification/assessment_history.json` |
+| Synthesis | Milestone 2 edition of `publications/final-edition/Baseline_Paper.md` (new §10–13; Milestone 1 edition archived) | claim map regenerated (`scripts/build_claim_map.py`) |
+| Audit and export | `quality-control/source-audits/M2_Audit.md`; DOCX, HTML, PDF and XLSX regenerated | — |
+
+**Counts after Milestone 2.** 398 source records (about 348 distinct works; 68 not accessed directly), 529 claims (verified 100, corroborated 117, reported 213, contested 45, disputed_attribution 13, unverified 41), 155 event records (143 distinct), 78 actors, 72 relationships. `build_database.py --strict`: 0 problems.
+
+**Gates.** Gates 1, 2 and 4 met with conditions; Gate 3 partly met; Gates 5 and 6 met in form only. Details: `M2_Audit.md` §5.
+
+**Limitations added by Milestone 2.** Nearly half of the Milestone 2 source records (35 of 73) were seen only through search-tool summaries, because many Bangladeshi news and NGO sites refused automated access; no claim resting only on them is graded above reported. No Bangla sources were added. The actor dossiers' claim lists are text matches. Human expert review remains outstanding, and it is the main remaining step.
+

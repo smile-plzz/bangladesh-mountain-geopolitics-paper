@@ -65,9 +65,9 @@
     "subject": "Ramgarh 2011",
     "claim_type": "fact",
     "event_date": "2011-04-17",
-    "verification_status": "corroborated",
+    "verification_status": "reported",
     "confidence": "medium",
-    "confidence_rationale": "Deaths and Section 144 attributed to the police OC and the Deputy Commissioner in a same-day report; Amnesty International called for an inquiry (search summary).",
+    "confidence_rationale": "Deaths and Section 144 attributed to the police OC and the Deputy Commissioner in a same-day report; Amnesty International called for an inquiry (search summary). [2026-12-15 regrade: was corroborated/medium. Milestone 2 audit: graded corroborated on one fetched report (SRC-CHR-003, two excerpts); Amnesty's call for an inquiry was seen only in a search summary and was not recorded as a source. Regraded to reported.]",
     "contradictory_evidence": null,
     "assessed_by": "A10",
     "evidence": [

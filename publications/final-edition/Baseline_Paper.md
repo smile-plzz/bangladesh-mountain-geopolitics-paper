@@ -1,16 +1,16 @@
 # Twenty-Nine Years After the Accord: A Baseline Study of Conflict in the Chittagong Hill Tracts and the Changed Myanmar Border, as of December 2026
 
-*The Mountains of Bangladesh: Geopolitical and Historical Research Initiative. Integrated paper, revised after the ARS Stage 2.5 integrity audit and the Stage 3 review (Agent A13, Editorial and Synthesis). Revised 2026-12-12. Research cut-off 8 December 2026.*
+*The Mountains of Bangladesh: Geopolitical and Historical Research Initiative. Integrated paper, Milestone 2 edition (Agent A13, Editorial and Synthesis). Revised 2026-12-15 to add land and demography, human rights, political economy and international geopolitics, a master chronology and actor dossiers; the Milestone 1 edition of 2026-12-12 is archived. Research cut-off 8 December 2026 for Sections 1–9; 15 December 2026 for Sections 10–13.*
 
-*How this paper was produced: the six underlying research reports, the grading of the evidence, the integrity audit and the review panel were all carried out by AI research agents working under human direction, from published sources only. There was no fieldwork and there were no interviews. The review panel was simulated, and the paper has not yet been reviewed by independent human experts. See Section 2.1.*
+*How this paper was produced: the ten underlying research reports, the master chronology, the grading of the evidence, the integrity audit and the review panel were all carried out by AI research agents working under human direction, from published sources only. There was no fieldwork and there were no interviews. The review panel was simulated, and the paper has not yet been reviewed by independent human experts. See Section 2.1.*
 
 ---
 
 ## Abstract
 
-This paper asks why political and armed conflict in the Chittagong Hill Tracts (CHT) of Bangladesh has continued for 29 years after the 1997 Accord, and how changes across the Myanmar border since 2021 have altered it, as of December 2026. It is a baseline, not a forecast or policy recommendation. It synthesises six project research documents holding 325 source records (about 282 distinct works once copies recorded in more than one file are merged) and 450 graded claims, and traces every substantive statement to a claim or source identifier.
+This paper asks why political and armed conflict in the Chittagong Hill Tracts (CHT) of Bangladesh has continued for 29 years after the 1997 Accord, and how changes across the Myanmar border since 2021 have altered it, as of December 2026. It is a baseline, not a forecast or policy recommendation. It synthesises ten project research documents and a master chronology, holding 398 source records (about 348 distinct works once copies recorded in more than one file are merged) and 529 graded claims, and traces every substantive statement to a claim or source identifier.
 
-The evidence establishes a sequence of events: a loss of the region's special legal status between 1947 and 1972, large-scale displacement by the Kaptai dam, a state-organised settlement programme, an insurgency, and an Accord whose implementation the signatories describe in incompatible terms. How far these events caused the conflict is a matter of competing interpretations, which the paper sets out without choosing between them. The government says 65 of 72 clauses are fully implemented; the PCJSS says about two-thirds of the Accord remains unimplemented. The project's reading is that much of the gap reflects different definitions of "implemented". A less charitable reading, that each side picks the measure that suits it, fits the same record. No independent audit of all 72 clauses exists, and the government's clause-by-clause positions are known only as the PCJSS quotes them. No Hill District Council election has been held since 1989, a security operation continues, and documented violence now includes factional killing and a new armed group drawing mainly on Bawm youth. Since December 2024 the Arakan Army, a non-state armed group, has held the whole Myanmar side of the border. Allegations that it, or foreign states, back CHT armed groups remain unverified.
+The evidence establishes a sequence of events: a loss of the region's special legal status between 1947 and 1972, large-scale displacement by the Kaptai dam, a state-organised settlement programme, an insurgency, and an Accord whose implementation the signatories describe in incompatible terms. How far these events caused the conflict is a matter of competing interpretations, which the paper sets out without choosing between them. The government says 65 of 72 clauses are fully implemented; the PCJSS says about two-thirds of the Accord remains unimplemented. The project's reading is that much of the gap reflects different definitions of "implemented". A less charitable reading, that each side picks the measure that suits it, fits the same record. No independent audit of all 72 clauses exists, and the government's clause-by-clause positions are known only as the PCJSS quotes them. No Hill District Council election has been held since 1989, a security operation continues, and documented violence now includes factional killing and a new armed group drawing mainly on Bawm youth. Since December 2024 the Arakan Army, a non-state armed group, has held the whole Myanmar side of the border. Allegations that it, or foreign states, back CHT armed groups remain unverified. Beneath these disputes lies land: the Land Commission has decided no case in 25 years, and displacement counts are contested. No conviction was found for any named mass-casualty event, against hill or Bengali civilians, and no comparable casualty series exists.
 
 ### Main findings
 
@@ -18,7 +18,10 @@ The evidence establishes a sequence of events: a loss of the region's special le
 2. **Self-government has not operated as designed.** There has been no council election since 1989, partly because of a dispute over who may vote. The Land Commission has decided no case, and a security operation in place since about 2001 continues (Section 5).
 3. **Violence has changed shape.** Killings between hill factions, communal violence and, since 2022, an armed group drawing mainly on Bawm youth are documented. The level of violence cannot be compared over time (Sections 1, 6 and 7).
 4. **The Myanmar border is now held by a non-state armed group.** This is documented, as is friction along the frontier. Links between that group and CHT armed groups, and the claim that foreign states back CHT groups, are unverified (Sections 8 and 9).
-5. **Why the conflict continues is not settled by the evidence.** Ten attributed interpretations are set out; in each, the causal step is untested (Section 10).
+5. **Land disputes have no working forum.** The Land Commission's rules have never been finalised and it has decided no case. Refugee counts agree; counts of internally displaced people do not (Section 10).
+6. **Accountability is absent for every community.** For every named mass-casualty or arson event examined, against hill or Bengali civilians, no conviction was found, and inquiry findings are rarely published (Section 11).
+7. **The money is alleged more than measured, and foreign backing is unevidenced.** Extortion estimates have no published method; the only official figure is a count of incidents. External states have documented economic and border interests, but no evidence was found that any state currently arms or funds a CHT armed group (Sections 12 and 13).
+8. **Why the conflict continues is not settled by the evidence.** Ten attributed interpretations are set out; in each, the causal step is untested (Section 14).
 
 ---
 
@@ -32,11 +35,11 @@ The master question of this project is:
 
 > Why has political and armed conflict in the Chittagong Hill Tracts continued for 29 years after the 1997 Accord, and how have changes across the Myanmar border since 2021 altered it, as of December 2026?
 
-The first half asks for an explanation, which documentary sources rarely settle. The paper therefore separates what happened, what actors say happened, what the evidence establishes and what remains unknown. On "why", it sets out competing interpretations with named proponents (Section 10) and reserves "the evidence establishes" for documented sequences. The second half, on the Myanmar border, is more empirical.
+The first half asks for an explanation, which documentary sources rarely settle. The paper therefore separates what happened, what actors say happened, what the evidence establishes and what remains unknown. On "why", it sets out competing interpretations with named proponents (Section 14) and reserves "the evidence establishes" for documented sequences. The second half, on the Myanmar border, is more empirical.
 
 In this paper, "continued" means that armed groups, organised political violence and the core political dispute over the Accord have persisted since 1997. It does not mean that violence has stayed at the level of the insurgency, and the paper cannot measure that level. The available totals come from different compilers using different definitions, and none is broken down by year: more than 8,500 deaths to 1997, an official figure cited by Amnesty [CLM-HIST-048]; 627 deaths in factional clashes from the Accord to 2022, from one partial compiler [CLM-ORG-043]; and 316 deaths in five years to November 2026, a government figure [CLM-STATE-074]. The paper therefore makes no claim that violence has risen or fallen at any point, including after the border change of December 2024.
 
-The paper does not forecast or recommend policy. It points to the six underlying research documents for depth.
+The paper does not forecast or recommend policy. It points to the ten underlying research documents for depth. Sections 3 to 9 are the Milestone 1 baseline, corrected where the evidence was regraded. Sections 10 to 13 add the Milestone 2 work on land, human rights, political economy and international dimensions.
 
 ---
 
@@ -44,7 +47,7 @@ The paper does not forecast or recommend policy. It points to the six underlying
 
 ### 2.1 Design
 
-The paper synthesises six research documents, each produced by a specialist AI research agent under a common methodology and human direction. Sources were found by web search and direct retrieval: 317 of the 325 records are in English and 8 in Bangla. Every record carries the same access date, 9 December 2026, which probably reflects batch recording rather than the true date of each retrieval. Each record says whether the document itself was opened. There was no fieldwork, and no interviews were conducted. An integrity audit (Stage 2.5) and a simulated five-reviewer panel (Stage 3) were also run by AI agents; their reports are in `quality-control/`. The audit recommended regrading twelve claims, and the owning researchers have not yet acted on those recommendations, so the evidence grading is not final.
+The paper synthesises ten research documents and a master chronology, each produced by a specialist AI research agent under a common methodology and human direction. Sources were found by web search and direct retrieval: 390 of the 398 records are in English and 8 in Bangla. Every Milestone 1 record carries the access date 9 December 2026. That is a batch value: the true retrieval dates, between 5 and 12 December, cannot be recovered, and each record now says so. Milestone 2 records carry their true access date, 15 December 2026. Each record says whether the document itself was opened. There was no fieldwork, and no interviews were conducted. An integrity audit (Stage 2.5) and a simulated five-reviewer panel (Stage 3) were also run by AI agents; their reports are in `quality-control/`. The Milestone 1 audit recommended regrading twelve claims. These regradings have now been made, with the earlier grade preserved in each claim and in `evidence/verification/assessment_history.json`; the Milestone 2 audit added four more. The paper reports the current grades.
 
 The six documents:
 
@@ -56,8 +59,13 @@ The six documents:
 | Political Organisations and Armed Movements (ORG) | Parties and armed groups | 58 | 86 |
 | Myanmar, Arakan and the Eastern Borderlands (MMR) | The Myanmar border since 2021 | 51 | 78 |
 | December 2026 Baseline (BASE) | The implementation dispute and the Hatichhara incident | 52 | 66 |
+| Land, Demography and Displacement (LAND) | Land tenure, the Land Commission, displacement and settlement | 16 | 24 |
+| Human Rights and Civilian Impact (HR) | Civilian harm and accountability, all communities | 19 | 16 |
+| Political Economy and Development (PE) | Extortion, state spending, enterprise, border economies | 11 | 12 |
+| International Geopolitics (GEO) | India, China, Japan, the US, the UN and donors | 20 | 18 |
+| Master Chronology gap events (CHR) | Post-1997 events missing from the other files | 7 | 9 |
 
-The source counts are records, not distinct works. The same article or document is often recorded in more than one file: the Stage 2.5 audit found 43 duplicate records in 34 groups, leaving about 282 distinct works. For example, the PCJSS's 2026 implementation report is recorded as SRC-BASE-001 and, in parsed form, SRC-STATE-002, and the English Accord text reprinted in it appears as SRC-HIST-003, SRC-STATE-001 and SRC-COMM-021. The audit found no claim whose corroboration rests on two records of the same work. It did find ten claims graded "corroborated" on a single work; these are flagged in the evidence files for regrading, and the paper does not rely on them as corroborated.
+The source counts are records, not distinct works. The same article or document is often recorded in more than one file: the Stage 2.5 audit found 43 duplicate records in 34 groups, leaving about 282 distinct works in Milestone 1; across all 398 records the Milestone 2 audit finds 41 duplicate groups and about 348 distinct works. For example, the PCJSS's 2026 implementation report is recorded as SRC-BASE-001 and, in parsed form, SRC-STATE-002, and the English Accord text reprinted in it appears as SRC-HIST-003, SRC-STATE-001 and SRC-COMM-021. The audit found no claim whose corroboration rests on two records of the same work. It did find ten claims graded "corroborated" on a single work; all ten have since been regraded to "reported".
 
 The unit of analysis is the claim. Each claim in the evidence files carries a type (fact, allegation, official statement, interpretation, estimate or hypothesis), a verification status and a confidence level, recorded separately. The status vocabulary is fixed:
 
@@ -72,7 +80,7 @@ An official statement can be verified as a statement while its content remains u
 
 ### 2.2 Source layers and the independence rule
 
-Sources are assigned to five layers: original documents (laws, the Accord, judgments, organisations' own statements); academic research; independent institutional research (UN bodies, Crisis Group, ACLED, Amnesty, Human Rights Watch); journalism; and community or first-hand material. Two rules govern their use. First, a source seen only through a summary or secondary reference is marked as not accessed directly; 33 of the 325 carry that mark. Second, several outlets repeating one press release, whether from the military's public relations directorate (ISPR), the Border Guard Bangladesh (BGB), the police or an organisation, count as one source with derivative copies. This rule is decisive for the December 2026 incident, where most first-day reporting traces to one ISPR release that no researcher saw directly [CLM-BASE-065; SRC-BASE-016].
+Sources are assigned to five layers: original documents (laws, the Accord, judgments, organisations' own statements); academic research; independent institutional research (UN bodies, Crisis Group, ACLED, Amnesty, Human Rights Watch); journalism; and community or first-hand material. Two rules govern their use. First, a source seen only through a summary or secondary reference is marked as not accessed directly; 68 of the 398 carry that mark (33 of the 325 Milestone 1 records; 35 of the 73 Milestone 2 records). Claims resting only on such sources are graded no higher than "reported". Second, several outlets repeating one press release, whether from the military's public relations directorate (ISPR), the Border Guard Bangladesh (BGB), the police or an organisation, count as one source with derivative copies. This rule is decisive for the December 2026 incident, where most first-day reporting traces to one ISPR release that no researcher saw directly [CLM-BASE-065; SRC-BASE-016].
 
 ### 2.3 What was not accessible
 
@@ -127,7 +135,7 @@ Several mass killings in these years are documented, but their scale and respons
 - **Logang, 10 April 1992.** Amnesty reported settlers with VDP members and Ansars as attackers; officials described a fight sparked by the Shanti Bahini (disputed_attribution) [CLM-HIST-054]. Tolls run from 12–13 (official) to more than 1,000 (indigenous organisations), and no inquiry report has been published [CLM-HIST-055; CLM-HIST-056].
 - **Naniarchar, 17 November 1993.** Amnesty reported army firing and settler attacks; the government described a student clash and police self-defence (disputed_attribution). Tolls run from 13 to about 30, and inquiry findings are not known [CLM-HIST-058; CLM-HIST-059; CLM-HIST-060].
 
-This list covers only killings of hill villagers. The project's evidence base holds no records of killings of Bengali settlers or other civilians attributed to the Shanti Bahini, and the official civilian total below is not broken down by community. The absence reflects a gap in the project's collection; it does not mean such killings did not happen.
+This list covers killings of hill villagers. Bengali settlers were also killed. Human Rights Watch reported that the Shanti Bahini killed about thirty Bengali woodcutters in Longadu in 1996 (reported) [CLM-HR-008]. Local accounts of about 400 Bengalis killed at Bhushanchhara in 1984 are unverified [CLM-HR-009]. The official civilian total below is not broken down by community (Section 11).
 
 Official figures cited by Amnesty put deaths in the insurgency at more than 8,500, including about 2,500 civilians [CLM-HIST-048], and tens of thousands of hill people fled to India [CLM-HIST-052]. M.N. Larma was killed on 10 November 1983 in an intra-party conflict, and the movement split; the date of the split is itself contested [CLM-HIST-049; CLM-ORG-004]. Most of the breakaway Priti group surrendered in April 1985 [CLM-HIST-050].
 
@@ -159,9 +167,9 @@ The PCJSS's report dated 2 December 2026 says that "two-thirds" of the Accord's 
 - One English-language report gives it as the figure of a separate organisation, the PCJSS (M.N. Larma) faction, at a press conference in Khagrachhari on 30 November 2026 [CLM-BASE-014; SRC-BASE-006]. The same faction gave 24/14/34 in December 2025 [CLM-STATE-058].
 - The figure appears in neither of the PCJSS's two written statements of 2 December 2026 [CLM-BASE-002; SRC-ORG-002].
 
-The baseline researcher's reading, that 25/18/29 is the faction's figure and not the PCJSS's [CLM-BASE-015], rests on one report and on the figure's absence from the written statements; the Stage 2.5 audit recommends it be regraded as contested. Both organisations may use the figure. The paper therefore does not call 25/18/29 "the PCJSS figure" without qualification.
+The baseline researcher's reading, that 25/18/29 is the faction's figure and not the PCJSS's [CLM-BASE-015], rests on one report and on the figure's absence from the written statements; following the Stage 2.5 audit it is now graded contested, low confidence. Both organisations may use the figure. The paper therefore does not call 25/18/29 "the PCJSS figure" without qualification.
 
-Part-level figures do come from the PCJSS directly. Its supplementary anniversary statement of 2 December 2026 gives 16 of the 35 Hill District Council clauses as implemented, 4 as partially implemented and 15 as unimplemented, and 4, 6 and 4 of the 14 Regional Council clauses [CLM-ORG-012; SRC-ORG-002]. The baseline had found these figures only in the Daily Star and graded their origin unknown [CLM-BASE-005]; the audit re-opened the PCJSS statement and confirmed them. They do not match the project's clause tracker (Section 4.3), which is built from the PCJSS's longer report.
+Part-level figures do come from the PCJSS directly. Its supplementary anniversary statement of 2 December 2026 gives 16 of the 35 Hill District Council clauses as implemented, 4 as partially implemented and 15 as unimplemented, and 4, 6 and 4 of the 14 Regional Council clauses [CLM-ORG-012; SRC-ORG-002]. The baseline had found these figures only in the Daily Star and graded their origin unknown [CLM-BASE-005]; the audit re-opened the PCJSS statement and confirmed them, and the claim is now graded verified. They do not match the project's clause tracker (Section 4.3), which is built from the PCJSS's longer report.
 
 ### 4.3 The quantitative comparison
 
@@ -413,7 +421,7 @@ The status is contested at upazila level. The general area, on the Rangamati–B
 - The KNF has not, in any source found, claimed or explained the attack itself [CLM-BASE-041]. Videos attributed to it showed the captives alive and set release conditions, including the release of detained Bawm [CLM-BASE-039; CLM-BASE-040].
 - Allegations that a joint KNF–UPDF group carried out the attack, and that AA members took part, come only from unnamed intelligence, security or local sources. They appear in five outlets but count as one unverified allegation [CLM-BASE-034; CLM-ORG-075]. No UPDF response, and no AA comment on this incident, was located [CLM-BASE-035; CLM-BASE-036].
 
-**Foreign-involvement allegations.** On 5 December the Home Minister said authorities had "identified several organisations and two countries" supporting the KNF, without naming them or citing evidence [CLM-BASE-044; SRC-BASE-028]. The State Minister for Foreign Affairs said two countries were reportedly backing the KNF and that the government was reviewing evidence [CLM-BASE-046]. The Home Minister's statement is verified as made, and the State Minister's is reported. Their content is unverified, with insufficient evidence: no country has been named and no documentary, forensic or independent evidence has been published [CLM-BASE-045; CLM-ORG-073]. (The files grade the statement itself slightly differently, as verified [CLM-BASE-044; CLM-ORG-072], reported [CLM-MMR-070] or unverified [CLM-COMM-058]; all agree its content is unverified.) Student activists' allegations of cross-border activity and of an Awami League plot are likewise unverified [CLM-BASE-049].
+**Foreign-involvement allegations.** On 5 December the Home Minister said authorities had "identified several organisations and two countries" supporting the KNF, without naming them or citing evidence [CLM-BASE-044; SRC-BASE-028]. The State Minister for Foreign Affairs said two countries were reportedly backing the KNF and that the government was reviewing evidence [CLM-BASE-046]. The Home Minister's statement is verified as made, and the State Minister's is reported. Their content is unverified, with insufficient evidence: no country has been named and no documentary, forensic or independent evidence has been published [CLM-BASE-045; CLM-ORG-073]. (The files once graded the statement itself differently; since the Milestone 2 revision all four grade it as verified as said [CLM-BASE-044; CLM-ORG-072; CLM-MMR-070; CLM-COMM-058], and all agree its content is unverified.) Student activists' allegations of cross-border activity and of an Awami League plot are likewise unverified [CLM-BASE-049].
 
 **Official responses.** The BGB Director General said others may have assisted the KNF and that BGB had informally contacted the AA for information [CLM-BASE-037]. The Home Minister vowed "proper revenge" [CLM-BASE-047] and said the government would not heed calls to withdraw the army [CLM-BASE-057]. A government team began negotiating with the KNF on 6 December [CLM-BASE-055], while military operations continued [CLM-BASE-060]. Suggested motives, such as opposition to the border road, are speculative [CLM-BASE-062].
 
@@ -423,7 +431,83 @@ The status is contested at upazila level. The general area, on the Rangamati–B
 
 ---
 
-## 10. Competing interpretations of why conflict has continued
+## 10. Land, displacement and demography
+
+Land underlies most of the disputes in this paper. This section draws on the land and demography report (LAND).
+
+### 10.1 The legal design and its operation
+
+The Accord requires the consent of the Hill District Council before land under its jurisdiction is acquired or transferred, and bars the settlement or leasing of state (khas) land without the council's approval [CLM-LAND-001]. The PCJSS says land administration has never been transferred, and that Deputy Commissioners still lease and settle land under the 1900 Regulation without council consent. The government says implementation of the clause is "going on" [CLM-LAND-002]. Independent institutional work reaches a similar judgment from outside the dispute: International IDEA found in 2026 that the regional bodies have more formal promise than practical authority, citing incomplete transfer of functions and delayed land-dispute resolution [CLM-LAND-022].
+
+### 10.2 A Land Commission that has decided nothing
+
+The Land Commission has heard no case. Its rules of business, drafted by the Regional Council and sent to the Ministry of Land on 1 January 2017, have never been finalised; the government itself describes them as "at the final stage" (corroborated) [CLM-LAND-003]. Reported applications number 22,881, later "more than 24,000", and no figure for decided cases was found [CLM-LAND-004]. A retired Appellate Division justice was appointed chairman in August 2025, but his first meeting, set for 19 October 2025, was postponed after a hartal threat from a Bengali students' organisation [CLM-LAND-005]. Meetings in 2022 and 2025 were prevented by strikes or obstruction by Bengali residents' organisations. The PCJSS describes these groups as military-backed; that is its allegation [CLM-LAND-006]. The Commission's offices are reported to lack staff and funds [CLM-LAND-007]. The Commission's founding law is opposed from both sides: hill organisations objected to the 2001 Act, and Bengali organisations held hartals against the 2016 amendment [CLM-LAND-024].
+
+### 10.3 Displacement and settlement
+
+Refugee figures are consistent across sources: about 12,222 families returned from India, although the PCJSS says 9,780 of them have not recovered their land and 40 returnee villages remain occupied (corroborated as to the count) [CLM-LAND-014]. Internal displacement is less settled. The 1998 Task Force defined internally displaced persons as hill people displaced between 1975 and 1992 [CLM-LAND-013]. Lists from 2009 to 2018 give between about 82,000 and 90,000 families, and whether Bengali families displaced within the CHT should be counted is itself contested [CLM-LAND-015].
+
+The settlement programme left a lasting commitment. Since 1988 the state has rationed about 26,220 Bengali families in 81 cluster villages [CLM-LAND-016]. In November 2026 the parliamentary committee on CHT Affairs asked the ministry to stop irregularities in ration-card distribution [CLM-LAND-017]. Two recent studies read the same programme differently. One describes state resettlement as "demographic engineering" aimed at territorial control [CLM-LAND-019]. Another finds the settlers themselves economically and politically marginal [CLM-LAND-018]. Both are reported as interpretations.
+
+### 10.4 New pressures on land
+
+Plantation leases in Bandarban, about 46,750 acres by the PCJSS's count, were partly cancelled in 2009, but the PCJSS says most cancellations were reversed within months, while the government says the clause has been implemented (contested) [CLM-LAND-008; CLM-LAND-009]. No landless hill family has received the two acres promised by clause D.3, according to the PCJSS; the government says the clause is under implementation [CLM-LAND-023]. Mro villagers have petitioned against a hotel project at Chimbuk hill, whose developer says it holds proper documentation (reported) [CLM-LAND-011]. The PCJSS alleges that the Army and private businesses run resorts on Jumma land elsewhere in Bandarban and in Sajek (reported, low confidence) [CLM-LAND-012]. Dense forest in the CHT fell by 6.23% between 1993 and 2023 [CLM-LAND-021].
+
+No cadastral survey, published lease register, agreed displacement list or Land Commission decision exists against which these competing claims can be tested.
+
+---
+
+## 11. Human rights and accountability
+
+This section draws on the human rights report (HR). It covers civilians of every community.
+
+### 11.1 Impunity across communities
+
+For every named mass-casualty or arson event this project examined, no conviction was found. That holds for the events hill organisations cite and for those Bengali organisations cite [CLM-HR-016]. In April 2024 a Rangamati court accepted the police final report in the Kalpana Chakma abduction case, 28 years after the abduction and after 39 investigating officers [CLM-HR-001]. Official inquiry committees were formed after the 2024 and 2025 violence, but no findings were found to have been published, and none were found for Logang (1992) or Naniarchar (1993) [CLM-HR-002; CLM-HR-003].
+
+Bengali victims are now part of the record. Human Rights Watch reported that the Shanti Bahini killed about thirty Bengali woodcutters in Longadu in 1996 (reported) [CLM-HR-008]. Local accounts of about 400 Bengalis killed at Bhushanchhara in 1984 remain unverified, and no independent count was found [CLM-HR-009]. This partly closes a gap identified in the Milestone 1 review.
+
+### 11.2 The pattern since 2017
+
+Several post-Accord episodes follow one pattern: a single crime, a procession or blockade, then arson or shooting against a community. Examples are Longadu in 2017, where house counts differ by source [CLM-HR-007], Khagrachhari and Rangamati in September 2024 (four killed, at least 80 injured) [CLM-HR-003], and Guimara in September 2025, where three Marma residents were shot dead during a blockade and who fired is disputed [CLM-HR-004]. The 2025 blockade protested an alleged rape that a medical board said it found no evidence of. The protest platform called that report fabricated [CLM-HR-005]. The master chronology adds earlier episodes on the same pattern: Mahalchhari in 2003 (reported), Ramgarh in 2011 (reported) and Taindong in 2013 (corroborated) [CLM-CHR-001; CLM-CHR-004; CLM-CHR-006].
+
+The security response to the KNF fell on the Bawm community. Amnesty International reports that of 142 Bawm people arrested from April 2024, 59 remained jailed without trial about 18 months later and three died in custody [CLM-HR-010]. The Bawm Social Council reported that nearly 300 displaced Bawm families had returned by mid-2025, many to damaged homes; the Army reported 122 families returned to Ruma [CLM-HR-011]. Kapaeeng Foundation recorded 21 cases of violence against indigenous women in the CHT in January to July 2025 [CLM-HR-012]. The national inquiry commission on enforced disappearances received more than 1,900 complaints for 2009 to 2024, but no breakdown for the CHT was found [CLM-HR-013].
+
+### 11.3 No neutral count
+
+No independent and comparable series of civilian casualties in the CHT exists. Government, party, NGO and single-compiler counts cover different victims and periods and cannot be combined [CLM-HR-015]. Counts for 2025 and 2026 by an indigenous rights group and by the UPDF's own monitoring cell are unverified [CLM-HR-014]. This is the human-rights side of the measurement limit stated in Section 1.
+
+---
+
+## 12. Political economy
+
+This section draws on the political economy report (PE). Following the project's safety rule, it describes structures and documented allegations, not methods.
+
+**Extortion** is widely alleged and poorly measured. Estimates range from Tk 381 crore to Tk 1,200 crore a year. All of them trace to unnamed security sources or to the Ex-Forces Association, an interested party, and none has a published method (unverified) [CLM-PE-001]. The only official figure is a count of 471 extortion incidents in five years, given to Parliament in November 2026 with no amounts [CLM-PE-003]. Law-enforcement officials name both PCJSS factions and both UPDF factions as collecting levies (reported, low confidence) [CLM-PE-002]. This adds no verified figure to interpretation 6 in Section 14.
+
+**State spending** is modest and centrally run. The CHT ministry was allocated Tk 1,457 crore for FY2026-27 [CLM-PE-004]. The largest visible project, the 1,036-km border road built by Army engineers since 2018, is justified by patrolling, anti-smuggling and tourism. About 178 km of a 317-km first phase was complete by November 2023, and later progress is undocumented [CLM-PE-005]. Officials suggest that the December 2026 Hatichhara attack, which targeted a road-construction supply escort, reflects armed-group opposition to the road. That suggested link is unproven (unverified) [CLM-PE-006].
+
+**Land-using enterprise** is reshaping the rural economy. Tobacco area in Bandarban rose about elevenfold between 1995-96 and 2007-08 [CLM-PE-007]. Two studies report disputes over land and control in tourism, including exclusion of local residents from planning (reported, low confidence) [CLM-PE-009]. Army commercial and welfare bodies are reported as investors in tourism, which the hotel company in the main case disputes (contested) [CLM-PE-010].
+
+**The border has become economic leverage.** Formal trade through Teknaf was disrupted after the AA took the Myanmar side, while Crisis Group judges the AA partly dependent on trade with Bangladesh [CLM-PE-012]. Large methamphetamine seizures continue at the Bandarban border, but no seizure report located links the trade to the AA or to CHT armed groups [CLM-PE-008].
+
+**Poverty** in the hill districts has been reported at about 40% of households, against a national rate of 18.7% in 2022, but the figures use different measures and years and are not directly comparable [CLM-PE-011].
+
+---
+
+## 13. International dimensions
+
+This section draws on the international geopolitics report (GEO). It separates external interests on record from alleged external involvement.
+
+**Interests on record.** India borders the CHT through Mizoram and Tripura, and Mizoram is reported to have repeatedly received people fleeing the CHT, most recently Bawm [CLM-GEO-015]. India's Kaladan project remains unfinished at its road link through AA-held Paletwa [CLM-GEO-004]. China is a growing investor: during the Prime Minister's June 2026 Beijing visit, Bangladesh signed for a Chinese economic zone at Mongla on land previously allocated to an Indian zone [CLM-GEO-005; CLM-GEO-006]. China has mediated with the AA since at least 2020, but no document links China to any CHT armed group [CLM-GEO-008]. Japan finances the Matarbari port in Cox's Bazar, where construction began in August 2026 [CLM-GEO-009]. Rohingya assistance funding fell steeply in 2025-26 [CLM-GEO-010]. WFP denied that its 2025 cut was caused specifically by the US aid freeze [CLM-GEO-011]. Border talks between the BGB and India's BSF in 2026 raised no item specific to the CHT frontier [CLM-GEO-014].
+
+**Alleged involvement.** Bangladeshi officials have twice in two years linked CHT violence to foreign states without publishing evidence: India in October 2025, and "two countries" in December 2026 [CLM-GEO-002]. India's foreign ministry rejected the first allegation as "false and baseless" [CLM-GEO-001]. No documentary evidence was found that any state currently arms or funds a CHT armed group (unverified, insufficient evidence) [CLM-GEO-018]. Rumours of a US base on St Martin's Island recur, have been denied, and are unsupported [CLM-GEO-016].
+
+**At the UN**, the government restated in April 2026 that 65 of 72 clauses are fully implemented. This gives the figure a direct government source, in addition to the press reports used in Section 4 [CLM-GEO-013]. UN experts had earlier called for an impartial commission of enquiry into violence against the CHT's Jumma peoples [CLM-GEO-012]. The BNP government that took office in February 2026 has deepened ties with China while seeking a reset with India [CLM-GEO-017; CLM-GEO-007].
+
+---
+
+## 14. Competing interpretations of why conflict has continued
 
 The evidence does not support choosing a single explanation. Each interpretation below is attributed to named proponents. Each is followed by a note in the same two parts. *Documented premises* lists what the evidence files establish about the conditions the interpretation points to. *Causal claim* says whether the evidence shows that those conditions keep the conflict going. For every interpretation, the causal step is untested: documentary sources can show that a condition exists and that violence continues, but not that one produces the other. The order of the list implies no ranking.
 
@@ -435,7 +519,7 @@ A limit applies to all ten. The paper cannot measure whether violence has risen 
 
 **3. Unconstitutional special status.** *Proponents: the Parbatya Chattogram Nagorik Parishad, the CHT Citizens' Forum and other Bengali residents' organisations; the BNP's 1997 opposition; a state-security narrative represented by a retired general.* The Accord's special provisions and the 1900 Regulation discriminate against Bengali residents and conflict with the unitary constitution, and the region needs equal rights and more security presence [CLM-COMM-045; CLM-COMM-047; CLM-HIST-078]. *Documented premises:* the stayed 2010 High Court ruling gives the legal argument standing, and the 2016 Appellate Division ruling cuts the other way [CLM-HIST-072; CLM-HIST-074]. The recruitment and land disputes these organisations raise are reported, including hartals that have postponed Land Commission meetings [CLM-COMM-043; CLM-STATE-049]. *Causal claim:* that the special provisions themselves generate conflict is untested.
 
-**4. Structural dispossession.** *Proponents: Adnan and Dastidar; Amnesty; Bhumitra Chakma; Harun-or-Rashid.* The roots are material and demographic: Kaptai, land alienation and the settlement programme. Conflict continues because land disputes remain unadjudicated [CLM-HIST-045; CLM-HIST-030; SRC-HIST-021]. *Documented premises:* the Kaptai displacement, the settlement programme and the Land Commission's record [CLM-HIST-025; CLM-HIST-040; CLM-STATE-048]. *Causal claim:* whether these are the primary cause is interpretation, and so is Bhumitra Chakma's framing of state policy as ethnocide [CLM-HIST-080].
+**4. Structural dispossession.** *Proponents: Adnan and Dastidar; Amnesty; Bhumitra Chakma; Harun-or-Rashid.* The roots are material and demographic: Kaptai, land alienation and the settlement programme. Conflict continues because land disputes remain unadjudicated [CLM-HIST-045; CLM-HIST-030; SRC-HIST-021]. *Documented premises:* the Kaptai displacement, the settlement programme and the Land Commission's record [CLM-HIST-025; CLM-HIST-040; CLM-STATE-048]. Milestone 2 adds that the Commission has never had rules of business, that 9,780 returnee families have not recovered land by the PCJSS's count, and that villagers in Sajek reported a land dispute with settlers weeks before the 2010 Baghaihat arson (reported) (Section 10) [CLM-LAND-003; CLM-LAND-014; CLM-LAND-020]. *Causal claim:* whether these are the primary cause is interpretation, and so is Bhumitra Chakma's framing of state policy as ethnocide [CLM-HIST-080].
 
 **5. Nationalist assimilation and identity.** *Proponents: Mohsin; Bhumitra Chakma; Harun-or-Rashid; the PCJSS.* Bengali nation-building from 1972 turned a demand for autonomy into insurgency, and the refusal to recognise indigenous identity continues it [CLM-HIST-039]. Van Schendel adds that "Jumma" identity itself emerged through state formation [CLM-HIST-080]. *Documented premises:* the 1972 constitutional choices, Article 23A, and the 2026 statements denying indigenous identity [CLM-HIST-037; CLM-COMM-017; CLM-COMM-022]. *Causal claim:* the sequence from the 1972 constitution to armed insurgency is documented in time, but that the first caused the second is an interpretation [CLM-HIST-039].
 
@@ -445,7 +529,7 @@ A limit applies to all ten. The paper cannot measure whether violence has risen 
 
 **8. Fragmentation within the hill population.** *Proponents: the KNF's own framing; analysts of Kuki-Chin-Zo nationalism.* Smaller communities have grievances about the dominance of larger groups and about the Accord's institutions [CLM-COMM-057; CLM-COMM-034]. *Documented premises:* the Regional Council seat formula is documented. The communities the KNF claimed to represent rejected its claim [CLM-COMM-056], and analysts disagree whether this is a cross-border or an essentially local phenomenon [SRC-MMR-033]. *Causal claim:* untested.
 
-**9. External interference.** *Proponents: the Home Minister and State Minister for Foreign Affairs (2026); an interim government adviser (2024); a retired general ("whenever tensions with India rise, the Hill Tracts heat up"); a 2009 book on Indian backing of the Shanti Bahini* [CLM-BASE-044; CLM-STATE-068; SRC-HIST-034; CLM-HIST-079]. *Documented premises:* the statements were made. Every specific claim of foreign state backing, past and present, is unverified [CLM-HIST-079; CLM-BASE-045; CLM-ORG-073]. *Causal claim:* untested.
+**9. External interference.** *Proponents: the Home Minister and State Minister for Foreign Affairs (2026); an interim government adviser (2024); a retired general ("whenever tensions with India rise, the Hill Tracts heat up"); a 2009 book on Indian backing of the Shanti Bahini* [CLM-BASE-044; CLM-STATE-068; SRC-HIST-034; CLM-HIST-079]. *Documented premises:* the statements were made. Every specific claim of foreign state backing, past and present, is unverified [CLM-HIST-079; CLM-BASE-045; CLM-ORG-073]. The international report found no documentary evidence that any state currently arms or funds a CHT armed group, and India has rejected the 2025 allegation (Section 13) [CLM-GEO-018; CLM-GEO-001]. *Causal claim:* untested.
 
 **10. The changed border as an aggravating condition.** *Proponents: Crisis Group, ACLED and the ANU, on the border generally; Bangladeshi officials, on alleged links to CHT groups.* The AA's control of the border and the growth of Rohingya armed groups create a less governable frontier [CLM-MMR-011; CLM-MMR-056; CLM-MMR-075]. *Documented premises:* the change of control and the resulting friction are documented. Most of that friction is on the Cox's Bazar frontier, at or beyond the southern edge of the CHT [CLM-MMR-036; CLM-MMR-037; CLM-MMR-035]. *Causal claim:* specific links to CHT armed conflict are not documented [CLM-MMR-072], and no series shows whether violence inside the CHT rose after December 2024. Both the operational-link version and the general "less governable frontier" version are untested.
 
@@ -453,7 +537,7 @@ These interpretations are not mutually exclusive.
 
 ---
 
-## 11. What remains unknown
+## 15. What remains unknown
 
 The main gaps are:
 
@@ -470,19 +554,22 @@ The main gaps are:
 11. **Counts.** The official census group tables; the number of Bawm still displaced or detained [CLM-COMM-006; CLM-COMM-053].
 12. **Myanmar.** The status of Sittwe and Kyaukphyu; the content of Dhaka's talks with the AA [CLM-MMR-016; CLM-MMR-038].
 13. **Missing voices.** Bengali residents' organisations' own documents; the positions of the Marma and Tripura, and of the Mro, Khumi, Khyang, Lushai and Pankhua; women's organisations; UPDF statements on December 2026; the Army's voice beyond ISPR; Rohingya civilians; Bangla, Chakma, Marma, Mizo and Burmese sources generally.
-14. **Settler and other non-hill victims of the insurgency.** Records of killings attributed to the Shanti Bahini, and a breakdown of the official civilian death toll by community [CLM-HIST-048].
+14. **Settler and other non-hill victims of the insurgency.** An independent count for Bhushanchhara, and a breakdown of the official civilian death toll by community [CLM-HR-009; CLM-HIST-048].
 15. **A comparable series of violence since 1997**, without which no claim about rising or falling violence can be tested (Section 1).
 16. **Customary institutions.** How far the chiefs' and headmen's authority is contested in practice.
 
-Land and demography, human rights, political economy, and India and China are assigned to later stages.
+17. **Land records.** A cadastral survey, a published lease register, an agreed list of internally displaced families, and any Land Commission decision [CLM-LAND-003; CLM-LAND-015].
+18. **Inquiry reports.** The findings of the committees formed after the 2024 and 2025 violence [CLM-HR-002].
+19. **Money.** A method-based estimate of armed-group revenue, and district poverty figures from the 2022 household survey [CLM-PE-001; CLM-PE-011].
+20. **Date conflicts in the chronology.** The first arms-surrender ceremony of February 1998 is dated 9 February in one file and 10 February in another (`chronology/Master_Chronology.md`).
 
 ---
 
-## 12. Conclusion
+## 16. Conclusion
 
-The evidence supports a baseline answer in four parts, while leaving the deeper causal question open to the interpretations in Section 10.
+The evidence supports a baseline answer in five parts, while leaving the deeper causal question open to the interpretations in Section 14.
 
-First, the record documents what preceded the Accord: the loss of special status from 1947 to 1972, the Kaptai displacement, a state-organised settlement programme after which the Bengali share of the population rose from under a tenth to about half, and an insurgency with large-scale killings whose responsibility has never been judicially settled (Section 3). Several authors treat these events as the roots of the conflict; the record establishes the events, not the causal weight of each (Section 10).
+First, the record documents what preceded the Accord: the loss of special status from 1947 to 1972, the Kaptai displacement, a state-organised settlement programme after which the Bengali share of the population rose from under a tenth to about half, and an insurgency with large-scale killings whose responsibility has never been judicially settled (Section 3). Several authors treat these events as the roots of the conflict; the record establishes the events, not the causal weight of each (Section 14).
 
 Second, the Accord's design left implementation to each government's will, with no timetable, monitor or constitutional protection. Its core self-government provisions have not operated as designed: no council election since 1989 (blocked in part by the signatories' dispute over who may vote), no Land Commission decision, a continuing security operation and no published camp list (Sections 4.1 and 5). The headline figures, 65 of 72 implemented against two-thirds unimplemented, measure different things. On the PCJSS's account of both positions across the 44 clauses it discusses, the sides agree on four. The government's own clause-level view is unpublished, and no independent audit exists (Section 4).
 
@@ -490,7 +577,9 @@ Third, the conflict has changed shape. Post-Accord violence includes killing bet
 
 Fourth, since December 2024 a non-state armed group has held the entire Myanmar side of the border, producing documented friction and a larger Rohingya population with armed groups in the camps; Dhaka has moved from refusing to engage the AA to confirming talks (Section 8). The record does not establish that this change has reached into CHT armed conflict, whether through operational links or by making the frontier harder to govern; no series exists to test the second. Claims that the AA, or two unnamed foreign states, back the KNF or UPDF remain unverified (Sections 8.5 and 9.2).
 
-As of December 2026, then, the conflict continues amid an unresolved dispute over what the Accord requires and whether it has been delivered, with unelected self-government institutions, a growing security emphasis, and a border no longer held by a state. The gaps in Section 11, and review by people with first-hand knowledge of the region, are needed before stronger causal claims can be made.
+Fifth, the Milestone 2 work shows how much of the dispute rests on land and on unaccountable violence. The Accord's land machinery has never operated: the Land Commission has no rules and has decided no case, and displacement counts are contested (Section 10). For every named mass-casualty event examined, against hill or Bengali civilians, no conviction was found (Section 11). Extortion is widely alleged but unmeasured, and external states' interests in the region are documented while their alleged backing of armed groups is not (Sections 12 and 13).
+
+As of December 2026, then, the conflict continues amid an unresolved dispute over what the Accord requires and whether it has been delivered, with unelected self-government institutions, an unworking land forum, no accountability for past violence, a growing security emphasis, and a border no longer held by a state. The gaps in Section 15, and review by people with first-hand knowledge of the region, are needed before stronger causal claims can be made.
 
 ---
 
@@ -506,13 +595,17 @@ As of December 2026, then, the conflict continues amid an unresolved dispute ove
 | DGFI | Directorate General of Forces Intelligence (military intelligence) |
 | HDC | Hill District Council |
 | ISPR | Inter Services Public Relations, the armed forces' press office |
+| JICA | Japan International Cooperation Agency |
+| IDP | Internally displaced person |
 | IWGIA | International Work Group for Indigenous Affairs |
 | KNF / KNA | Kuki-Chin National Front and its armed wing, the Kuki-Chin National Army |
 | PCJSS (JSS) | Parbatya Chattagram Jana Samhati Samiti, signatory of the Accord, led by J.B. (Santu) Larma; the PCJSS (M.N. Larma) faction is a separate organisation |
 | RAB | Rapid Action Battalion, a police unit |
 | UNHCR | UN refugee agency |
+| UNPFII | UN Permanent Forum on Indigenous Issues |
 | UPDF | United People's Democratic Front; UPDF (Democratic) is a separate breakaway |
 | VDP | Village Defence Party, a state auxiliary force |
+| WFP | World Food Programme |
 
 ---
 
@@ -528,6 +621,12 @@ This paper cites claim identifiers (CLM-) and source identifiers (SRC-) from the
 - A03. *Political Organisations and Armed Movements of the CHT.* `research/political-organisations/Political_Organisations_and_Armed_Movements.md` (ORG).
 - A06. *Myanmar, Arakan and the Eastern Borderlands.* `research/myanmar-and-arakan/Myanmar_Arakan_and_Eastern_Borderlands.md` (MMR).
 - A10. *December 2026 Baseline.* `research/case-studies/December_2026_Baseline.md` (BASE).
+- A05. *Land, Demography and Displacement in the Chittagong Hill Tracts.* `research/land-and-demography/Land_Demography_and_Displacement.md` (LAND).
+- A08. *Human Rights and Civilian Impact in the Chittagong Hill Tracts.* `research/human-rights/Human_Rights_and_Civilian_Impact.md` (HR).
+- A09. *Political Economy and Development in the Chittagong Hill Tracts.* `research/political-economy/Political_Economy_and_Development.md` (PE).
+- A07. *International Geopolitics of the CHT and the Eastern Borderlands.* `research/international/International_Geopolitics.md` (GEO).
+- A10. *Master Chronology.* `chronology/Master_Chronology.md`, with gap events in `evidence/*/Master_Chronology_Gap_Events.*.json` (CHR).
+- Actor dossiers for 64 organisations and institutions: `research/actor-dossiers/`.
 
 ### Sources cited directly by source identifier
 

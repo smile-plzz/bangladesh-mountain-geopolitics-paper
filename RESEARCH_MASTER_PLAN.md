@@ -1,6 +1,6 @@
 # Research Master Plan
 
-Maintained by Agent 00 (orchestrator). Version 0.2, 2026-12-07. Charter: [`PROJECT_CHARTER.md`](PROJECT_CHARTER.md). Rules: [`RESEARCH_METHODOLOGY.md`](RESEARCH_METHODOLOGY.md). Task register: `database/seeds/tasks.json` (loaded into `tasks` by `scripts/build_database.py`).
+Maintained by Agent 00 (orchestrator). Version 0.3, 2026-12-15 (Milestone 2 register update; version 0.2 of 2026-12-07 is in git history). Charter: [`PROJECT_CHARTER.md`](PROJECT_CHARTER.md). Rules: [`RESEARCH_METHODOLOGY.md`](RESEARCH_METHODOLOGY.md). Task register: `database/seeds/tasks.json` (loaded into `tasks` by `scripts/build_database.py`).
 
 ## 0. How this plan maps onto the ARS pipeline
 
@@ -80,22 +80,22 @@ Out of scope for Milestone 1 (assigned later): full human rights archive (A08), 
 
 ## 4. Work package register and dependencies
 
-| ID | Work package | Lead | Depends on | Status (2026-12-07) |
+| ID | Work package | Lead | Depends on | Status (2026-12-15) |
 |---|---|---|---|---|
 | WP-00 | Research infrastructure | A00, A11 | none | integrated |
-| WP-01 | Geographic and historical foundations | A01, A02 | WP-00 | researching |
-| WP-02 | Land and demographic history | A05 | WP-01 | pending |
-| WP-03 | Political and armed organisations | A03 | WP-01 | researching |
-| WP-04 | State and military institutions | A04 | WP-01, WP-02 | researching |
-| WP-05 | Myanmar and regional actors | A06 | WP-01, WP-03 | researching |
-| WP-06 | International geopolitics | A07 | WP-05 | pending |
-| WP-07 | Human rights and civilian impact | A08 | WP-01 to WP-06 | pending |
-| WP-08 | Political economy | A09 | WP-02 to WP-06 | pending |
-| WP-09 | Conflict chronology | A10 | all substantive packages | researching (baseline only) |
-| WP-10 | Evidence audit | A11 | WP-01 to WP-09 | pending (ARS Stage 2.5) |
-| WP-11 | Contradiction analysis | A12 | WP-10 | pending (ARS Stage 3) |
-| WP-12 | Synthesis | A00, A13 | WP-11 | pending (ARS Stage 2/4) |
-| WP-13 | Publication | A13 | WP-12 | pending (ARS Stage 5) |
+| WP-01 | Geographic and historical foundations | A01, A02 | WP-00 | integrated (Milestone 1) |
+| WP-02 | Land and demographic history | A05 | WP-01 | integrated (Milestone 2) |
+| WP-03 | Political and armed organisations | A03 | WP-01 | integrated (Milestone 1) |
+| WP-04 | State and military institutions | A04 | WP-01, WP-02 | integrated (Milestone 1); Accord tracker checked against the PDF |
+| WP-05 | Myanmar and regional actors | A06 | WP-01, WP-03 | integrated (Milestone 1) |
+| WP-06 | International geopolitics | A07 | WP-05 | integrated (Milestone 2) |
+| WP-07 | Human rights and civilian impact | A08 | WP-01 to WP-06 | integrated (Milestone 2) |
+| WP-08 | Political economy | A09 | WP-02 to WP-06 | integrated (Milestone 2) |
+| WP-09 | Conflict chronology | A10 | all substantive packages | integrated (`chronology/Master_Chronology.md`) |
+| WP-10 | Evidence audit | A11 | WP-01 to WP-09 | integrated (Stage 2.5, Stage 4.5, Milestone 2 audit) |
+| WP-11 | Contradiction analysis | A12 | WP-10 | integrated (Stage 3 register; Milestone 2 audit §4) |
+| WP-12 | Synthesis | A00, A13 | WP-11 | integrated (Milestone 2 edition of the paper) |
+| WP-13 | Publication | A13 | WP-12 | verification: exported; awaiting human expert review |
 
 ```mermaid
 flowchart TD
@@ -122,4 +122,4 @@ Note on the task register: the seed file listed the Milestone 1 tasks as `verifi
 
 ## 5. Completion gates (charter §6.3)
 
-Gate status is recorded in `quality-control/completion-reports/`. No gate is passed in this version.
+Gate status is recorded in `quality-control/completion-reports/` and `quality-control/source-audits/M2_Audit.md`. As of 2026-12-15, Gates 1, 2 and 4 are met with conditions, Gate 3 is partly met, and Gates 5 and 6 are met in form only, pending human review.

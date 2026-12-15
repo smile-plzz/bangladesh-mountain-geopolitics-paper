@@ -158,5 +158,45 @@
     "old_confidence": "medium",
     "new_confidence": "medium",
     "reason": "Stage 2.5 finding A-07 / Stage 4.5 F-3: graded corroborated on one distinct work; methodology §3 requires two or more independent sources. No second independent source was found in the Milestone 2 searches. Regraded to reported; confidence unchanged."
+  },
+  {
+    "claim_id": "CLM-HR-011",
+    "changed_at": "2026-12-15",
+    "changed_by": "A08",
+    "old_verification_status": "corroborated",
+    "new_verification_status": "reported",
+    "old_confidence": "medium",
+    "new_confidence": "medium",
+    "reason": "Milestone 2 audit: graded corroborated on one distinct work (SRC-HR-015; SRC-COMM-029 and SRC-MMR-040 are records of the same article). Regraded to reported."
+  },
+  {
+    "claim_id": "CLM-CHR-004",
+    "changed_at": "2026-12-15",
+    "changed_by": "A10",
+    "old_verification_status": "corroborated",
+    "new_verification_status": "reported",
+    "old_confidence": "medium",
+    "new_confidence": "medium",
+    "reason": "Milestone 2 audit: graded corroborated on one fetched report (SRC-CHR-003, two excerpts); Amnesty's call for an inquiry was seen only in a search summary and was not recorded as a source. Regraded to reported."
+  },
+  {
+    "claim_id": "CLM-HR-015",
+    "changed_at": "2026-12-15",
+    "changed_by": "A08",
+    "old_verification_status": "corroborated",
+    "new_verification_status": "reported",
+    "old_confidence": "high",
+    "new_confidence": "medium",
+    "reason": "Milestone 2 audit: a project finding drawn from comparing counts across files, recorded against two sources not opened directly. Regraded to reported, confidence high to medium; the finding itself is unchanged."
+  },
+  {
+    "claim_id": "CLM-GEO-016",
+    "changed_at": "2026-12-15",
+    "changed_by": "A07",
+    "old_verification_status": "corroborated",
+    "new_verification_status": "reported",
+    "old_confidence": "medium",
+    "new_confidence": "medium",
+    "reason": "Milestone 2 audit: graded corroborated on two sources seen only through search summaries. Regraded to reported."
   }
 ]

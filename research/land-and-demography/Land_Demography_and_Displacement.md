@@ -1,6 +1,6 @@
 # Land, Demography and Displacement in the Chittagong Hill Tracts
 
-**Agent:** A05 (Land, demography and displacement). **Work package:** WP-02 / T-LAND. **Version:** 0.1, 2026-12-15. **Research cut-off:** 15 December 2026. **Status:** verification.
+**Agent:** A05 (Land, demography and displacement). **Work package:** WP-02 / T-LAND. **Version:** 0.1, 2026-12-15. **Research cut-off:** 15 December 2026. **Status:** integrated (Milestone 2 audit, 2026-12-15).
 **Evidence files:** `evidence/sources/Land_Demography_and_Displacement.sources.json` (SRC-LAND-001 to -016), `evidence/claims/Land_Demography_and_Displacement.claims.json` (CLM-LAND-001 to -024), `evidence/events/Land_Demography_and_Displacement.events.json`. The PCJSS report of 2 December 2026 (SRC-BASE-001) was re-opened for this package; page numbers are its printed numbers.
 
 ## 1. Executive summary
