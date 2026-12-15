@@ -140,9 +140,9 @@ Gates 4, 5 and 6 are met at baseline level, with conditions. Gate 3 is partly me
 | Synthesis | Milestone 2 edition of `publications/final-edition/Baseline_Paper.md` (new §10–13; Milestone 1 edition archived) | claim map regenerated (`scripts/build_claim_map.py`) |
 | Audit and export | `quality-control/source-audits/M2_Audit.md`; DOCX, HTML, PDF and XLSX regenerated | — |
 
-**Counts after Milestone 2.** 398 source records (about 348 distinct works; 68 not accessed directly), 529 claims (verified 100, corroborated 117, reported 213, contested 45, disputed_attribution 13, unverified 41), 155 event records (143 distinct), 78 actors, 72 relationships. `build_database.py --strict`: 0 problems.
+**Counts after Milestone 2.** 399 source records (about 349 distinct works; 68 not accessed directly), 532 claims (verified 102, corroborated 117, reported 214, contested 45, disputed_attribution 13, unverified 41), 155 event records (143 distinct), 78 actors, 72 relationships. `build_database.py --strict`: 0 problems.
 
-**Gates.** Gates 1, 2 and 4 met with conditions; Gate 3 partly met; Gates 5 and 6 met in form only. Details: `M2_Audit.md` §5.
+**Gates.** Gates 1 to 4 met with conditions (Gate 3 after the ministry's 2021-22 clause list was found); Gates 5 and 6 met in form only. All Stage 2.5 and 4.5 findings closed. Details: `M2_Audit.md` §5.
 
-**Limitations added by Milestone 2.** Nearly half of the Milestone 2 source records (35 of 73) were seen only through search-tool summaries, because many Bangladeshi news and NGO sites refused automated access; no claim resting only on them is graded above reported. No Bangla sources were added. The actor dossiers' claim lists are text matches. Human expert review remains outstanding, and it is the main remaining step.
+**Limitations added by Milestone 2.** Nearly half of the Milestone 2 source records (35 of 74) were seen only through search-tool summaries, because many Bangladeshi news and NGO sites refused automated access; no claim resting only on them is graded above reported. One Bangla source was added (the ministry's 2021-22 annual report); no other Bangla sources were added. The actor dossiers' claim lists are text matches. Human expert review remains outstanding, and it is the main remaining step.
 

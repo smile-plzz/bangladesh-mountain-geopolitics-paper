@@ -19,6 +19,8 @@ paper_section,subsection,cited_id,id_kind,evidence_prefix,claim_type,verificatio
 2. Method and evidence limits,2.1 Design,SRC-COMM-021,source,COMM,,,
 2. Method and evidence limits,2.2 Source layers and the independence rule,CLM-BASE-065,claim,BASE,fact,verified,medium
 2. Method and evidence limits,2.2 Source layers and the independence rule,SRC-BASE-016,source,BASE,,,
+2. Method and evidence limits,2.3 What was not accessible,CLM-STATE-078,claim,STATE,official_statement,verified,high
+2. Method and evidence limits,2.3 What was not accessible,CLM-STATE-079,claim,STATE,interpretation,reported,medium
 2. Method and evidence limits,2.3 What was not accessible,CLM-BASE-006,claim,BASE,official_statement,reported,low
 2. Method and evidence limits,2.3 What was not accessible,CLM-STATE-003,claim,STATE,interpretation,verified,high
 2. Method and evidence limits,2.3 What was not accessible,CLM-BASE-065,claim,BASE,fact,verified,medium
@@ -127,6 +129,8 @@ paper_section,subsection,cited_id,id_kind,evidence_prefix,claim_type,verificatio
 4. The Accord and its contested implementation,4.3 The quantitative comparison,CLM-STATE-055,claim,STATE,fact,verified,high
 4. The Accord and its contested implementation,4.3 The quantitative comparison,CLM-BASE-003,claim,BASE,fact,verified,high
 4. The Accord and its contested implementation,4.3 The quantitative comparison,CLM-BASE-004,claim,BASE,interpretation,reported,medium
+4. The Accord and its contested implementation,4.3 The quantitative comparison,CLM-STATE-078,claim,STATE,official_statement,verified,high
+4. The Accord and its contested implementation,4.3 The quantitative comparison,CLM-STATE-079,claim,STATE,interpretation,reported,medium
 4. The Accord and its contested implementation,4.3 The quantitative comparison,CLM-BASE-010,claim,BASE,interpretation,reported,medium
 4. The Accord and its contested implementation,4.3 The quantitative comparison,CLM-STATE-059,claim,STATE,interpretation,reported,medium
 4. The Accord and its contested implementation,4.3 The quantitative comparison,CLM-STATE-060,claim,STATE,fact,reported,medium
@@ -151,6 +155,7 @@ paper_section,subsection,cited_id,id_kind,evidence_prefix,claim_type,verificatio
 5. State and security institutions,5.2 Camp withdrawal: the sharpest numerical dispute,CLM-STATE-012,claim,STATE,allegation,reported,medium
 5. State and security institutions,5.2 Camp withdrawal: the sharpest numerical dispute,CLM-BASE-016,claim,BASE,official_statement,verified,high
 5. State and security institutions,5.2 Camp withdrawal: the sharpest numerical dispute,CLM-ORG-013,claim,ORG,official_statement,verified,medium
+5. State and security institutions,5.2 Camp withdrawal: the sharpest numerical dispute,CLM-STATE-077,claim,STATE,official_statement,verified,medium
 5. State and security institutions,5.2 Camp withdrawal: the sharpest numerical dispute,CLM-STATE-013,claim,STATE,estimate,reported,low
 5. State and security institutions,5.2 Camp withdrawal: the sharpest numerical dispute,CLM-STATE-014,claim,STATE,fact,reported,medium
 5. State and security institutions,5.2 Camp withdrawal: the sharpest numerical dispute,CLM-STATE-016,claim,STATE,allegation,reported,low
@@ -525,6 +530,7 @@ paper_section,subsection,cited_id,id_kind,evidence_prefix,claim_type,verificatio
 14. Competing interpretations of why conflict has continued,,CLM-MMR-035,claim,MMR,fact,disputed_attribution,medium
 14. Competing interpretations of why conflict has continued,,CLM-MMR-072,claim,MMR,interpretation,reported,medium
 15. What remains unknown,,CLM-BASE-006,claim,BASE,official_statement,reported,low
+15. What remains unknown,,CLM-STATE-078,claim,STATE,official_statement,verified,high
 15. What remains unknown,,CLM-STATE-014,claim,STATE,fact,reported,medium
 15. What remains unknown,,CLM-STATE-003,claim,STATE,interpretation,verified,high
 15. What remains unknown,,CLM-STATE-047,claim,STATE,fact,corroborated,medium

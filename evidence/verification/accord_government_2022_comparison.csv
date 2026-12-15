@@ -1,0 +1,73 @@
+provision_id,government_2021_22_own_document,government_as_quoted_by_pcjss_2026,relation
+ACC-A-1,implemented,implemented,same
+ACC-A-2,implemented,implemented,same
+ACC-A-3,implemented,implemented,same
+ACC-A-4,implemented,implemented,same
+ACC-B-1,implemented,-,not quoted by PCJSS
+ACC-B-2,implemented,-,not quoted by PCJSS
+ACC-B-3,implemented,implemented,same
+ACC-B-4,partially_implemented,implemented,2026 quote higher
+ACC-B-5,implemented,-,not quoted by PCJSS
+ACC-B-6,implemented,-,not quoted by PCJSS
+ACC-B-7,implemented,-,not quoted by PCJSS
+ACC-B-8,implemented,-,not quoted by PCJSS
+ACC-B-9,partially_implemented,implemented,2026 quote higher
+ACC-B-10,implemented,-,not quoted by PCJSS
+ACC-B-11,implemented,-,not quoted by PCJSS
+ACC-B-12,implemented,-,not quoted by PCJSS
+ACC-B-13,implemented,implemented,same
+ACC-B-14,implemented,implemented,same
+ACC-B-15,implemented,-,not quoted by PCJSS
+ACC-B-16,implemented,-,not quoted by PCJSS
+ACC-B-17,implemented,-,not quoted by PCJSS
+ACC-B-18,implemented,-,not quoted by PCJSS
+ACC-B-19,partially_implemented,partially_implemented,same
+ACC-B-20,implemented,-,not quoted by PCJSS
+ACC-B-21,implemented,-,not quoted by PCJSS
+ACC-B-22,implemented,-,not quoted by PCJSS
+ACC-B-23,implemented,-,not quoted by PCJSS
+ACC-B-24,partially_implemented,under_implementation,2026 quote lower
+ACC-B-25,implemented,under_implementation,2026 quote lower
+ACC-B-26,under_implementation,under_implementation,same
+ACC-B-27,partially_implemented,partially_implemented,same
+ACC-B-28,implemented,implemented,same
+ACC-B-29,under_implementation,implemented,2026 quote higher
+ACC-B-30,implemented,-,not quoted by PCJSS
+ACC-B-31,implemented,-,not quoted by PCJSS
+ACC-B-32,implemented,implemented,same
+ACC-B-33,implemented,implemented,same
+ACC-B-34,partially_implemented,implemented,2026 quote higher
+ACC-B-35,under_implementation,under_implementation,same
+ACC-C-1,implemented,implemented,same
+ACC-C-2,partially_implemented,-,not quoted by PCJSS
+ACC-C-3,partially_implemented,-,not quoted by PCJSS
+ACC-C-4,partially_implemented,-,not quoted by PCJSS
+ACC-C-5,partially_implemented,-,not quoted by PCJSS
+ACC-C-6,partially_implemented,-,not quoted by PCJSS
+ACC-C-7,implemented,-,not quoted by PCJSS
+ACC-C-8,implemented,-,not quoted by PCJSS
+ACC-C-9,implemented,implemented,same
+ACC-C-10,implemented,implemented,same
+ACC-C-11,under_implementation,implemented,2026 quote higher
+ACC-C-12,implemented,-,not quoted by PCJSS
+ACC-C-13,under_implementation,implemented,2026 quote higher
+ACC-C-14,implemented,implemented,same
+ACC-D-1,implemented,implemented,same
+ACC-D-2,under_implementation,under_implementation,same
+ACC-D-3,under_implementation,under_implementation,same
+ACC-D-4,partially_implemented,partially_implemented,same
+ACC-D-5,implemented,partially_implemented,2026 quote lower
+ACC-D-6,partially_implemented,partially_implemented,same
+ACC-D-7,under_implementation,under_implementation,same
+ACC-D-8,implemented,implemented,same
+ACC-D-9,under_implementation,under_implementation,same
+ACC-D-10,implemented,implemented,same
+ACC-D-11,implemented,implemented,same
+ACC-D-12,implemented,implemented,same
+ACC-D-13,implemented,implemented,same
+ACC-D-14,implemented,implemented,same
+ACC-D-15,implemented,-,not quoted by PCJSS
+ACC-D-16,implemented,implemented,same
+ACC-D-17,partially_implemented,partially_implemented,same
+ACC-D-18,partially_implemented,implemented,2026 quote higher
+ACC-D-19,implemented,implemented,same

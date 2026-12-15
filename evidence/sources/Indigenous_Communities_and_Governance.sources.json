@@ -175,8 +175,8 @@
   "geographic_coverage": "CHT",
   "historical_period": "1947-2025",
   "access_date": "2026-12-09",
-  "accessed_directly": true,
-  "limitations": "Only abstract page read; full text paywalled. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
+  "accessed_directly": false,
+  "limitations": "Only abstract page read; full text paywalled. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.] [A02 correction 2026-12-15 (finding A-10): accessed_directly changed from true to false to match SRC-HIST-021, a record of the same reading; only the abstract was seen and the full article was not read.]",
   "collected_by": "A02"
  },
  {
@@ -374,7 +374,7 @@
   "historical_period": "1997",
   "access_date": "2026-12-09",
   "accessed_directly": true,
-  "limitations": "English translation; Bangla authoritative. Same document A04 cites as SRC-BASE-001 (reprint). URL is lead for the UN Peacemaker copy, not opened in this run. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
+  "limitations": "English translation; Bangla authoritative. Same document A04 cites as SRC-BASE-001 (reprint). URL is lead for the UN Peacemaker copy, not opened in this run. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.] [A02 correction 2026-12-15 (finding A-17): this record belongs to A02, not A04. It is the English Accord text reprinted inside the PCJSS report (SRC-BASE-001), not the same document as that report. The URL points to the UN Peacemaker copy, which was not opened; the text used is the PCJSS reprint.]",
   "collected_by": "A02"
  },
  {

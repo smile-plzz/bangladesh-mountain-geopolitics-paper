@@ -1395,7 +1395,7 @@
     "event_date": "2026-12-09",
     "verification_status": "reported",
     "confidence": "medium",
-    "confidence_rationale": "A04 computation; possible parse limits or the PCJSS report quoting older government statements.",
+    "confidence_rationale": "A04 computation; possible parse limits or the PCJSS report quoting older government statements. [A04 note 2026-12-15 (F-4 tracker check): after the D.7 assessment was recovered from the PDF, the tracker counts 8 government 'under implementation' positions, not 7; the mismatch with the headline figures stands. Statement text left unchanged as originally assessed.]",
     "contradictory_evidence": null,
     "assessed_by": "A04",
     "evidence": [
@@ -1792,6 +1792,78 @@
         "direction": "supports",
         "excerpt": "[paraphrase] Adviser: operationalisation of Land Commission; stalled Accord.",
         "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-077",
+    "statement": "The PCJSS's December 2026 report says that, besides at least 20 withdrawn camps re-established during the Covid-19 pandemic, 16 new temporary Army camps and 1 new temporary BGB camp were set up in Rowangchhari, Ruma and Thanchi upazilas of Bandarban in 2023 and 2024. BGB camps are exempt from the Accord's withdrawal clause D.17(a), so on the PCJSS's own figures 16 of the 17 new camps fall under that clause.",
+    "subject": "Camp re-establishment",
+    "claim_type": "official_statement",
+    "event_date": "2023-2024",
+    "verification_status": "verified",
+    "confidence": "medium",
+    "confidence_rationale": "Verified as the PCJSS's statement, read directly from the report (p.49). The camp figures themselves are a party's count and are not independently confirmed. Added 2026-12-15 to close Stage 2.5 finding A-18.",
+    "contradictory_evidence": "The government says D.17(a) is partially implemented and gives no count of new camps.",
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "16 new temporary camps of the army and 1 new temporary camp of the BGB have been established in Rowangchari, Ruma and Thanchi upazilas of Bandarban district in 2023 and 2024.",
+        "page_reference": "p.49 (D.17)"
+      },
+      {
+        "source_id": "SRC-STATE-001",
+        "direction": "contextualises",
+        "excerpt": "excepting the Border Security Force (BDR) and permanent army establishment",
+        "page_reference": "Part D, clause 17(a)"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-078",
+    "statement": "The Ministry of CHT Affairs' Annual Report 2021-22 lists the government's own status for all 72 Accord clauses: 48 fully implemented (A.1-4; B.1-3, 5-8, 10-18, 20-23, 25, 28, 30-33; C.1, 7-10, 12, 14; D.1, 5, 8, 10-16, 19), 15 partially implemented (B.4(d), 9, 19, 24, 27, 34; C.2-6; D.4, 6, 17, 18) and 9 with work ongoing (B.26, 29, 35; C.11, 13; D.2, 3, 7, 9).",
+    "subject": "Accord implementation: government clause list",
+    "claim_type": "official_statement",
+    "event_date": "2021-2022",
+    "verification_status": "verified",
+    "confidence": "high",
+    "confidence_rationale": "Read directly from the ministry's own published report; the three lists sum to 48, 15 and 9, matching the 48/15/9 figures attributed to the government elsewhere (CLM-STATE-057). Verified as the government's statement, not as to whether the clauses are in fact implemented.",
+    "contradictory_evidence": "PCJSS rates most of the same clauses not or only partly implemented (accord_provisions.json).",
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-060",
+        "direction": "supports",
+        "excerpt": "[Bijoy-font text, romanised as extracted] ... I 19 aviv gvU 48 wU aviv m��~Y� ; �L� L�i 4(N), 9, 19, 24, 27, 34, �M� L�i 2, 3, 4, 5, 6, �N� L�i 4, 6, 17, 18 b�i^ gvU 15 wU aviv AvswkK nqQ Ges �L� L�i 26, 29, 35; �M� L�i 11, 13 �N� L�i 2, 3, 7, 9, b�^i aviv gvU 9 wU avivi Kvh�� g Pjgvb iqQ| [= '... in all 48 clauses fully; clauses 4(d), 9, 19, 24, 27, 34 of Part Kha (B) ... in all 15 clauses partially; and activities are ongoing on 9 clauses: Part Kha 26, 29, 35; Part Ga 11, 13; Part Gha 2, 3, 7, 9']",
+        "page_reference": "p.190, section 6.1"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-STATE-079",
+    "statement": "For the 44 clauses the PCJSS's 2026 report discusses, its quotation of the government's position matches the government's own 2021-22 status in 34 cases, is higher in 7 (B.4, B.9, B.29, B.34, C.11, C.13, D.18, consistent with the government's count rising from 48 to 65 implemented) and is lower in 3 (B.24, B.25, D.5). The PCJSS's quotations are therefore broadly consistent with the government's own published record, though four years apart.",
+    "subject": "Accord implementation: reliability of quoted government positions",
+    "claim_type": "interpretation",
+    "event_date": "2022/2026",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Project comparison (scripts/compare_government_clause_list.py; evidence/verification/accord_government_2022_comparison.csv) of two documents four years apart; differences may reflect real change rather than misquotation. The 2026 government clause list itself remains unpublished.",
+    "contradictory_evidence": null,
+    "assessed_by": "A04",
+    "evidence": [
+      {
+        "source_id": "SRC-STATE-060",
+        "direction": "supports",
+        "excerpt": "Government 2021-22 clause list (see CLM-STATE-078).",
+        "page_reference": "p.190"
+      },
+      {
+        "source_id": "SRC-BASE-001",
+        "direction": "supports",
+        "excerpt": "The government's latest statement is that this provision ... (government positions quoted clause by clause)",
+        "page_reference": "pp.6-55"
       }
     ]
   }

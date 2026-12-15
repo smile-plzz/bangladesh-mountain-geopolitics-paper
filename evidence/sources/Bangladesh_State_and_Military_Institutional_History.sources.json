@@ -1060,5 +1060,23 @@
     "accessed_directly": false,
     "limitations": "Not seen; known only as cited in SRC-STATE-008. [A11 note 2026-12-15 (finding F-1): access_date 2026-12-09 is a batch value written for every Milestone 1 record. Milestone 1 sources were accessed between 2026-12-05 and 2026-12-12; the true date for this record cannot be recovered (all source files entered git in one commit on 2026-12-12). Original value kept.]",
     "collected_by": "A04"
+  },
+  {
+    "source_id": "SRC-STATE-060",
+    "title": "বার্ষিক প্রতিবেদন ২০২১-২০২২ (Annual Report 2021-22), section 6.1: পার্বত্য চট্টগ্রাম চুক্তি বাস্তবায়ন ও অগ্রগতি (CHT Accord implementation and progress)",
+    "author": "Ministry of Chittagong Hill Tracts Affairs",
+    "publisher": "Government of Bangladesh (mochta.gov.bd)",
+    "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mochta/2024/12/6daf51baee49458fb0a8c8941f0f6ecb.pdf",
+    "publication_date": "2022",
+    "source_type": "primary_document",
+    "source_layer": 1,
+    "language": "bn",
+    "independence": "partially_independent",
+    "geographic_coverage": "CHT",
+    "historical_period": "1997-2022",
+    "access_date": "2026-12-15",
+    "accessed_directly": true,
+    "limitations": "Opened directly (PDF downloaded from the ministry's 'publications and annual reports' page on 2026-12-15). The PDF is set in a legacy Bijoy Bangla font, so text extraction yields romanised glyph codes, not Unicode; the section 6.1 summary paragraph (p.190) was read from those codes, and its clause numbers are printed in Arabic numerals and were copied exactly. The per-clause status column in the following table did not extract legibly and was not used. The status is the government's as of 2021-22, not its current (2026) clause positions, which remain unpublished. The ministry is itself a party to the implementation dispute; 'partially_independent' is used because the controlled vocabulary has no party category.",
+    "collected_by": "A04"
   }
 ]

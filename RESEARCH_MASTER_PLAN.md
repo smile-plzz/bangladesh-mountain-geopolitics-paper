@@ -122,4 +122,4 @@ Note on the task register: the seed file listed the Milestone 1 tasks as `verifi
 
 ## 5. Completion gates (charter §6.3)
 
-Gate status is recorded in `quality-control/completion-reports/` and `quality-control/source-audits/M2_Audit.md`. As of 2026-12-15, Gates 1, 2 and 4 are met with conditions, Gate 3 is partly met, and Gates 5 and 6 are met in form only, pending human review.
+Gate status is recorded in `quality-control/completion-reports/` and `quality-control/source-audits/M2_Audit.md`. As of 2026-12-15, Gates 1 to 4 are met with conditions, and Gates 5 and 6 are met in form only, pending human review.

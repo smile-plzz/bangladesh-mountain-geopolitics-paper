@@ -11,15 +11,15 @@ Machine outputs: `M2_audit_output.txt` (`scripts/integrity_audit.py` on the revi
 | Measure | Milestone 1 | Milestone 2 |
 |---|---|---|
 | Research documents | 6 | 10, plus the master chronology |
-| Source records | 325 | 398 |
-| Distinct works (after de-duplication) | about 282 | about 348 (41 duplicate groups) |
+| Source records | 325 | 399 |
+| Distinct works (after de-duplication) | about 282 | about 349 (41 duplicate groups) |
 | Records not accessed directly | 33 | 68 |
-| Claims | 450 | 529 |
+| Claims | 450 | 532 |
 | Events | 129 | 155 (143 distinct after clustering duplicates across packages) |
 | Actors / relationships | 63 / 24 | 78 / 72 |
 | Logged reassessments (`claim_assessment_history`) | 0 | 20 |
 
-Claims by status: verified 100, corroborated 117, reported 213, contested 45, disputed_attribution 13, unverified 41. `scripts/build_database.py --strict` reports no problems; the 25 informational notes are sources not yet cited by any claim.
+Claims by status: verified 102, corroborated 117, reported 214, contested 45, disputed_attribution 13, unverified 41. `scripts/build_database.py --strict` reports no problems; the 25 informational notes are sources not yet cited by any claim.
 
 ## 2. Closure of the Stage 4.5 findings
 
@@ -31,11 +31,16 @@ Claims by status: verified 100, corroborated 117, reported 213, contested 45, di
 | F-4 clause parse not checked against the PDF | Major | `scripts/check_accord_tracker.py` checks all 72 tracker entries against the PDF: 208 checks, 0 failures; a seeded random sample of 15 clauses also passed. One real gap was found and corrected: ACC-D-7 had no PCJSS assessment. Two apparent label mismatches (ACC-B-35, ACC-D-3) were weaknesses of the checker's verb matching, not tracker errors. | Closed |
 | A-15 CLM-STATE-058 claim type | Minor | Changed from allegation to official_statement; logged. | Closed |
 | A-19 grading of the "two countries" statement | Minor | All four files now grade the statement as verified as said (content unverified); logged. Paper §9.2 updated. | Closed |
-| A-10, A-13, A-17, A-18 | Minor | Not addressed in Milestone 2. A-13 (the same source listed twice in a claim's evidence) now also occurs in several Milestone 2 claims; in each case the two entries are different excerpts from one source, so corroboration is not inflated, but the grading audit counts them as one work. | Open (minor) |
+| A-10 contradictory access flags (SRC-COMM-010 / SRC-HIST-021) | Minor | SRC-COMM-010 set to not accessed directly, matching SRC-HIST-021 (abstract only); note added. The one claim using it (CLM-COMM-011) keeps two other direct sources. | Closed |
+| A-13 same source listed twice in a claim's evidence | Minor | Reviewed: in every case the two entries carry different excerpts from one source. The audit script already counts them as one work, so corroboration is not inflated. Kept by design (several excerpts per source are allowed); recorded in this audit. | Closed (no change needed) |
+| A-17 SRC-COMM-021 record errors | Minor | Correction note added: owner A02, an Accord reprint inside SRC-BASE-001 rather than the same document, URL not opened. | Closed |
+| A-18 BGB camp among the "17 new camps" | Minor | New claim CLM-STATE-077 from the PCJSS report p.49: 16 Army camps and 1 BGB camp in 2023-24; BGB camps are exempt from D.17(a). Paper §5.2 updated. | Closed |
 
 ## 3. Milestone 2 evidence checks
 
-**Identifiers.** All 435 identifiers cited in the revised paper resolve (396 claims, 39 sources). Every source cited directly appears in the reference table.
+**Government clause list (added after the first audit pass).** The ministry's Annual Report 2021-22 (SRC-STATE-060), downloaded from mochta.gov.bd, is set in a legacy Bijoy font. Its summary paragraph was read from the extracted glyph codes; the clause numbers are Arabic numerals and sum exactly to 48, 15 and 9 (checked by `scripts/compare_government_clause_list.py`). The per-clause table did not extract legibly and was not used.
+
+**Identifiers.** All 438 identifiers cited in the revised paper resolve (399 claims, 39 sources). Every source cited directly appears in the reference table.
 
 **Single-work and indirect-only grading.** The audit found four Milestone 2 claims graded above what their evidence supports. All four were regraded on 2026-12-15 with history rows:
 
@@ -46,7 +51,7 @@ Claims by status: verified 100, corroborated 117, reported 213, contested 45, di
 
 Two Milestone 1 claims still rest only on sources not accessed directly while graded verified: CLM-STATE-055 (a statement about the project's own parse of the PCJSS report, SRC-STATE-002) and CLM-BASE-065 (that the ISPR and BGB originals were *not* located). Both were accepted in Milestone 1 because they describe the project's own records rather than outside facts. They are noted again here.
 
-**Duplicates.** 41 duplicate groups were found among the 398 records. One flagged pair, SRC-HR-009 and SRC-PE-005, is a false positive: the audit's URL normaliser drops the query string, and the two Daily Observer pages (`news.php?id=315090` and `id=448489`) are different articles.
+**Duplicates.** 41 duplicate groups were found among the 399 records. One flagged pair, SRC-HR-009 and SRC-PE-005, is a false positive: the audit's URL normaliser drops the query string, and the two Daily Observer pages (`news.php?id=315090` and `id=448489`) are different articles.
 
 **Status wording in the paper.** The new Sections 10 to 13 were checked by the same wording rules as Milestone 1. Seven flags in the first pass were corrected: places where the word "contested" was used loosely next to a claim graded "reported", one "documented" heading over reported claims, and two allegation sentences without attribution. The second pass shows no flags in Sections 10 to 13. In Sections 1 to 9 and 14 to 15 the flags are those reviewed and accepted in the Stage 4.5 audit, plus two new false positives: in §14 a "(reported)" label for CLM-LAND-020 is read against CLM-LAND-003 in the same sentence, and in §8.2 the word "establishing" inside a quotation is read as an evidence claim.
 
@@ -70,17 +75,16 @@ Two Milestone 1 claims still rest only on sources not accessed directly while gr
 |---|---|---|---|
 | 1. Historical completeness | Not met | **Met at baseline level** | Every period from before 1860 to 2026 now has narrative (HIST, LAND, HR, ORG, STATE, MMR, BASE), sources and a chronology. `chronology/Master_Chronology.md` holds 143 distinct events with per-period coverage. The thinnest periods remain before 1860 (4 events) and 1998 to 2022 (33 distinct events over 25 years, up from 28 after five gap events were added). Conditions: one unresolved date conflict; no Bangla, Chakma or Marma chronology sources. |
 | 2. Actor completeness | Not met | **Met at baseline level** | 64 organisations and institutions have separate generated dossiers (`research/actor-dossiers/`) with profile, relationships, claims and events. 72 relationships are recorded, each tied to a claim and source. Conditions: three actors (Kapaeeng Foundation, All India Chakma Students' Union, NHRC) have no recorded relationship, and 22 dossiers rest on fewer than three claims. Claim lists in dossiers are text matches, not curated attributions, which each dossier states. |
-| 3. Institutional completeness | Partly met | **Partly met** | Unchanged. The ministry's clause-level document and the Operation Uttoron order were still not obtained. The UNPFII statement (CLM-GEO-013) now gives the government's headline figure a direct government source, but not its clause positions. |
-| 4. Evidence completeness | Met with conditions | **Met** | All 529 claims carry status and confidence; every paper claim traces to evidence; the regrades are made and logged; the clause tracker is checked against the PDF. Remaining conditions are minor (A-10, A-13, A-17, A-18). |
+| 3. Institutional completeness | Partly met | **Met with conditions** | The government's own clause-level record was found and examined: the Ministry of CHT Affairs' Annual Report 2021-22 lists the status of all 72 clauses (48/15/9) [CLM-STATE-078; SRC-STATE-060]. Comparing it with the PCJSS's 2026 quotation of the government gives 34 of 44 matching, 7 higher and 3 lower [CLM-STATE-079; `evidence/verification/accord_government_2022_comparison.csv`], so the tracker's government column no longer rests on the PCJSS alone. The UNPFII statement (CLM-GEO-013) gives the headline figure a direct government source. Conditions: the 2026 clause list is unpublished; the Operation Uttoron order is an unpublished executive order (searches in English and Bangla, 2026-12-15, found no text), so it is examined only through the UN 2011 study and secondary accounts. |
+| 4. Evidence completeness | Met with conditions | **Met** | All 532 claims carry status and confidence; every paper claim traces to evidence; the regrades are made and logged; the clause tracker is checked against the PDF. Remaining conditions are minor (A-10, A-13, A-17, A-18). |
 | 5. Independent challenge | Met in form; independence caveat | **Met in form; independence caveat** | Contradictions are recorded (Section 4). The challenge is still not independent of the author. |
 | 6. Editorial approval | Provisionally met | **Provisionally met** | The revised text passes the identifier, wording and number checks, and the exports (DOCX, HTML, PDF) were regenerated. "Provisional" because no human expert has read the paper. |
 
-**Verdict.** The Milestone 2 work packages are complete at baseline level, and Gates 1, 2 and 4 are now met with the stated conditions. Gate 3 remains partly met for want of two government documents that are not public. Gates 5 and 6 cannot be fully met by an AI-only process. The project is complete as an AI-produced research baseline. It is not complete as a reviewed publication until human experts with knowledge of the region have read it.
+**Verdict.** The Milestone 2 work packages are complete at baseline level, and Gates 1, 2, 3 and 4 are now met with the stated conditions. All Stage 2.5 and Stage 4.5 findings are closed. Gates 5 and 6 cannot be fully met by an AI-only process. The project is complete as an AI-produced research baseline. It is not complete as a reviewed publication until human experts with knowledge of the region have read it.
 
 ## 6. Recommended next steps (beyond this project's AI-only scope)
 
 1. Human expert review of the paper and of the four Milestone 2 reports, ideally including Bengali-resident, Marma, Tripura and smaller-community perspectives.
 2. Bangla-language collection for land, human rights and political economy, where the English record is thinnest.
-3. Requests for the ministry's clause-level implementation document, Land Commission records and the inquiry reports of 2024 and 2025.
+3. Requests for the ministry's 2026 clause-level list, the Operation Uttoron order, Land Commission records and the inquiry reports of 2024 and 2025, none of which is published.
 4. Resolution of the February 1998 surrender date against a primary source.
-5. Clean-up of the open minor findings A-10, A-13, A-17 and A-18.

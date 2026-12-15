@@ -8,9 +8,9 @@
 
 ## Abstract
 
-This paper asks why political and armed conflict in the Chittagong Hill Tracts (CHT) of Bangladesh has continued for 29 years after the 1997 Accord, and how changes across the Myanmar border since 2021 have altered it, as of December 2026. It is a baseline, not a forecast or policy recommendation. It synthesises ten project research documents and a master chronology, holding 398 source records (about 348 distinct works once copies recorded in more than one file are merged) and 529 graded claims, and traces every substantive statement to a claim or source identifier.
+This paper asks why political and armed conflict in the Chittagong Hill Tracts (CHT) of Bangladesh has continued for 29 years after the 1997 Accord, and how changes across the Myanmar border since 2021 have altered it, as of December 2026. It is a baseline, not a forecast or policy recommendation. It synthesises ten project research documents and a master chronology, holding 399 source records (about 349 distinct works once copies recorded in more than one file are merged) and 532 graded claims, and traces every substantive statement to a claim or source identifier.
 
-The evidence establishes a sequence of events: a loss of the region's special legal status between 1947 and 1972, large-scale displacement by the Kaptai dam, a state-organised settlement programme, an insurgency, and an Accord whose implementation the signatories describe in incompatible terms. How far these events caused the conflict is a matter of competing interpretations, which the paper sets out without choosing between them. The government says 65 of 72 clauses are fully implemented; the PCJSS says about two-thirds of the Accord remains unimplemented. The project's reading is that much of the gap reflects different definitions of "implemented". A less charitable reading, that each side picks the measure that suits it, fits the same record. No independent audit of all 72 clauses exists, and the government's clause-by-clause positions are known only as the PCJSS quotes them. No Hill District Council election has been held since 1989, a security operation continues, and documented violence now includes factional killing and a new armed group drawing mainly on Bawm youth. Since December 2024 the Arakan Army, a non-state armed group, has held the whole Myanmar side of the border. Allegations that it, or foreign states, back CHT armed groups remain unverified. Beneath these disputes lies land: the Land Commission has decided no case in 25 years, and displacement counts are contested. No conviction was found for any named mass-casualty event, against hill or Bengali civilians, and no comparable casualty series exists.
+The evidence establishes a sequence of events: a loss of the region's special legal status between 1947 and 1972, large-scale displacement by the Kaptai dam, a state-organised settlement programme, an insurgency, and an Accord whose implementation the signatories describe in incompatible terms. How far these events caused the conflict is a matter of competing interpretations, which the paper sets out without choosing between them. The government says 65 of 72 clauses are fully implemented; the PCJSS says about two-thirds of the Accord remains unimplemented. The project's reading is that much of the gap reflects different definitions of "implemented". A less charitable reading, that each side picks the measure that suits it, fits the same record. No independent audit of all 72 clauses exists. The government's current clause-by-clause positions are unpublished; its own 2021-22 clause list, found in Milestone 2, broadly matches the PCJSS's quotation of it. No Hill District Council election has been held since 1989, a security operation continues, and documented violence now includes factional killing and a new armed group drawing mainly on Bawm youth. Since December 2024 the Arakan Army, a non-state armed group, has held the whole Myanmar side of the border. Allegations that it, or foreign states, back CHT armed groups remain unverified. Beneath these disputes lies land: the Land Commission has decided no case in 25 years, and displacement counts are contested. No conviction was found for any named mass-casualty event, against hill or Bengali civilians, and no comparable casualty series exists.
 
 ### Main findings
 
@@ -47,7 +47,7 @@ The paper does not forecast or recommend policy. It points to the ten underlying
 
 ### 2.1 Design
 
-The paper synthesises ten research documents and a master chronology, each produced by a specialist AI research agent under a common methodology and human direction. Sources were found by web search and direct retrieval: 390 of the 398 records are in English and 8 in Bangla. Every Milestone 1 record carries the access date 9 December 2026. That is a batch value: the true retrieval dates, between 5 and 12 December, cannot be recovered, and each record now says so. Milestone 2 records carry their true access date, 15 December 2026. Each record says whether the document itself was opened. There was no fieldwork, and no interviews were conducted. An integrity audit (Stage 2.5) and a simulated five-reviewer panel (Stage 3) were also run by AI agents; their reports are in `quality-control/`. The Milestone 1 audit recommended regrading twelve claims. These regradings have now been made, with the earlier grade preserved in each claim and in `evidence/verification/assessment_history.json`; the Milestone 2 audit added four more. The paper reports the current grades.
+The paper synthesises ten research documents and a master chronology, each produced by a specialist AI research agent under a common methodology and human direction. Sources were found by web search and direct retrieval: 390 of the 399 records are in English and 9 in Bangla. Every Milestone 1 record carries the access date 9 December 2026. That is a batch value: the true retrieval dates, between 5 and 12 December, cannot be recovered, and each record now says so. Milestone 2 records carry their true access date, 15 December 2026. Each record says whether the document itself was opened. There was no fieldwork, and no interviews were conducted. An integrity audit (Stage 2.5) and a simulated five-reviewer panel (Stage 3) were also run by AI agents; their reports are in `quality-control/`. The Milestone 1 audit recommended regrading twelve claims. These regradings have now been made, with the earlier grade preserved in each claim and in `evidence/verification/assessment_history.json`; the Milestone 2 audit added four more. The paper reports the current grades.
 
 The six documents:
 
@@ -65,7 +65,7 @@ The six documents:
 | International Geopolitics (GEO) | India, China, Japan, the US, the UN and donors | 20 | 18 |
 | Master Chronology gap events (CHR) | Post-1997 events missing from the other files | 7 | 9 |
 
-The source counts are records, not distinct works. The same article or document is often recorded in more than one file: the Stage 2.5 audit found 43 duplicate records in 34 groups, leaving about 282 distinct works in Milestone 1; across all 398 records the Milestone 2 audit finds 41 duplicate groups and about 348 distinct works. For example, the PCJSS's 2026 implementation report is recorded as SRC-BASE-001 and, in parsed form, SRC-STATE-002, and the English Accord text reprinted in it appears as SRC-HIST-003, SRC-STATE-001 and SRC-COMM-021. The audit found no claim whose corroboration rests on two records of the same work. It did find ten claims graded "corroborated" on a single work; all ten have since been regraded to "reported".
+The source counts are records, not distinct works. The same article or document is often recorded in more than one file: the Stage 2.5 audit found 43 duplicate records in 34 groups, leaving about 282 distinct works in Milestone 1; across all 399 records the Milestone 2 audit finds 41 duplicate groups and about 349 distinct works. For example, the PCJSS's 2026 implementation report is recorded as SRC-BASE-001 and, in parsed form, SRC-STATE-002, and the English Accord text reprinted in it appears as SRC-HIST-003, SRC-STATE-001 and SRC-COMM-021. The audit found no claim whose corroboration rests on two records of the same work. It did find ten claims graded "corroborated" on a single work; all ten have since been regraded to "reported".
 
 The unit of analysis is the claim. Each claim in the evidence files carries a type (fact, allegation, official statement, interpretation, estimate or hypothesis), a verification status and a confidence level, recorded separately. The status vocabulary is fixed:
 
@@ -80,12 +80,12 @@ An official statement can be verified as a statement while its content remains u
 
 ### 2.2 Source layers and the independence rule
 
-Sources are assigned to five layers: original documents (laws, the Accord, judgments, organisations' own statements); academic research; independent institutional research (UN bodies, Crisis Group, ACLED, Amnesty, Human Rights Watch); journalism; and community or first-hand material. Two rules govern their use. First, a source seen only through a summary or secondary reference is marked as not accessed directly; 68 of the 398 carry that mark (33 of the 325 Milestone 1 records; 35 of the 73 Milestone 2 records). Claims resting only on such sources are graded no higher than "reported". Second, several outlets repeating one press release, whether from the military's public relations directorate (ISPR), the Border Guard Bangladesh (BGB), the police or an organisation, count as one source with derivative copies. This rule is decisive for the December 2026 incident, where most first-day reporting traces to one ISPR release that no researcher saw directly [CLM-BASE-065; SRC-BASE-016].
+Sources are assigned to five layers: original documents (laws, the Accord, judgments, organisations' own statements); academic research; independent institutional research (UN bodies, Crisis Group, ACLED, Amnesty, Human Rights Watch); journalism; and community or first-hand material. Two rules govern their use. First, a source seen only through a summary or secondary reference is marked as not accessed directly; 68 of the 399 carry that mark (33 of the 325 Milestone 1 records; 35 of the 74 Milestone 2 records). Claims resting only on such sources are graded no higher than "reported". Second, several outlets repeating one press release, whether from the military's public relations directorate (ISPR), the Border Guard Bangladesh (BGB), the police or an organisation, count as one source with derivative copies. This rule is decisive for the December 2026 incident, where most first-day reporting traces to one ISPR release that no researcher saw directly [CLM-BASE-065; SRC-BASE-016].
 
 ### 2.3 What was not accessible
 
 - **Bangla and community-language sources.** Most research was in English. No Chakma, Marma, Mizo or Burmese sources were used, and Bangla sources were used only in places. The December 2026 case file used none and calls this its largest gap.
-- **Government documents.** The ministry's clause-level implementation document was not obtained, so the government's clause positions are known only as quoted by the PCJSS [CLM-BASE-006]. The order for the security operation known as Operation Uttoron is not public [CLM-STATE-003].
+- **Government documents.** The ministry's current (2026) clause-level implementation document was not obtained. Milestone 2 found the ministry's own clause list for 2021-22 in its annual report (48 fully, 15 partially, 9 in progress), which allows the PCJSS's quotation of the government to be checked (Section 4.3) [CLM-STATE-078; CLM-STATE-079]. The 2026 positions are still known only as quoted by the PCJSS [CLM-BASE-006]. The order for the security operation known as Operation Uttoron is not public [CLM-STATE-003].
 - **Census and institutional data.** Bangladesh Bureau of Statistics portals, IWGIA's annual chapters, ACLED's data platform and several Myanmar outlets could not be opened, and no Crisis Group report on the CHT was located.
 - **Original releases.** The ISPR, BGB and police releases on the December 2026 incident, and the KNF's videos, were not seen [CLM-BASE-065].
 - **Perspectives.** Published positions of Bengali residents' organisations are mostly second-hand. The Marma and Tripura, the second- and third-largest hill communities [CLM-COMM-004], have almost no voice in the evidence, and neither do the smaller communities other than the Bawm. Also thin are women's organisations, UPDF's own statements, the Army's voice beyond ISPR releases, and Rohingya civilians.
@@ -173,7 +173,7 @@ Part-level figures do come from the PCJSS directly. Its supplementary anniversar
 
 ### 4.3 The quantitative comparison
 
-The project built a clause tracker from the PCJSS's 2026 report, which states both its own verdict and the government's position on each clause it discusses. The government column is therefore secondary evidence, *as quoted by the PCJSS* [CLM-BASE-006]. The state and baseline researchers tallied it independently with the same results [CLM-STATE-054; CLM-STATE-055; CLM-BASE-003; CLM-BASE-004].
+The project built a clause tracker from the PCJSS's 2026 report, which states both its own verdict and the government's position on each clause it discusses. The government column is therefore secondary evidence, *as quoted by the PCJSS* [CLM-BASE-006]. The state and baseline researchers tallied it independently with the same results [CLM-STATE-054; CLM-STATE-055; CLM-BASE-003; CLM-BASE-004]. The quotation can now be checked against the government's own clause list in the ministry's 2021-22 annual report. Of the 44 clauses the PCJSS discusses, its quotation matches that list in 34. It is higher in 7, consistent with the government's count rising from 48 to 65 between the two documents, and lower in 3 [CLM-STATE-078]. This comparison is the project's own, between documents four years apart (reported) [CLM-STATE-079]. The PCJSS does not appear to misstate the government's position systematically.
 
 The first table sets out how many clauses each side's positions cover. The second gives the labels each side applies to the 44 clauses the PCJSS discusses individually.
 
@@ -183,8 +183,7 @@ The first table sets out how many clauses each side's positions cover. The secon
 | Clauses the PCJSS discusses individually | 44 |
 | Clauses not separately assessed | 28 (mostly Part B and C amendments to the council Acts) |
 | Clauses where both sides say "implemented" | 4 (B.4(d), D.12, D.13, D.19) |
-| Clauses where the assessments differ | 39 |
-| Unclear | 1 (D.7) |
+| Clauses where the assessments differ | 40 (39 before the D.7 assessment was recovered from the PDF in Milestone 2) |
 
 On the 44 discussed clauses:
 
@@ -192,17 +191,16 @@ On the 44 discussed clauses:
 |---|---|---|
 | implemented | 4 | 29 |
 | partially implemented | 11 | 6 |
-| under implementation | — | 7 |
-| not implemented | 23 | — |
+| under implementation | — | 8 |
+| not implemented | 24 | — |
 | inadequately / not fully implemented | 3 | — |
 | mixed | 2 | 1 |
-| unclear | 1 | 1 |
 
 In 11 clauses the government says "implemented" and the PCJSS says "not implemented" [CLM-STATE-055]. The two sides agree on only 4 [CLM-BASE-010].
 
-The tables describe the disagreement as the PCJSS presents it. They cannot show the government's own clause-by-clause view, which has not been published.
+The tables describe the disagreement as the PCJSS presents it. They cannot show the government's current clause-by-clause view, which has not been published; the 2021-22 comparison above is the closest check available.
 
-Three cautions apply. First, these are counts from the project's automated parse of a 67-page PDF, and the parse has not been checked against the PDF, by sampling or otherwise. The counts are therefore provisional. Second, the clause-level positions cannot be reconciled with either side's headline figures. The government's 6 "partially" and 7 "under implementation" do not match its headline 3 and 4, and the PCJSS's 4 "implemented" plus 28 undiscussed clauses do not equal 25 [CLM-STATE-059]. Third, the government series is itself internally inconsistent: Amnesty's 2020 part-level counts of the government position sum to 46, not the 48 then claimed [CLM-STATE-060].
+Three cautions apply. First, these are counts from the project's automated parse of a 67-page PDF. In Milestone 2 every tracker entry was checked against the PDF (208 checks, no failures) and one missing PCJSS assessment (D.7) was added; the counts above include that correction. Second, the clause-level positions cannot be reconciled with either side's headline figures. The government's 6 "partially" and 8 "under implementation" do not match its headline 3 and 4, and the PCJSS's 4 "implemented" plus 28 undiscussed clauses do not equal 25 [CLM-STATE-059]. Third, the government series is itself internally inconsistent: Amnesty's 2020 part-level counts of the government position sum to 46, not the 48 then claimed [CLM-STATE-060].
 
 The PCJSS's "two-thirds" does not follow from a clause count: the 39 discussed clauses not rated "implemented" are 54% of 72, short of the 48 that two-thirds requires, so it is best read as a qualitative judgement (BASE report §4A.2). Conversely, even the government's quoted positions rate at least 13 of the 44 clauses as not fully implemented.
 
@@ -242,7 +240,7 @@ The scale of the presence is known only through estimates, such as a reported th
 Camp withdrawal under clause D17 produces the widest gap between figures:
 
 - Government and Army figures: about 70 camps withdrawn by 2000, 172 by about 2006, and about 200 by 2008–09, plus 35 announced in 2009 [CLM-STATE-011].
-- PCJSS and aligned figures: from 31 of about 500 (c.2006) to 101 of 545 by 2023–24 [CLM-STATE-012]; in 2026 the PCJSS gave 101 of "more than 500" or of 545, and said 17 new camps had been set up since 2023–24 [CLM-BASE-016; CLM-ORG-013].
+- PCJSS and aligned figures: from 31 of about 500 (c.2006) to 101 of 545 by 2023–24 [CLM-STATE-012]; in 2026 the PCJSS gave 101 of "more than 500" or of 545, and said 17 new camps had been set up in Bandarban in 2023 and 2024 [CLM-BASE-016; CLM-ORG-013]. One of the 17 is a BGB camp, and BGB camps are exempt from the withdrawal clause, so on the PCJSS's own figures 16 fall under it [CLM-STATE-077].
 - The only academic estimate, by Panday and Jamil (2009), known through the Peace Accords Matrix: 152 of 543 [CLM-STATE-013].
 
 With no published list of dismantled camps [CLM-STATE-014], the dispute cannot be settled (contested). The sides probably count different things: a reported 2022 police directive referring to 240 sites vacated by the Army suggests the official count is broader than the PCJSS definition [CLM-STATE-016]. Allegations that some camps were re-established rest only on PCJSS-aligned sources and are unverified [CLM-STATE-015].
@@ -541,7 +539,7 @@ These interpretations are not mutually exclusive.
 
 The main gaps are:
 
-1. **The government's clause-level document**, naming the seven clauses it counts as not fully implemented [CLM-BASE-006].
+1. **The government's current clause-level document**, naming the seven clauses it counts as not fully implemented in 2026; only the 2021-22 list has been found [CLM-BASE-006; CLM-STATE-078].
 2. **The attribution of 25/18/29**: whether the PCJSS, its M.N. Larma faction, or both use it, and how it was counted (Section 4.2).
 3. **The camp list**: camps existing in 1997, withdrawn and re-established [CLM-STATE-014].
 4. **The Operation Uttoron order.** Its legal text and the civil powers it confers [CLM-STATE-003].
@@ -571,7 +569,7 @@ The evidence supports a baseline answer in five parts, while leaving the deeper 
 
 First, the record documents what preceded the Accord: the loss of special status from 1947 to 1972, the Kaptai displacement, a state-organised settlement programme after which the Bengali share of the population rose from under a tenth to about half, and an insurgency with large-scale killings whose responsibility has never been judicially settled (Section 3). Several authors treat these events as the roots of the conflict; the record establishes the events, not the causal weight of each (Section 14).
 
-Second, the Accord's design left implementation to each government's will, with no timetable, monitor or constitutional protection. Its core self-government provisions have not operated as designed: no council election since 1989 (blocked in part by the signatories' dispute over who may vote), no Land Commission decision, a continuing security operation and no published camp list (Sections 4.1 and 5). The headline figures, 65 of 72 implemented against two-thirds unimplemented, measure different things. On the PCJSS's account of both positions across the 44 clauses it discusses, the sides agree on four. The government's own clause-level view is unpublished, and no independent audit exists (Section 4).
+Second, the Accord's design left implementation to each government's will, with no timetable, monitor or constitutional protection. Its core self-government provisions have not operated as designed: no council election since 1989 (blocked in part by the signatories' dispute over who may vote), no Land Commission decision, a continuing security operation and no published camp list (Sections 4.1 and 5). The headline figures, 65 of 72 implemented against two-thirds unimplemented, measure different things. On the PCJSS's account of both positions across the 44 clauses it discusses, the sides agree on four. The government's current clause-level view is unpublished, though its 2021-22 list broadly matches the PCJSS's quotation of it; no independent audit exists (Section 4).
 
 Third, the conflict has changed shape. Post-Accord violence includes killing between hill factions (individual cases documented, the scale known only from one partial count), communal violence and, since 2022, an armed group drawing mainly on Bawm youth whose claim to represent smaller communities those communities' institutions reject; the security response fell on the Bawm community as a whole (Sections 6 and 7). In 2026 the policy frame moved towards security, while ministers denied indigenous identity (Sections 5.5 and 6.2).
 

@@ -1,6 +1,6 @@
 ==============================================================================
 (a) IDENTIFIER EXISTENCE
-distinct IDs cited: 435 (claims 396, sources 39); missing: none
+distinct IDs cited: 438 (claims 399, sources 39); missing: none
 SRC in body not in reference table: none
 SRC in reference table not cited in body: none
 ==============================================================================
@@ -120,6 +120,8 @@ CLM-HIST-048	reported	medium	official_statement	1. Introduction and question	Off
 CLM-ORG-043	reported	medium	estimate	1. Introduction and question	ICM updated count: 627 to 28 Aug 2022.
 CLM-STATE-074	verified	medium	official_statement	1. Introduction and question	The Home Minister reported 372 armed-group attacks, 316 deaths (308 civilians, 8 security personnel) in the CHT over five years.
 CLM-BASE-065	verified	medium	fact	2.2 Source layers and the in	The ISPR, BGB and police original releases on the incident were not located; all official accounts in this file are as reported by media.
+CLM-STATE-078	verified	high	official_statement	2.3 What was not accessible	The Ministry of CHT Affairs' Annual Report 2021-22 lists the government's own status for all 72 Accord clauses: 48 fully implemented (A.1-4; B.1-3, 5-
+CLM-STATE-079	reported	medium	interpretation	2.3 What was not accessible	For the 44 clauses the PCJSS's 2026 report discusses, its quotation of the government's position matches the government's own 2021-22 status in 34 cas
 CLM-BASE-006	reported	low	official_statement	2.3 What was not accessible	The government position on each clause, as quoted in the PCJSS report, is (A10 count of 44 discussed clauses): 29 implemented, 7 under implementation,
 CLM-STATE-003	verified	high	interpretation	2.3 What was not accessible	The UN Permanent Forum's 2011 study described Operation Uttoron as an executive order conferring rights on the military to intervene in civil matters.
 CLM-COMM-004	verified	high	fact	2.3 What was not accessible	Preliminary 2022 national counts: Chakma 483,299 (29.29% of ethnic population), Marma 224,261 (13.59%), Tripura 156,578 (9.49%).
@@ -226,6 +228,7 @@ CLM-STATE-011	verified	high	official_statement	5.2 Camp withdrawal: the sha	Gove
 CLM-STATE-012	reported	medium	allegation	5.2 Camp withdrawal: the sha	PCJSS and aligned sources give much lower withdrawal figures: 60 of 500 (1999), 31 of about 500 (c.2006), about 74 of 500+ (2011), and 101 of 545 (66 
 CLM-BASE-016	verified	high	official_statement	5.2 Camp withdrawal: the sha	The PCJSS report states that 101 of more than 500 temporary military camps have been withdrawn and calls 'Operation Uttoron' de facto military rule.
 CLM-ORG-013	verified	medium	official_statement	5.2 Camp withdrawal: the sha	PCJSS states only 101 of 545 temporary camps were withdrawn and 17 new camps set up since 2023-24, some for anti-KNF operations.
+CLM-STATE-077	verified	medium	official_statement	5.2 Camp withdrawal: the sha	The PCJSS's December 2026 report says that, besides at least 20 withdrawn camps re-established during the Covid-19 pandemic, 16 new temporary Army cam
 CLM-STATE-013	reported	low	estimate	5.2 Camp withdrawal: the sha	Independent/academic estimates fall between: Panday and Jamil put withdrawals at 152 of 543 camps; PAM calculated 66-94% of camps not removed as of 20
 CLM-STATE-014	reported	medium	fact	5.2 Camp withdrawal: the sha	The government has never published a list of dismantled camps despite PCJSS requests.
 CLM-STATE-016	reported	low	allegation	5.2 Camp withdrawal: the sha	A 13 April 2022 APBn directive reportedly ordered police deployment at the sites of 240 camps withdrawn by the Army; PCJSS says this violates D17(a)-(
@@ -547,7 +550,7 @@ CLM-HIST-079	unverified	low	allegation	14. Competing interpretation	Allegations 
   DUP (manual): SRC-BASE-001, SRC-STATE-002
   DUP (manual): SRC-COMM-021, SRC-HIST-003, SRC-STATE-001
 duplicate groups: 41
-sources not accessed directly: 68 of 398
+sources not accessed directly: 69 of 399
   high-conf claim partly on indirect sources: CLM-STATE-032 indirect=['SRC-STATE-002'] direct=['SRC-STATE-006']
   HIGH-CONF claim rests only on indirect sources: CLM-STATE-055 [verified] ['SRC-STATE-002'] :: On the same 44 clauses PCJSS says 4 implemented, 11 partially, 23 not implemented, 2 inadequately, 1 not fully
   high-conf claim partly on indirect sources: CLM-HR-001 indirect=['SRC-HR-002', 'SRC-HR-003'] direct=['SRC-HR-001']
@@ -556,7 +559,7 @@ sources not accessed directly: 68 of 398
   high-conf claim partly on indirect sources: CLM-LAND-003 indirect=['SRC-LAND-011', 'SRC-LAND-012'] direct=['SRC-BASE-001']
   high-conf claim partly on indirect sources: CLM-MMR-041 indirect=['SRC-MMR-051'] direct=['SRC-MMR-001']
   high-conf claim partly on indirect sources: CLM-PE-004 indirect=['SRC-PE-004'] direct=['SRC-PE-003']
-source records 398; distinct works after de-duplication 348
+source records 399; distinct works after de-duplication 349
 ------------------------------------------------------------------------------
 Claims graded verified/corroborated that rest on ONE distinct work (after de-duplication)
   CLM-STATE-044 lists the same source twice: ['SRC-STATE-004', 'SRC-STATE-004']
