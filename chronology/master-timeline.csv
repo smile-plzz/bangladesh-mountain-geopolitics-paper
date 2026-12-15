@@ -65,14 +65,18 @@ EVT-2001-STATE-01,2001-07-17,,day,Land Dispute Settlement Commission Act,legal,L
 EVT-2001-HIST-01,2001-07-17,,day,Land Commission Act,legal,LOC-BD,reported
 EVT-2001-STATE-02,2001-09-01,,day,Operation Uttoron replaces Operation Dabanol,military,LOC-BD-CHT,corroborated
 EVT-2003-HIST-01,2003,,year,Regulation amended by Act 38,legal,LOC-BD-CHT,verified
+EVT-2003-CHR-01,2003-08-26,,day,Mahalchhari attack on Jumma villages,communal,LOC-BD-KHA,reported
 EVT-2010-ORG-01,2007,2010,range,PCJSS (M.N. Larma) split,political,LOC-BD-CHT,contested
+EVT-2008-CHR-01,2008-04-20,,day,Sajek (Baghaihat) arson,communal,LOC-BD-RAN,reported
 EVT-2009-LAND-01,2009-07,2009-11-19,month,"Bandarban plantation leases cancelled, then mostly restored",administrative,LOC-BD-BAN,contested
 EVT-2009-STATE-01,2009-07-29,2009-09,month,Brigade and 35 camps withdrawal announced,military,LOC-BD-CHT,verified
 EVT-2010-HR-01,2010-02-19,,day,"Baghaihat arson, Sajek",communal,LOC-BD-RAN,disputed_attribution
 EVT-2010-STATE-01,2010-04-13,,day,High Court declares CHTRC Act unconstitutional,legal,LOC-BD,verified
 EVT-2010-HIST-01,2010-04-13,,day,HC declares RC Act unconstitutional,legal,LOC-BD,corroborated
 EVT-2010-STATE-02,2010-12-08,,day,BDR renamed Border Guard Bangladesh,legal,LOC-BD,verified
+EVT-2011-CHR-01,2011-04-17,,day,Ramgarh clashes and arson,communal,LOC-BD-KHA,corroborated
 EVT-2011-HIST-01,2011-06,,month,Fifteenth Amendment Article 23A,legal,LOC-BD,corroborated
+EVT-2013-CHR-01,2013-08-03,,day,Taindong (Matiranga) attack,communal,LOC-BD-KHA,corroborated
 EVT-2015-STATE-01,2015-01-07,2015-03-23,range,MoHA 11-point CHT directive,administrative,LOC-BD-CHT,corroborated
 EVT-2015-MMR-01,2015-08-26,2015-08-26,day,"BGB-Arakan Army exchange of fire, Thanchi",armed_clash,LOC-BD-BAN,reported
 EVT-2016-HIST-01,2016,,year,Land Commission Act amended,legal,LOC-BD,reported
@@ -83,6 +87,7 @@ EVT-2017-HR-01,2017-06-02,,day,Longadu arson after Jubo League organiser's murde
 EVT-2017-ORG-01,2017-11,,month,UPDF (Democratic) split,political,LOC-BD-CHT,corroborated
 EVT-2018-PE-01,2018-01-01,,day,"Construction of the 1,036 km CHT border road begins",economic,LOC-BD-CHT,corroborated
 EVT-2018-ORG-01,2018-05-03,2018-05-04,range,Naniarchar killings,political,LOC-BD-RAN,disputed_attribution
+EVT-2019-CHR-01,2019-03-18,,day,Baghaichhari ambush on election officials,armed_attack,LOC-BD-RAN,corroborated
 EVT-2020-MMR-01,2020-11,,month,AA-military informal ceasefire,ceasefire,LOC-MM-RAK,reported
 EVT-2022-STATE-01,2022-04-13,,day,APBn deployment directive at vacated camp sites (reported),administrative,LOC-BD-CHT,reported
 EVT-2022-ORG-01,2022-10-10,2022-11,range,RAB operation vs JAFHS/KNF,military,LOC-BD-BAN,reported

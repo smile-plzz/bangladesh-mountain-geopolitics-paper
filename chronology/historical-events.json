@@ -660,6 +660,16 @@
     "verification_status": "verified"
   },
   {
+    "event_id": "EVT-2003-CHR-01",
+    "start_date": "2003-08-26",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Mahalchhari attack on Jumma villages",
+    "event_type": "communal",
+    "location_id": "LOC-BD-KHA",
+    "verification_status": "reported"
+  },
+  {
     "event_id": "EVT-2010-ORG-01",
     "start_date": "2007",
     "end_date": "2010",
@@ -668,6 +678,16 @@
     "event_type": "political",
     "location_id": "LOC-BD-CHT",
     "verification_status": "contested"
+  },
+  {
+    "event_id": "EVT-2008-CHR-01",
+    "start_date": "2008-04-20",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Sajek (Baghaihat) arson",
+    "event_type": "communal",
+    "location_id": "LOC-BD-RAN",
+    "verification_status": "reported"
   },
   {
     "event_id": "EVT-2009-LAND-01",
@@ -730,6 +750,16 @@
     "verification_status": "verified"
   },
   {
+    "event_id": "EVT-2011-CHR-01",
+    "start_date": "2011-04-17",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Ramgarh clashes and arson",
+    "event_type": "communal",
+    "location_id": "LOC-BD-KHA",
+    "verification_status": "corroborated"
+  },
+  {
     "event_id": "EVT-2011-HIST-01",
     "start_date": "2011-06",
     "end_date": null,
@@ -737,6 +767,16 @@
     "title": "Fifteenth Amendment Article 23A",
     "event_type": "legal",
     "location_id": "LOC-BD",
+    "verification_status": "corroborated"
+  },
+  {
+    "event_id": "EVT-2013-CHR-01",
+    "start_date": "2013-08-03",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Taindong (Matiranga) attack",
+    "event_type": "communal",
+    "location_id": "LOC-BD-KHA",
     "verification_status": "corroborated"
   },
   {
@@ -838,6 +878,16 @@
     "event_type": "political",
     "location_id": "LOC-BD-RAN",
     "verification_status": "disputed_attribution"
+  },
+  {
+    "event_id": "EVT-2019-CHR-01",
+    "start_date": "2019-03-18",
+    "end_date": null,
+    "date_precision": "day",
+    "title": "Baghaichhari ambush on election officials",
+    "event_type": "armed_attack",
+    "location_id": "LOC-BD-RAN",
+    "verification_status": "corroborated"
   },
   {
     "event_id": "EVT-2020-MMR-01",

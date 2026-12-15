@@ -1,0 +1,200 @@
+[
+  {
+    "claim_id": "CLM-CHR-001",
+    "statement": "On 26 August 2003 Bengali settlers attacked Jumma villages in Mahalchhari upazila, Khagrachhari, after the abduction of a Bengali businessman that was blamed on UPDF activists; at least two people were killed and roughly 300-400 houses were burned in 10-14 villages.",
+    "subject": "Mahalchhari 2003",
+    "claim_type": "allegation",
+    "event_date": "2003-08-26",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Consistent core account across 2003 press and advocacy sources, but none opened directly; house and village counts vary.",
+    "contradictory_evidence": "Damage estimates range from 312 houses (CHT Commission) to nearly 400 (Daily Star perspective piece).",
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-CHR-001",
+        "direction": "supports",
+        "excerpt": "search summary: 14 Jumma villages of 5 mouzas attacked; more than three hundred houses burnt; two killed",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-CHR-002",
+    "statement": "Indigenous and rights organisations allege that soldiers supported or did not stop the Mahalchhari attackers; no official inquiry finding on this was located.",
+    "subject": "Mahalchhari 2003",
+    "claim_type": "allegation",
+    "event_date": "2003-08-26",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Allegation from interested parties via search summary only.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-CHR-001",
+        "direction": "supports",
+        "excerpt": "search summary: settlers attacked 'with the tacit support of soldiers' (Survival International)",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-CHR-003",
+    "statement": "On the night of 20 April 2008 houses in the Baghaihat area of Sajek union, Baghaichhari upazila, were burned amid a dispute over settler construction on land claimed by indigenous villagers; estimates range from about 70 to 500 houses, and some settler houses were also reported burned.",
+    "subject": "Sajek 2008",
+    "claim_type": "allegation",
+    "event_date": "2008-04-20",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Search summaries only; very wide range of figures; partisan sources predominate.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-CHR-002",
+        "direction": "supports",
+        "excerpt": "search summary: at least 76 houses (advocacy source); journalists reportedly counted at least 500 houses between Baghaihat and Gangaram",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-CHR-004",
+    "statement": "Clashes between indigenous residents and Bengali settlers in Ramgarh upazila, Khagrachhari, on 17 April 2011 killed at least three people, and Section 144 was imposed in Ramgarh and Manikchhari.",
+    "subject": "Ramgarh 2011",
+    "claim_type": "fact",
+    "event_date": "2011-04-17",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Deaths and Section 144 attributed to the police OC and the Deputy Commissioner in a same-day report; Amnesty International called for an inquiry (search summary).",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-CHR-003",
+        "direction": "supports",
+        "excerpt": "Violent clashes between indigenous hill people and Bangalis have killed at least three in Khagrachharhi's Ramgarh Upazila.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-CHR-003",
+        "direction": "supports",
+        "excerpt": "since the incident, Section 144 had been imposed in Ramgarh and Manikchharhi.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-CHR-005",
+    "statement": "A Union Parishad chairman alleged that at least 60 indigenous houses were burned in the Ramgarh clashes of 17 April 2011; later reports give 30 to over 100.",
+    "subject": "Ramgarh 2011",
+    "claim_type": "allegation",
+    "event_date": "2011-04-17",
+    "verification_status": "reported",
+    "confidence": "low",
+    "confidence_rationale": "Single named local source in the fetched report; other counts from search summaries.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-CHR-003",
+        "direction": "supports",
+        "excerpt": "alleged that at least 60 houses of indigenous people were burnt down during the clashes.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-CHR-006",
+    "statement": "On 3 August 2013, after a rumoured abduction of a Bengali motorcyclist blamed on indigenous people, villages near Taindong in Matiranga upazila, Khagrachhari, were attacked: more than 35 houses were burned and 277 looted by a local tally, and the government later built houses for 38 families.",
+    "subject": "Taindong 2013",
+    "claim_type": "fact",
+    "event_date": "2013-08-03",
+    "verification_status": "corroborated",
+    "confidence": "medium",
+    "confidence_rationale": "Two independent Daily Star reports, 2013 field reporting and a 2017 follow-up; the 35/277 figures are an activist's tally as quoted.",
+    "contradictory_evidence": "UPDF claimed seven dead and about 500 houses burned (search summary); not confirmed by the fetched reports.",
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-CHR-004",
+        "direction": "supports",
+        "excerpt": "miscreants burnt to ashes more than 35 households in Bagapara, Sarbeshwar Para, Bandarsing Para, Headman Para, Talukder Para and another 277 houses were looted and ransacked.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-CHR-005",
+        "direction": "supports",
+        "excerpt": "The government has built tin-shed houses for 38 families who lost houses in the arson attack.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-CHR-007",
+    "statement": "Before the Taindong attack, indigenous residents fled towards the Indian border at Jolaya after loudspeaker announcements and hate slogans; a BGB zone commander had assured them of protection the day before.",
+    "subject": "Taindong 2013",
+    "claim_type": "fact",
+    "event_date": "2013-07-31/2013-08-02",
+    "verification_status": "reported",
+    "confidence": "medium",
+    "confidence_rationale": "Single feature with field reporting.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-CHR-004",
+        "direction": "supports",
+        "excerpt": "Panicked, the indigenous people fled the troubled area to the nearest border - a  no man's land at Jolaya BSF camp.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-CHR-008",
+    "statement": "On 18 March 2019, during the upazila elections, gunmen ambushed vehicles carrying polling officials and Ansar-VDP members on the Baghaichhari-Dighinala road in Rangamati; seven died that day and the toll reached eight by April 2019. The attackers were not identified.",
+    "subject": "Baghaichhari 2019",
+    "claim_type": "fact",
+    "event_date": "2019-03-18",
+    "verification_status": "corroborated",
+    "confidence": "high",
+    "confidence_rationale": "Two independent outlets; casualty figures from police and hospital reporting.",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-CHR-006",
+        "direction": "supports",
+        "excerpt": "Seven people, including two election officials and four Ansar and VDP members, have been shot dead and at least 26 others injured in a gun attack in Rangamati.",
+        "page_reference": null
+      },
+      {
+        "source_id": "SRC-CHR-007",
+        "direction": "supports",
+        "excerpt": "The death toll in the Mar 18 attack has reached to eight now.",
+        "page_reference": null
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-CHR-009",
+    "statement": "Press reports linked the 2019 Baghaichhari ambush to factional rivalry among hill armed groups, but no group was identified or convicted.",
+    "subject": "Baghaichhari 2019",
+    "claim_type": "interpretation",
+    "event_date": "2019-03-18",
+    "verification_status": "unverified",
+    "confidence": "low",
+    "confidence_rationale": "Attribution in press reports is unsourced speculation (search summary).",
+    "contradictory_evidence": null,
+    "assessed_by": "A10",
+    "evidence": [
+      {
+        "source_id": "SRC-CHR-006",
+        "direction": "contextualises",
+        "excerpt": "Six of them were returning to Baghaichhari upazila when their vehicles came under attack",
+        "page_reference": null
+      }
+    ]
+  }
+]
